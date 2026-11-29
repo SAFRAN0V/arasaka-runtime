@@ -1,3 +1,4 @@
+-- Poder é Arasaka.
 local function ArasakaBoot()
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local SoundService = game:GetService("SoundService")
