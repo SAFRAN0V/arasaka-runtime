@@ -1710,13 +1710,25 @@ local __ARASAKA_OBF_STR_DATA_Q7F31A={
     'UmViaXJ0aENvbmZpcm1CdXR0b24=',
     'U0FMVkFSICYgSU5JQ0lBUiBGQVJNIPCfkr4=',
     'Q1VTVE9NIFJFQklSVEggQVVUTzogT04g8J+fog==',
-    'QVVUTyBSRUJJUlRIIFRBUkdFVDogT0ZGIPCflLQ=',
-    'QVVUTyBSRUJJUlRIIFRBUkdFVDog',
-    'T04g8J+fog==',
-    'T0ZGIPCflLQ=',
+    'QVVUTyBSRUJJUlRIIFRBUkdFVDogT0ZG',
+    'W0FSQVNBS0FdW1RBUkdFVCBSRUJJUlRIXSBXb3JrZXIgcmVjdXBlcm91IGRlIGVycm86',
+    'QVVUTyBSRUJJUlRIIFRBUkdFVDogT04=',
+    'ZGFpbHlSZXdhcmRzR3Vp',
+    'RGFpbHlSZXdhcmRz',
+    'UmV3YXJkcw==',
+    'ZGFpbHlSZXdhcmRSZW1vdGU=',
+    'XkRheSVkKyQ=',
+    'QmFzZQ==',
+    'UmVhZHlUZXh0',
+    'Q2xhaW1lZA==',
+    'Y2xhaW0=',
+    'UmV3YXJkcy5EYWlseUxvZ2lu',
+    'W0FSQVNBS0FdIFJlY29tcGVuc2EgZGnDoXJpYSBkZSBsb2dpbiBjb2xldGFkYS4=',
     'dHJhaW4=',
     'cmViaXJ0aA==',
     'Q1VTVE9NIFJFQklSVEggQVVUTzog',
+    'T04g8J+fog==',
+    'T0ZGIPCflLQ=',
     'TVkgRk9Sw4dBOiA=',
     'Rk9Sw4dBICsgUkVCSVJUSDog',
     'RGVzbGlnYWRv',
@@ -1744,7 +1756,13 @@ local __ARASAKA_OBF_STR_DATA_Q7F31A={
     'TGVnZW5kYXJ5IEJvc3MgUGV0',
     'TXl0aGljIEJvc3MgUGV0',
     'SW5mZXJubyBEcmFrZQ==',
-    'c2NvcmU=',
+    'cGVya3NGb2xkZXI=',
+    'VmFsdWVCYXNl',
+    'cmVwVGltZUJvb3N0UGVyY2VudA==',
+    'c3RyZW5ndGhHYWluUGVyY2VudA==',
+    'ZHVyYWJpbGl0eUdhaW5QZXJjZW50',
+    'ZHVyYWJpbGl0eQ==',
+    'cmViaXJ0aEdhaW5QZXJjZW50',
     'UkVCSVJUSA==',
     'UEFDSyAvLyAlcyAvLyBwZXRzIGNvbmZpcm1hZG9zOiAlZApUb3RhbCBlcXVpcGFkbzogJWQgLy8gJXM=',
     'T3V0cmEgZmFybSBkZSByZWJpcnRoIGVzdMOhIGF0aXZhLg==',
@@ -1775,7 +1793,6 @@ local __ARASAKA_OBF_STR_DATA_Q7F31A={
     'ZXF1aXBwZWRQb3dlclVw',
     'ZXF1aXBQb3dlclVwRXZlbnQ=',
     'RmFybXMuQm9zc1RlYW0uT2JzZXJ2ZQ==',
-    'cGVya3NGb2xkZXI=',
     'ZXF1aXBQb3dlclVw',
     'dW5lcXVpcFBvd2VyVXA=',
     'Ym9zc0RhbWFnZVBlcmNlbnQ=',
@@ -2067,7 +2084,6 @@ local __ARASAKA_OBF_STR_DATA_Q7F31A={
     'KCVkJWQlZCk=',
     'JTEu',
     'XiUu',
-    'VmFsdWVCYXNl',
     'IChldSk=',
     'U3RhdHVzUGxheWVyQ2hvaWNl',
     'CkA=',
@@ -2163,7 +2179,6 @@ local __ARASAKA_OBF_STR_DATA_Q7F31A={
     'W0FSQVNBS0FdW1JFSk9JTl0gTmFvIGZvaSBwb3NzaXZlbCBzYWx2YXIgYSBwcmVmZXJlbmNpYQ==',
     'TVkgRk9SQ0E6IE9O',
     'Rk9SQ0EgKyBSRUJJUlRIOiBPTg==',
-    'QVVUTyBSRUJJUlRIIFRBUkdFVDogT04=',
     'Q1VTVE9NIFJFQklSVEggQVVUTzogT04=',
     'Q0lDTE8gQ09OVFJPTEFET1I6IE9O',
     'TUFYIEZPUkNBOiBPTg==',
@@ -2285,8 +2300,8 @@ local __ARASAKA_OBF_STR_DATA_Q7F31A={
     'RGlhZ25vc3RpY0hlYXJ0YmVhdA==',
     'W0FSQVNBS0FdW01PRFVMRTpVSV0gRmFsaGE6',
     'U2lzdGVtYSBjYXJyZWdhZG8gZSBwcm9udG8gcGFyYSB1c28u',
-    'VmVsb2NpZGFkZSDDqSBwb2Rlci4gUG9kZXIgw6kgQXJhc2FrYQ==',
-    'W0FSQVNBS0FdW0lOSUNJQUxJWkHDh8ODT10='
+    'VmVsb2NpZGFkZSDDqSBwb2Rlci4gUG9kZXIgw6kgQXJhc2FrYS4=',
+    'W0FSQVNBS0FdW0lOSUNJQUxJWkHDh8ODT10=',
 }
 local __ARASAKA_OBF_STR_POOL_Q7F31A={}
 for i=1,#__ARASAKA_OBF_STR_DATA_Q7F31A do __ARASAKA_OBF_STR_POOL_Q7F31A[i]=__ARASAKA_OBF_DECODE_Q7F31A(__ARASAKA_OBF_STR_DATA_Q7F31A[i]) end
@@ -3106,7 +3121,7 @@ function Core:StartWorker(name, callback)
 	local competing={[(__ARASAKA_OBF_STR_POOL_Q7F31A[973])]=true,[(__ARASAKA_OBF_STR_POOL_Q7F31A[974])]=true,[(__ARASAKA_OBF_STR_POOL_Q7F31A[975])]=true,
 		[(__ARASAKA_OBF_STR_POOL_Q7F31A[976])]=true,[(__ARASAKA_OBF_STR_POOL_Q7F31A[977])]=true,[(__ARASAKA_OBF_STR_POOL_Q7F31A[978])]=true,
 		[(__ARASAKA_OBF_STR_POOL_Q7F31A[979])]=true,[(__ARASAKA_OBF_STR_POOL_Q7F31A[980])]=true}
-	if (self.QuestAgilityTrainingPaused or self.QuestFarmPaused or self.BossFarmPaused)and competing[name]then
+	if (self.QuestAgilityTrainingPaused or self.QuestFarmPaused or self.BossFarmPaused)and competing[name]and name~=(__ARASAKA_OBF_STR_POOL_Q7F31A[973])then
 		return false,(__ARASAKA_OBF_STR_POOL_Q7F31A[981])
 	end
 	if not self:IsAlive() then
@@ -7951,41 +7966,122 @@ end)()
 		end)
 	end
 	startTargetRebirthWorker = function()
-        if not targetRebirthActive or targetRebirthValue <= 0 then
-            Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[973]))
-            return
-        end
-        Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[973]), function(isAlive)
-            Core:BeginFarmTraining(player)
-            while isAlive() and targetRebirthActive and targetRebirthValue > 0 do
-                local leaderstats = player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1007]))
-                local rebirthsVal = leaderstats and leaderstats:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[824]))
-                if rebirthsVal then
-                    if rebirthsVal.Value >= targetRebirthValue then
-                        targetRebirthActive = false
-                        targetRebirthButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1708])
-                        targetRebirthButton.BackgroundColor3 = Color3.fromRGB(14, 14, 14)
-                        break
-                    end
-                    Core:TrainRebirthStep(player, 4)
-                    if Core:GetFarmRebirthProgress(player) then
-                        local rebirthRemote = getRebirthRemote()
-                        Core:QueueFarmRebirth(player, rebirthRemote, function() return isAlive() and targetRebirthActive end)
-                    end
-                end
-                RunService.Heartbeat:Wait()
-            end
-        end)
-    end
-    targetRebirthButton.Activated:Connect(function()
-		playClickSound()
-		if targetRebirthValue <= 0 then return end
-		targetRebirthActive = not targetRebirthActive
-		targetRebirthButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1709]) .. (targetRebirthActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
-		targetRebirthButton.BackgroundColor3 = targetRebirthActive and Color3.fromRGB(40, 120, 40) or Color3.fromRGB(14, 14, 14)
-		if targetRebirthActive then startTargetRebirthWorker() else Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[973])) end
+	if not targetRebirthActive or targetRebirthValue <= 0 then
+		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[973]))
+		return false
+	end
+	if Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[973])) then return true end
+	return Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[973]), function(isAlive)
+		Core:BeginFarmTraining(player)
+		local lastRequestAt = -math.huge
+		while isAlive() and targetRebirthActive and targetRebirthValue > 0 do
+			local ok, finished = pcall(function()
+				local leaderstats = player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1007]))
+				local rebirthsVal = leaderstats and (leaderstats:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[824])) or leaderstats:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1013])))
+				if not rebirthsVal then task.wait(0.15); return false end
+				local currentRebirths = tonumber(rebirthsVal.Value) or 0
+				if currentRebirths >= targetRebirthValue then
+					targetRebirthActive = false
+				targetRebirthButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1708])
+					targetRebirthButton.BackgroundColor3 = Color3.fromRGB(14, 14, 14)
+					return true
+				end
+
+				local canRebirth = Core:GetFarmRebirthProgress(player)
+				if canRebirth then
+					local now = os.clock()
+					if now - lastRequestAt >= 0.25 then
+						lastRequestAt = now
+						local rebirthRemote = getRebirthRemote()
+						if rebirthRemote then
+							local accepted = Core:RequestFarmRebirth(player, rebirthRemote)
+						if accepted then
+							local deadline = os.clock() + 8
+							repeat
+								if not isAlive() or not targetRebirthActive then return false end
+								local latestStats = player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1007]))
+								local latestRebirths = latestStats and (latestStats:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[824])) or latestStats:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1013])))
+								if latestRebirths and (tonumber(latestRebirths.Value) or 0) > currentRebirths then
+									Core:BeginFarmTraining(player)
+									return false
+								end
+								task.wait(0.1)
+							until os.clock() >= deadline
+						end
+					end
+					end
+				else
+					Core:TrainRebirthStep(player, 4)
+				end
+				return false
+			end)
+			if not ok then
+				warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1709]), finished)
+				task.wait(0.25)
+			elseif finished then
+				break
+			else
+				RunService.Heartbeat:Wait()
+			end
+		end
 	end)
-	btnConfigRebirth.Activated:Connect(function()
+end
+targetRebirthButton.Activated:Connect(function()
+	playClickSound()
+	if targetRebirthActive then
+		if Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[973])) then
+			targetRebirthActive = false
+			targetRebirthButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1708])
+			targetRebirthButton.BackgroundColor3 = Color3.fromRGB(14, 14, 14)
+			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[973]))
+		else
+			startTargetRebirthWorker()
+		end
+	else
+		if targetRebirthValue <= 0 then return end
+		targetRebirthActive = true
+		targetRebirthButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1710])
+		targetRebirthButton.BackgroundColor3 = Color3.fromRGB(40, 120, 40)
+		startTargetRebirthWorker()
+	end
+end)
+
+local function claimDailyLoginIfReady()
+	local playerGui = player:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[988]))
+	local dailyGui = playerGui and playerGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+	local dailyPanel = dailyGui and dailyGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1712]))
+	local content = dailyPanel and dailyPanel:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1368]))
+	local rewards = content and content:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1713]))
+	local events = ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]))
+	local remote = events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1714]))
+	if not rewards or not remote or not remote:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1526])) then return false, false end
+	for _, day in ipairs(rewards:GetChildren()) do
+		if day.Name:match((__ARASAKA_OBF_STR_POOL_Q7F31A[1715])) then
+			local base = day:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1716]))
+			local ready = base and base:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1717]), true)
+			local claimed = base and base:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1718]), true)
+			if ready and ready.Visible and claimed and not claimed.Visible then
+				local ok, result = pcall(function() return remote:InvokeServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1719])) end)
+				return true, ok and result == true
+			end
+		end
+	end
+	return false, false
+end
+Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1720]), function(isAlive)
+	local lastClaimAttemptAt = -math.huge
+	while isAlive() do
+		if os.clock() - lastClaimAttemptAt >= 30 then
+			local attempted, claimed = claimDailyLoginIfReady()
+			if attempted then
+				lastClaimAttemptAt = os.clock()
+				if claimed then print((__ARASAKA_OBF_STR_POOL_Q7F31A[1721])) end
+			end
+		end
+		task.wait(5)
+	end
+end)
+btnConfigRebirth.Activated:Connect(function()
 		playClickSound()
 		AbrirJanelaConfigRebirth()
 	end)
@@ -8004,18 +8100,18 @@ end)()
 				if rebirthsVal and strengthVal then
 					local targetStr = 5000 + (rebirthsVal.Value * 2550)
 					local repsBurst = player.MembershipType == Enum.MembershipType.Premium and 6 or 12
-					if lastEquippedState ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[1712]) then
+					if lastEquippedState ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[1722]) then
 						equipCustomSlotsTeam(customFarmingSlots)
-						lastEquippedState = (__ARASAKA_OBF_STR_POOL_Q7F31A[1712])
+						lastEquippedState = (__ARASAKA_OBF_STR_POOL_Q7F31A[1722])
 					end
 					while isAlive() and customRebirthActive and strengthVal.Value < targetStr do
 						Core:TrainRebirthStep(player, repsBurst)
 						task.wait(0.01)
 					end
 					if isAlive() and customRebirthActive and strengthVal.Value >= targetStr then
-						if lastEquippedState ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[1713]) then
+						if lastEquippedState ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[1723]) then
 							equipCustomSlotsTeam(customRebirthSlots)
-							lastEquippedState = (__ARASAKA_OBF_STR_POOL_Q7F31A[1713])
+							lastEquippedState = (__ARASAKA_OBF_STR_POOL_Q7F31A[1723])
 						end
 						local startR = rebirthsVal.Value
 						local rebirthRemote = getRebirthRemote()
@@ -8032,7 +8128,7 @@ end)()
 	btnCustomRebirthToggle.Activated:Connect(function()
 		playClickSound()
 		customRebirthActive = not customRebirthActive
-		btnCustomRebirthToggle.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1714]) .. (customRebirthActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		btnCustomRebirthToggle.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1724]) .. (customRebirthActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnCustomRebirthToggle.BackgroundColor3 = customRebirthActive and Color3.fromRGB(40, 160, 40) or Color3.fromRGB(180, 30, 30)
 		if customRebirthActive then startCustomRebirthWorker() else Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[974])) end
 		refreshTrainingWatchdog()
@@ -8057,7 +8153,7 @@ end)()
 	btnRepsOnly.Activated:Connect(function()
 		playClickSound()
 		autoRepsActive = not autoRepsActive
-		btnRepsOnly.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1715]) .. (autoRepsActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		btnRepsOnly.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1727]) .. (autoRepsActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnRepsOnly.BackgroundColor3 = autoRepsActive and Color3.fromRGB(40, 160, 40) or Color3.fromRGB(180, 30, 30)
 		if autoRepsActive then startAutoRepsWorker() else Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[975])) end
 		refreshTrainingWatchdog()
@@ -8092,7 +8188,7 @@ end)()
     btnUnifiedFarm.Activated:Connect(function()
 		playClickSound()
 		autoUnifiedFarmActive = not autoUnifiedFarmActive
-		btnUnifiedFarm.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1716]) .. (autoUnifiedFarmActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		btnUnifiedFarm.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1728]) .. (autoUnifiedFarmActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnUnifiedFarm.BackgroundColor3 = autoUnifiedFarmActive and Color3.fromRGB(40, 160, 40) or Color3.fromRGB(180, 30, 30)
 		if autoUnifiedFarmActive then startUnifiedFarmWorker() else
             Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[976]))
@@ -8134,9 +8230,9 @@ end)()
 		end
 	end)()
 	local PackTeam=(function()
-		local api={Phase=(__ARASAKA_OBF_STR_POOL_Q7F31A[1717]),Wanted={},Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[940])}
+		local api={Phase=(__ARASAKA_OBF_STR_POOL_Q7F31A[1729]),Wanted={},Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[940])}
 		local status=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[952]),farmRebirthScroll)
-		status.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1718]);status.Size=UDim2.new(1,-6,0,54)
+		status.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1730]);status.Size=UDim2.new(1,-6,0,54)
 		status.BackgroundTransparency=1;status.Font=Enum.Font.Gotham;status.TextSize=14
 		status.TextWrapped=true;status.TextXAlignment=Enum.TextXAlignment.Left
 		status.TextColor3=Color3.fromRGB(195,200,215)
@@ -8146,52 +8242,69 @@ end)()
 		pcall(function()globalFunctions=require(ReplicatedStorage.shared.modules.GlobalFunctions)end)
 		local function equipped()
 			local result,seen={},{};local folder=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1387]))
-			local slots=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1719]))
+			local slots=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1731]))
 			if slots and folder then for _,slot in ipairs(slots:GetChildren())do
-				local reference=slot:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1720]))
-				local pet=reference and reference:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1721]))and reference.Value
+				local reference=slot:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1732]))
+				local pet=reference and reference:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1733]))and reference.Value
 				if pet and pet:IsDescendantOf(folder)and not seen[pet]then seen[pet]=true;table.insert(result,pet)end
 			end end
 			return result
 		end
 		local function getPetCapacity()
-			local slots=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1719]))
+			local slots=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1731]))
 			if slots then
 				local count=#slots:GetChildren()
 				if count>0 then return count end
 			end
 			local count=0
-			local passes=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1722]))
+			local passes=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1734]))
 			if player.MembershipType==Enum.MembershipType.Premium then count+=1 end
-			if passes and passes:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1723])) then count+=2 end
-			if passes and passes:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1724])) then count+=3 end
-			count+=tonumber(player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1725]))) or 0
-			if player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))==1 then count+=1 end
-			if player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1727]))==1 then count+=1 end
+			if passes and passes:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1735])) then count+=2 end
+			if passes and passes:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1736])) then count+=3 end
+			count+=tonumber(player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1737]))) or 0
+			if player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1738]))==1 then count+=1 end
+			if player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1739]))==1 then count+=1 end
 			return math.max(2,2+count)
 		end
 		local packStats = {
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1728])] = {repSpeed = 20, strength = 0, durability = 0, rebirth = 0},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1729])] = {repSpeed = 15, strength = 0, durability = 0, rebirth = 0},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1730])] = {repSpeed = 0, strength = 25, durability = 15, rebirth = 0},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1731])] = {repSpeed = 0, strength = 0, durability = 0, rebirth = 2},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1732])] = {repSpeed = 0, strength = 0, durability = 0, rebirth = 2},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1733])] = {repSpeed = 0, strength = 0, durability = 0, rebirth = 2},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1734])] = {repSpeed = 0, strength = 25, durability = 25, rebirth = 0},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1735])] = {repSpeed = 5, strength = 0, durability = 0, rebirth = 0},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1736])] = {repSpeed = 7, strength = 0, durability = 0, rebirth = 0},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1737])] = {repSpeed = 10, strength = 0, durability = 0, rebirth = 0},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1738])] = {repSpeed = 10, strength = 7, durability = 0, rebirth = 0},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1739])] = {repSpeed = 10, strength = 10, durability = 0, rebirth = 0},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1740])] = {repSpeed = 10, strength = 20, durability = 0, rebirth = 0},
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1741])] = {repSpeed = 40, strength = 0, durability = 0, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1740])] = {repSpeed = 20, strength = 0, durability = 0, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1741])] = {repSpeed = 15, strength = 0, durability = 0, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1742])] = {repSpeed = 0, strength = 25, durability = 15, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1743])] = {repSpeed = 0, strength = 0, durability = 0, rebirth = 2},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1744])] = {repSpeed = 0, strength = 0, durability = 0, rebirth = 2},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1745])] = {repSpeed = 0, strength = 0, durability = 0, rebirth = 2},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1746])] = {repSpeed = 0, strength = 25, durability = 25, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1747])] = {repSpeed = 5, strength = 0, durability = 0, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1748])] = {repSpeed = 7, strength = 0, durability = 0, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1749])] = {repSpeed = 10, strength = 0, durability = 0, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1750])] = {repSpeed = 10, strength = 7, durability = 0, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1751])] = {repSpeed = 10, strength = 10, durability = 0, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1752])] = {repSpeed = 10, strength = 20, durability = 0, rebirth = 0},
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[1753])] = {repSpeed = 40, strength = 0, durability = 0, rebirth = 0},
 		}
+		local function petStats(pet)
+			local base=packStats[pet.Name] or {repSpeed=0,strength=0,durability=0,rebirth=0}
+			local result={repSpeed=base.repSpeed or 0,strength=base.strength or 0,
+				durability=base.durability or 0,rebirth=base.rebirth or 0}
+			local perks=pet:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1754]))
+			if perks then
+				local function read(name)
+					local value=perks:FindFirstChild(name)
+					return value and value:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1755])) and tonumber(value.Value) or nil
+				end
+				result.repSpeed=math.max(result.repSpeed,read((__ARASAKA_OBF_STR_POOL_Q7F31A[1756])) or 0)
+				result.strength=math.max(result.strength,read((__ARASAKA_OBF_STR_POOL_Q7F31A[1757])) or read((__ARASAKA_OBF_STR_POOL_Q7F31A[1556])) or 0)
+				result.durability=math.max(result.durability,read((__ARASAKA_OBF_STR_POOL_Q7F31A[1758])) or read((__ARASAKA_OBF_STR_POOL_Q7F31A[1759])) or 0)
+				result.rebirth=math.max(result.rebirth,read((__ARASAKA_OBF_STR_POOL_Q7F31A[1760])) or read((__ARASAKA_OBF_STR_POOL_Q7F31A[1723])) or 0)
+			end
+			return result
+		end
 		local function selectTeam(folder,phase,capacity)
 			local pool,team,chosen,rep = {},{},{},0
 			for _,tier in ipairs(folder:GetChildren()) do
 				for _,pet in ipairs(tier:GetChildren()) do
-					local stats = packStats[pet.Name]
-					if stats and pet:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1379])) then
+					local stats = petStats(pet)
+					if pet:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1379])) and (stats.repSpeed>0 or stats.strength>0 or stats.durability>0 or stats.rebirth>0) then
 						table.insert(pool,{pet=pet,rep=stats.repSpeed,score=stats.strength+stats.durability,
 							rebirth=stats.rebirth,index=#pool+1})
 					end
@@ -8205,7 +8318,7 @@ end)()
 				end)
 				for _,item in ipairs(pool) do
 					if #team>=capacity then break end
-					if item[key]>0 and not chosen[item.pet] and (key~=(__ARASAKA_OBF_STR_POOL_Q7F31A[1027]) or rep<100) then
+					if item[key]>0 and not chosen[item.pet] then
 						chosen[item.pet]=true
 						table.insert(team,item.pet)
 						rep+=item.rep
@@ -8214,9 +8327,8 @@ end)()
 			end
 			if phase==(__ARASAKA_OBF_STR_POOL_Q7F31A[709]) then
 				pick((__ARASAKA_OBF_STR_POOL_Q7F31A[1027]))
-				pick((__ARASAKA_OBF_STR_POOL_Q7F31A[1742]))
-			elseif phase==(__ARASAKA_OBF_STR_POOL_Q7F31A[1743]) then
-				pick((__ARASAKA_OBF_STR_POOL_Q7F31A[1713]))
+			elseif phase==(__ARASAKA_OBF_STR_POOL_Q7F31A[1761]) then
+				pick((__ARASAKA_OBF_STR_POOL_Q7F31A[1723]))
 			end
 			return team,chosen,rep
 		end
@@ -8224,48 +8336,59 @@ end)()
 			local list=equipped();local compatible=0
 			for _,pet in ipairs(list)do if api.Wanted[pet]then compatible+=1 end end
 			local shown=overlordRebirthActive and compatible or #list
-			status.Text=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1744]),api.Phase,shown,#list,api.Note)
+			status.Text=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1762]),api.Phase,shown,#list,api.Note)
 		end
 		function api.SetActive(active)
-			if not active then api.Phase=(__ARASAKA_OBF_STR_POOL_Q7F31A[1717]);api.Wanted={};api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[940])end;paint()
+			if not active then api.Phase=(__ARASAKA_OBF_STR_POOL_Q7F31A[1729]);api.Wanted={};api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[940])end;paint()
 		end
 		function api.Equip(phase,alive)
-			if targetRebirthActive then api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[1745]);paint();return false end
+			if targetRebirthActive then api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[1763]);paint();return false end
 			local function cancelled()return not Core:IsAlive()or not overlordRebirthActive or(alive and not alive())end
 			local function waitFor(check,seconds)
 				local finish=os.clock()+seconds
 				repeat if cancelled()then return false end;if check()then return true end;task.wait(.01)until os.clock()>=finish
 				return not cancelled()and check()
 			end
-			local events=ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]));local event=events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1746]))
+			local events=ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]));local event=events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1764]))
 			local folder=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1387]))
 			if not event or not folder or cancelled()then return false end
-			api.Phase=phase;api.Wanted={};api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[1747])
+			api.Phase=phase;api.Wanted={};api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[1765])
 			local capacity=getPetCapacity()
 			local eligible=0
 			for _,tier in ipairs(folder:GetChildren()) do
-				for _,pet in ipairs(tier:GetChildren()) do if packStats[pet.Name] and pet:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1379])) then eligible+=1 end end
+				for _,pet in ipairs(tier:GetChildren()) do
+					local stats=petStats(pet)
+					if pet:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1379])) and (phase==(__ARASAKA_OBF_STR_POOL_Q7F31A[1761]) and stats.rebirth>0 or phase==(__ARASAKA_OBF_STR_POOL_Q7F31A[709]) and (stats.repSpeed>0 or stats.strength>0 or stats.durability>0)) then eligible+=1 end
+				end
 			end
 			capacity=math.min(capacity,eligible)
 			local desired,wanted,rep=selectTeam(folder,phase,capacity)
 			api.Wanted=wanted
 			if #desired==0 then
-				api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[1748])
+				api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[1766])
 				paint();return not cancelled()
 			end
 			
-			for _,pet in ipairs(equipped())do
+			local function request(action,pet)
 				if cancelled()then return false end
-				if not wanted[pet]then pcall(function()event:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1673]),pet)end)end
+				local ok=pcall(function()event:FireServer(action,pet)end)
+				return ok
+			end
+			local function pacedRequest(action,pet)
+				if not request(action,pet)then return false end
+				return true
+			end
+			for _,pet in ipairs(equipped())do
+				if not wanted[pet] and not pacedRequest((__ARASAKA_OBF_STR_POOL_Q7F31A[1673]),pet)then return false end
 			end
 			if not waitFor(function()
 				for _,pet in ipairs(equipped())do if not wanted[pet]then return false end end
 				return true
-			end,1)then api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[1749]);paint();return false end
+			end,.6)then api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[1767]);paint();return false end
 			local current={};for _,pet in ipairs(equipped())do current[pet]=true end
 			for _,pet in ipairs(desired)do
 				if cancelled()then return false end
-				if not current[pet]then pcall(function()event:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1674]),pet)end)end
+				if not current[pet]then pacedRequest((__ARASAKA_OBF_STR_POOL_Q7F31A[1674]),pet)end
 			end
 			local function teamConfirmed()
 				local list=equipped();local actual={}
@@ -8273,28 +8396,39 @@ end)()
 				for _,pet in ipairs(desired)do if not actual[pet]then return false end end
 				return #list==#desired
 			end
-			if not waitFor(teamConfirmed,.25)then
+			if not waitFor(teamConfirmed,.35)then
+				for attempt=1,2 do
+					local actualNow={};for _,pet in ipairs(equipped())do actualNow[pet]=true end
+					local missing=0
+					for _,pet in ipairs(desired)do if not actualNow[pet]then
+						missing+=1
+						if not pacedRequest((__ARASAKA_OBF_STR_POOL_Q7F31A[1674]),pet)then return false end
+					end end
+					if missing==0 or waitFor(teamConfirmed,0.25)then break end
+				end
+			end
+			if not teamConfirmed()then
 				
 				
 				local actual,actualRep={},0
 				for _,pet in ipairs(equipped())do
 					if wanted[pet]then
 						actual[pet]=true
-						local stats=packStats[pet.Name];actualRep+=stats and stats.repSpeed or 0
-					else api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[1750]);paint();return false end
+					local stats=petStats(pet);actualRep+=stats.repSpeed or 0
+					else api.Note=(__ARASAKA_OBF_STR_POOL_Q7F31A[1768]);paint();return false end
 				end
 				local requiredRep=math.min(100,rep)
 				if #equipped()==0 or (phase==(__ARASAKA_OBF_STR_POOL_Q7F31A[709]) and actualRep<requiredRep)then
-					api.Note=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1751]),#equipped(),#desired);paint();return false
+					api.Note=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1769]),#equipped(),#desired);paint();return false
 				end
 				api.Wanted=actual
-				api.Note=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1752]),#equipped(),#desired)
+				api.Note=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1770]),#equipped(),#desired)
 			else
-				api.Note=phase==(__ARASAKA_OBF_STR_POOL_Q7F31A[709]) and ((__ARASAKA_OBF_STR_POOL_Q7F31A[1753])..rep..(__ARASAKA_OBF_STR_POOL_Q7F31A[1754])) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1755])
+				api.Note=phase==(__ARASAKA_OBF_STR_POOL_Q7F31A[709]) and ((__ARASAKA_OBF_STR_POOL_Q7F31A[1771])..rep..(__ARASAKA_OBF_STR_POOL_Q7F31A[1772])) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1773])
 			end
 			paint();return true
 		end
-		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1756]),function(alive)
+		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1774]),function(alive)
 			while alive()do paint();task.wait(.3)end
 		end)
 		paint();return api
@@ -8303,7 +8437,7 @@ end)()
 		return PackTeam.Equip((__ARASAKA_OBF_STR_POOL_Q7F31A[709]),alive)
 	end
 	local function equipRebirthPetsOverlord(alive)
-		return PackTeam.Equip((__ARASAKA_OBF_STR_POOL_Q7F31A[1743]),alive)
+		return PackTeam.Equip((__ARASAKA_OBF_STR_POOL_Q7F31A[1761]),alive)
 	end
 
 	startOverlordWorker = function()
@@ -8327,7 +8461,7 @@ end)()
 				end
 				if isAlive() and overlordRebirthActive and strengthVal.Value >= targetStr then
 					while isAlive() and overlordRebirthActive and strengthVal.Value >= targetStr
-						and not equipRebirthPetsOverlord(isAlive) do task.wait(1) end
+						and not equipRebirthPetsOverlord(isAlive) do task.wait(0.1) end
 					if not isAlive() or not overlordRebirthActive or strengthVal.Value < targetStr then continue end
 					local startR = rebirthsVal.Value
 					local rebirthRemote = getRebirthRemote()
@@ -8346,30 +8480,30 @@ btnOverlordRebirth.Activated:Connect(function()
 		playClickSound()
 		overlordRebirthActive = not overlordRebirthActive
 		PackTeam.SetActive(overlordRebirthActive)
-		btnOverlordRebirth.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1757]) .. (overlordRebirthActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		btnOverlordRebirth.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1775]) .. (overlordRebirthActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnOverlordRebirth.BackgroundColor3 = overlordRebirthActive and Color3.fromRGB(40, 160, 40) or Color3.fromRGB(180, 30, 30)
 		if overlordRebirthActive then startOverlordWorker() else Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[978])) end
 	end)
 	local SILENCE_FARM_PETS = {
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1728])] = {repSpeed = 20, strength = 0, durability = 0, rebirth = 0},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1729])] = {repSpeed = 15, strength = 0, durability = 0, rebirth = 0},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1730])] = {repSpeed = 0, strength = 25, durability = 15, rebirth = 0},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1732])] = {repSpeed = 0, strength = 0, durability = 0, rebirth = 2},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1733])] = {repSpeed = 0, strength = 0, durability = 0, rebirth = 2},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1734])] = {repSpeed = 0, strength = 25, durability = 25, rebirth = 0},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1735])] = {repSpeed = 5, strength = 0, durability = 0, rebirth = 0},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1736])] = {repSpeed = 7, strength = 0, durability = 0, rebirth = 0},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1737])] = {repSpeed = 10, strength = 0, durability = 0, rebirth = 0},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1738])] = {repSpeed = 10, strength = 7, durability = 0, rebirth = 0},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1739])] = {repSpeed = 10, strength = 10, durability = 0, rebirth = 0},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1740])] = {repSpeed = 10, strength = 20, durability = 0, rebirth = 0},
-		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1741])] = {repSpeed = 40, strength = 0, durability = 0, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1740])] = {repSpeed = 20, strength = 0, durability = 0, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1741])] = {repSpeed = 15, strength = 0, durability = 0, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1742])] = {repSpeed = 0, strength = 25, durability = 15, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1744])] = {repSpeed = 0, strength = 0, durability = 0, rebirth = 2},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1745])] = {repSpeed = 0, strength = 0, durability = 0, rebirth = 2},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1746])] = {repSpeed = 0, strength = 25, durability = 25, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1747])] = {repSpeed = 5, strength = 0, durability = 0, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1748])] = {repSpeed = 7, strength = 0, durability = 0, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1749])] = {repSpeed = 10, strength = 0, durability = 0, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1750])] = {repSpeed = 10, strength = 7, durability = 0, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1751])] = {repSpeed = 10, strength = 10, durability = 0, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1752])] = {repSpeed = 10, strength = 20, durability = 0, rebirth = 0},
+		[(__ARASAKA_OBF_STR_POOL_Q7F31A[1753])] = {repSpeed = 40, strength = 0, durability = 0, rebirth = 0},
 	}
 	local FARM_OP_MAX_PETS = MAX_EQUIPPED_PETS
 	local FARM_OP_TARGET_REP_SPEED = 100
 	local function getFarmOpEquipEvent()
 		local rEvents = ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]))
-		return rEvents and rEvents:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1746]))
+		return rEvents and rEvents:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1764]))
 	end
 	local function unequipFarmOpConfiguredPets()
 		local petsFolder = player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1387]))
@@ -8463,7 +8597,7 @@ btnOverlordRebirth.Activated:Connect(function()
 	local function getCurrentPingMs()
 		local ok, value = pcall(function()
 			local stats = game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[995]))
-			local item = stats.Network.ServerStatsItem[(__ARASAKA_OBF_STR_POOL_Q7F31A[1758])]
+			local item = stats.Network.ServerStatsItem[(__ARASAKA_OBF_STR_POOL_Q7F31A[1776])]
 			return item:GetValue()
 		end)
 		return ok and tonumber(value) or 0
@@ -8524,8 +8658,8 @@ btnOverlordRebirth.Activated:Connect(function()
 	btnFarmOpControlled.Activated:Connect(function()
 		playClickSound()
 		farmOpControlledCycle = not farmOpControlledCycle
-		btnFarmOpControlled.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1759])
-			.. (farmOpControlledCycle and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		btnFarmOpControlled.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1777])
+			.. (farmOpControlledCycle and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnFarmOpControlled.BackgroundColor3 = farmOpControlledCycle
 			and Color3.fromRGB(40, 160, 40)
 			or Color3.fromRGB(14, 14, 14)
@@ -8534,17 +8668,17 @@ btnOverlordRebirth.Activated:Connect(function()
 		playClickSound()
 		if farmOpActive then
 			stopFarmOp()
-			btnFarmOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1760])
+			btnFarmOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1778])
 			btnFarmOp.BackgroundColor3 = Color3.fromRGB(14, 14, 14)
 		else
 			if mainStrengthOpActive then
 				mainStrengthOpActive = false
 				Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[980]))
-				btnMainStrengthOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1761])
+				btnMainStrengthOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1779])
 				btnMainStrengthOp.BackgroundColor3 = Color3.fromRGB(14, 14, 14)
 			end
 			farmOpActive = true
-			btnFarmOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1762])
+			btnFarmOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1780])
 			btnFarmOp.BackgroundColor3 = Color3.fromRGB(40, 160, 40)
 			startFarmOp()
 		end
@@ -8616,7 +8750,7 @@ return A
 		mainStrengthState=MainStrengthAdaptive.New(os.clock())
 	end
 	local function readMainStrengthPing()
-		local ok,value=pcall(function()return game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[995])).Network.ServerStatsItem[(__ARASAKA_OBF_STR_POOL_Q7F31A[1758])]:GetValue()end)
+		local ok,value=pcall(function()return game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[995])).Network.ServerStatsItem[(__ARASAKA_OBF_STR_POOL_Q7F31A[1776])]:GetValue()end)
 		if ok and type(value)==(__ARASAKA_OBF_STR_POOL_Q7F31A[994])and value==value and value>=0 and value<math.huge then return value end
 	end
 	startMainStrengthOp=function()
@@ -8650,17 +8784,17 @@ return A
 		if mainStrengthOpActive then
 			if farmOpActive then
 				stopFarmOp()
-				btnFarmOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1760])
+				btnFarmOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1778])
 				btnFarmOp.BackgroundColor3 = Color3.fromRGB(14, 14, 14)
 			end
-			btnMainStrengthOp:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1763]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1764]))
-			btnMainStrengthOp:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1765]),480)
-			btnMainStrengthOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1766])
+			btnMainStrengthOp:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1781]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1782]))
+			btnMainStrengthOp:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1783]),480)
+			btnMainStrengthOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1784])
 			btnMainStrengthOp.BackgroundColor3 = Color3.fromRGB(40, 160, 40)
 			startMainStrengthOp()
 		else
 			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[980]))
-			btnMainStrengthOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1761])
+			btnMainStrengthOp.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1779])
 			btnMainStrengthOp.BackgroundColor3 = Color3.fromRGB(14, 14, 14)
 		end
 	end)
@@ -8695,9 +8829,9 @@ return A
 		if not character then return nil end
 		local humanoid = character:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004]))
 		if humanoid and humanoid.Health > 0 then
-			local currentTool = character:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1767]))
+			local currentTool = character:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1785]))
 			if not currentTool then
-				local backpackPunch = player.Backpack:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1767]))
+				local backpackPunch = player.Backpack:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1785]))
 				if backpackPunch then humanoid:EquipTool(backpackPunch); return backpackPunch end
 			else return currentTool end
 		end
@@ -8709,7 +8843,7 @@ return A
 	local function getPromptPosition(prompt)
 		if not prompt or not prompt.Parent then return nil end
 		local parent = prompt.Parent
-		if parent:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1768])) then
+		if parent:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1786])) then
 			local bp = parent.Parent
 			if bp and bp:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[999])) then
 				return bp.Position
@@ -8739,7 +8873,7 @@ return A
 		end)
 	end
 	local bossTeamStatus=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[952]),farmBossScroll)
-	bossTeamStatus.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1769]);bossTeamStatus.LayoutOrder=1
+	bossTeamStatus.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1787]);bossTeamStatus.LayoutOrder=1
 	bossTeamStatus.Size=UDim2.new(1,-6,0,58);bossTeamStatus.BackgroundTransparency=1
 	bossTeamStatus.Font=Enum.Font.Gotham;bossTeamStatus.TextSize=14
 	bossTeamStatus.TextWrapped=true;bossTeamStatus.TextXAlignment=Enum.TextXAlignment.Left
@@ -8751,9 +8885,9 @@ local function MountBossDamageTeam(Core,p,report)
     local pets,auras,slots,auraValue,event,auraEvent
     local function refreshDependencies()
         pets=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1387]));auras=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1664]))
-        slots=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1719]));auraValue=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1770]))
+        slots=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1731]));auraValue=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1788]))
         local remotes=game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[1])):FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]))
-        event=remotes and remotes:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1746]));auraEvent=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1771]))
+        event=remotes and remotes:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1764]));auraEvent=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1789]))
         return pets~=nil and slots~=nil and event~=nil
     end
     refreshDependencies()
@@ -8769,7 +8903,7 @@ local function MountBossDamageTeam(Core,p,report)
         end end
         return out
     end
-    Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1772]),function(isAlive)
+    Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1790]),function(isAlive)
         while isAlive()do
             local now=os.clock();local current=stats()
             if not ctrl.Snapshot then for key,value in pairs(current)do if observed[key]and value>observed[key]then lastGain[key]=now end end end
@@ -8778,16 +8912,16 @@ local function MountBossDamageTeam(Core,p,report)
     end)
     local function owned(item,folder)return item and item.Parent and item:IsDescendantOf(folder)end
     local function perk(item,key)
-        local folder=item:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1773]));local value=folder and folder:FindFirstChild(key)
+        local folder=item:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1754]));local value=folder and folder:FindFirstChild(key)
         return value and tonumber(value.Value)or 0
     end
     local function equipped()
         if not slots then return nil end
         local out={};local seen={}
         for _,slot in ipairs(slots:GetChildren())do
-            local ref=slot:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1720]));local pet=ref and ref:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1721]))and ref.Value
+            local ref=slot:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1732]));local pet=ref and ref:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1733]))and ref.Value
             if owned(pet,pets)and not seen[pet]then seen[pet]=true;table.insert(out,pet)
-            elseif slot:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1721]))and slot.Value and not pet then return nil end
+            elseif slot:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1733]))and slot.Value and not pet then return nil end
         end
         return out
     end
@@ -8827,28 +8961,28 @@ local function MountBossDamageTeam(Core,p,report)
         if not auraValue or not auraEvent then return aura==nil end
         if aura and(not auras or not owned(aura,auras))then return false end
         if auraValue.Value==aura then return true end
-        if aura then auraEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1774]),aura)else auraEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1775]))end
+        if aura then auraEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1791]),aura)else auraEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1792]))end
         return waitFor(function()return auraValue.Value==aura end,2,abort)
     end
     local function capacity()
-        local count=2;local passes=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1722]))
+        local count=2;local passes=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1734]))
         if p.MembershipType==Enum.MembershipType.Premium then count+=1 end
-        if passes and passes:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1723]))then count+=2 end
-        if passes and passes:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1724]))then count+=3 end
-        count+=tonumber(p:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1725])))or 0
-        if p:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))==1 then count+=1 end
-        if p:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1727]))==1 then count+=1 end
+        if passes and passes:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1735]))then count+=2 end
+        if passes and passes:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1736]))then count+=3 end
+        count+=tonumber(p:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1737])))or 0
+        if p:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1738]))==1 then count+=1 end
+        if p:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1739]))==1 then count+=1 end
         return math.clamp(count,2,13)
     end
     local function best(folder,limit)
         local list={};if not folder then return list end
         for _,tier in ipairs(folder:GetChildren())do for _,item in ipairs(tier:GetChildren())do
-            if(item:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1379]))or item:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1670])))and perk(item,(__ARASAKA_OBF_STR_POOL_Q7F31A[1776]))>0 then table.insert(list,item)end
+            if(item:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1379]))or item:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1670])))and perk(item,(__ARASAKA_OBF_STR_POOL_Q7F31A[1793]))>0 then table.insert(list,item)end
         end end
         table.sort(list,function(a,b)
-            local x,y=perk(a,(__ARASAKA_OBF_STR_POOL_Q7F31A[1776])),perk(b,(__ARASAKA_OBF_STR_POOL_Q7F31A[1776]));if x~=y then return x>y end
-            local ad,bd=perk(a,(__ARASAKA_OBF_STR_POOL_Q7F31A[1777])),perk(b,(__ARASAKA_OBF_STR_POOL_Q7F31A[1777]));if ad~=bd then return ad>bd end
-            return tostring(a:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1778]))or a.Name)<tostring(b:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1778]))or b.Name)
+            local x,y=perk(a,(__ARASAKA_OBF_STR_POOL_Q7F31A[1793])),perk(b,(__ARASAKA_OBF_STR_POOL_Q7F31A[1793]));if x~=y then return x>y end
+            local ad,bd=perk(a,(__ARASAKA_OBF_STR_POOL_Q7F31A[1794])),perk(b,(__ARASAKA_OBF_STR_POOL_Q7F31A[1794]));if ad~=bd then return ad>bd end
+            return tostring(a:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1795]))or a.Name)<tostring(b:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1795]))or b.Name)
         end)
         while #list>limit do table.remove(list)end
         return list
@@ -8868,7 +9002,7 @@ local function MountBossDamageTeam(Core,p,report)
     end
     local function trainingSource(root,hum)
         local treadmill=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1016]))
-        local belt=treadmill and treadmill:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1721]))and treadmill.Value
+        local belt=treadmill and treadmill:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1733]))and treadmill.Value
         if belt and belt.Parent then return (__ARASAKA_OBF_STR_POOL_Q7F31A[1641]),nil,belt,nil end
         local machine=machineAt(root,hum)
         if machine then return (__ARASAKA_OBF_STR_POOL_Q7F31A[1642]),machine,nil,nil end
@@ -8878,15 +9012,15 @@ local function MountBossDamageTeam(Core,p,report)
     end
     local function performPrepare(abort,options)
         if abort and abort()then return false end
-        if not refreshDependencies()then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1779]));return false end
+        if not refreshDependencies()then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1796]));return false end
         if ctrl.Ready and ctrl.Snapshot then return true end
         local char=p.Character;local hum=char and char:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004]));local root=char and char:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
-        if not root or not hum or hum.Health<=0 then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1780]));return false end
+        if not root or not hum or hum.Health<=0 then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1797]));return false end
         
         if not ctrl.Snapshot then
             local old=equipped()
-            if not old then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1781]));return false end
-            Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1782]));serial+=1
+            if not old then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1798]));return false end
+            Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1799]));serial+=1
             local required={};for key,at in pairs(lastGain)do if os.clock()-at<=5 then required[key]=true end end
             local kind,machine,treadmill,tool=trainingSource(root,hum)
             ctrl.Snapshot={pets=old,aura=auraValue and auraValue.Value or nil,position=root.CFrame,machine=machine,treadmill=treadmill,
@@ -8899,7 +9033,7 @@ local function MountBossDamageTeam(Core,p,report)
         if not saved.detached then
             if not saved.jumpStarted then
                 saved.jumpStarted=true
-                status((__ARASAKA_OBF_STR_POOL_Q7F31A[1783]))
+                status((__ARASAKA_OBF_STR_POOL_Q7F31A[1800]))
                 hum.Jump=true;hum.Sit=false;hum:ChangeState(Enum.HumanoidStateType.Jumping);hum:UnequipTools()
                 task.wait(.18);if abort and abort()then return false end
                 if saved.trainingKind==(__ARASAKA_OBF_STR_POOL_Q7F31A[1641])then
@@ -8912,7 +9046,7 @@ local function MountBossDamageTeam(Core,p,report)
                 return hum.SeatPart==nil and char:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1017]))~=true
                     and(not mount or mount.Value==nil)and(not belt or belt.Value==nil)
             end,3,abort)then
-                status((__ARASAKA_OBF_STR_POOL_Q7F31A[1784]))
+                status((__ARASAKA_OBF_STR_POOL_Q7F31A[1801]))
                 hum.Jump=true;hum.Sit=false
                 return false
             end
@@ -8920,10 +9054,10 @@ local function MountBossDamageTeam(Core,p,report)
         end
         local team=best(pets,capacity());local aura=best(auras,1)[1]
         if #team==0 then team=saved.pets end
-        status((__ARASAKA_OBF_STR_POOL_Q7F31A[1785]))
+        status((__ARASAKA_OBF_STR_POOL_Q7F31A[1802]))
         if not switchDamagePets(team,abort,options and options.UnequipBeforeJump and not saved.petAttempted)then
             saved.petAttempted=true
-            status((__ARASAKA_OBF_STR_POOL_Q7F31A[1786]))
+            status((__ARASAKA_OBF_STR_POOL_Q7F31A[1803]))
             return false
         end
         saved.petAttempted=true
@@ -8931,14 +9065,14 @@ local function MountBossDamageTeam(Core,p,report)
         if aura and not auraAction(aura,abort)then
             if abort and abort()then return false end
             saved.auraAttempts=(saved.auraAttempts or 0)+1
-            if saved.auraAttempts<3 then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1787]));return false end
+            if saved.auraAttempts<3 then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1804]));return false end
             
             auraPending=true
         end
         if abort and abort()then return false end
         if p.Character~=char or hum.Health<=0 then return false end
         ctrl.Ready=true
-        status((auraPending and (__ARASAKA_OBF_STR_POOL_Q7F31A[1788])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1789]))..(__ARASAKA_OBF_STR_POOL_Q7F31A[1160])..#team..(__ARASAKA_OBF_STR_POOL_Q7F31A[1790])..saved.trainingKind)
+        status((auraPending and (__ARASAKA_OBF_STR_POOL_Q7F31A[1805])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1806]))..(__ARASAKA_OBF_STR_POOL_Q7F31A[1160])..#team..(__ARASAKA_OBF_STR_POOL_Q7F31A[1807])..saved.trainingKind)
         return true
     end
     function ctrl.Prepare(abort,options)
@@ -8946,14 +9080,14 @@ local function MountBossDamageTeam(Core,p,report)
         ctrl.Preparing=true
         local ok,result=pcall(performPrepare,abort,options)
         ctrl.Preparing=false
-        if not ok then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1791]));warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1792]),result)end
+        if not ok then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1808]));warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1809]),result)end
         return ok and result==true
     end
     function ctrl.Restore(abort)
         ctrl.Ready=false
         local saved=ctrl.Snapshot;if not saved then return true end
-        if not refreshDependencies()then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1793]));return false end
-        status((__ARASAKA_OBF_STR_POOL_Q7F31A[1794]))
+        if not refreshDependencies()then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1810]));return false end
+        status((__ARASAKA_OBF_STR_POOL_Q7F31A[1811]))
         local root,hum
         if not waitFor(function()
             local char=p.Character;root=char and char:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]));hum=char and char:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004]))
@@ -8962,7 +9096,7 @@ local function MountBossDamageTeam(Core,p,report)
         root.Anchored=false;hum.PlatformStand=false;hum:UnequipTools()
         root.CFrame=saved.position;root.AssemblyLinearVelocity=Vector3.zero;root.AssemblyAngularVelocity=Vector3.zero
         task.wait(.25)
-        if not switchDamagePets(saved.pets,abort,false)then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1795]));return false end
+        if not switchDamagePets(saved.pets,abort,false)then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1812]));return false end
         if not auraAction(saved.aura,abort)then return false end
         local final=equipped();if not final or #final~=#saved.pets then return false end
         if(root.Position-saved.position.Position).Magnitude>15 then root.CFrame=saved.position end
@@ -8970,25 +9104,25 @@ local function MountBossDamageTeam(Core,p,report)
             local char=p.Character;local backpack=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1019]))
             local tool=saved.tool
             if not tool or not tool.Parent then tool=char:FindFirstChild(saved.toolName)or(backpack and backpack:FindFirstChild(saved.toolName))end
-            if not tool or not tool:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1015]))then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1796]));return false end
+            if not tool or not tool:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1015]))then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1813]));return false end
             if tool.Parent~=char then hum:EquipTool(tool)end
             if not waitFor(function()return tool.Parent==char end,1,abort)then return false end
             
             if saved.wasTraining then pcall(function()tool:Activate()end)end
         end
         if saved.trainingReturn and not Core:RestoreTrainingReturn(p,saved.trainingReturn,abort)then
-            status((__ARASAKA_OBF_STR_POOL_Q7F31A[1797]));return false
+            status((__ARASAKA_OBF_STR_POOL_Q7F31A[1814]));return false
         end
         ctrl.Snapshot=nil;ctrl.Returned=saved
-        status((__ARASAKA_OBF_STR_POOL_Q7F31A[1798]))
+        status((__ARASAKA_OBF_STR_POOL_Q7F31A[1815]))
         return true
     end
     function ctrl.VerifyTraining()
         local saved=ctrl.Returned;if not saved then return end
         ctrl.Returned=nil;local token=serial
-        Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1782]),function(isAlive)
+        Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1799]),function(isAlive)
             local previous=stats();local gains=0;local deadline=os.clock()+8;local interacted=false
-            status((__ARASAKA_OBF_STR_POOL_Q7F31A[1799]))
+            status((__ARASAKA_OBF_STR_POOL_Q7F31A[1816]))
             while isAlive()and token==serial and not ctrl.Snapshot and os.clock()<deadline do
                 local current=stats();local positive=false
                 for key,value in pairs(current)do
@@ -9022,7 +9156,7 @@ local function MountBossDamageTeam(Core,p,report)
                 end
                 task.wait(.2)
             end
-            if isAlive()and token==serial and not ctrl.Snapshot then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1800]))end
+            if isAlive()and token==serial and not ctrl.Snapshot then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1817]))end
         end)
     end
     local performRestore=ctrl.Restore
@@ -9031,10 +9165,10 @@ local function MountBossDamageTeam(Core,p,report)
         ctrl.Restoring=true
         local ok,result=pcall(performRestore,abort)
         ctrl.Restoring=false
-        if not ok then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1801]));warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1802]),result)end
+        if not ok then status((__ARASAKA_OBF_STR_POOL_Q7F31A[1818]));warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1819]),result)end
         return ok and result==true
     end
-    Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[1803]),function()serial+=1;Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1772]));Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1782]))end)
+    Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[1820]),function()serial+=1;Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1790]));Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1799]))end)
     return ctrl
 end
 
@@ -9049,7 +9183,7 @@ end
 	local normalBossConfig={}
 	pcall(function()normalBossConfig=require(ReplicatedStorage.shared.config.BossEventConfig)end)
 	local function updateDamageTeamButton()DamageTeam.Enabled=true end
-	bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1804])
+	bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1821])
 	local function restoreBossFarm(abort)
 		if DamageTeam.Snapshot then return DamageTeam.Restore(abort)end
 		return RestoreFarmContext(abort)
@@ -9070,10 +9204,10 @@ end
 	local rewardConnections={}
 	local function bindBossRewardEvents()
 		local remotes=ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]));if not remotes then return end
-		for _,entry in ipairs({{Mode=(__ARASAKA_OBF_STR_POOL_Q7F31A[985]),Name=normalBossConfig.CHEST_OPENED_EVENT_NAME or(__ARASAKA_OBF_STR_POOL_Q7F31A[1805])}})do
+		for _,entry in ipairs({{Mode=(__ARASAKA_OBF_STR_POOL_Q7F31A[985]),Name=normalBossConfig.CHEST_OPENED_EVENT_NAME or(__ARASAKA_OBF_STR_POOL_Q7F31A[1822])}})do
 			local remote=remotes:FindFirstChild(entry.Name)
 			if remote and remote:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1026]))and not rewardConnections[remote]then
-				rewardConnections[remote]=Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[1803]),remote.OnClientEvent:Connect(function(chest)
+				rewardConnections[remote]=Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[1820]),remote.OnClientEvent:Connect(function(chest)
 					if entry.Mode==bossEventMode then confirmBossReward(chest)end
 				end))or true
 			end
@@ -9082,35 +9216,35 @@ end
 	bindBossRewardEvents()
 	
 	local function observeBossRewardRefusal(label)
-		if not label:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[952])) or label.Name~=(__ARASAKA_OBF_STR_POOL_Q7F31A[1806]) then return end
+		if not label:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[952])) or label.Name~=(__ARASAKA_OBF_STR_POOL_Q7F31A[1823]) then return end
 		local function changed()
 			if not BossReward.Awaiting or BossReward.Claimed or BossReward.RequestedAt==-math.huge then return end
 			if os.clock()-BossReward.RequestedAt>5 or not label.Visible or label.TextTransparency>=1 then return end
 			local text=string.lower(label.ContentText or label.Text)
-			if text:find((__ARASAKA_OBF_STR_POOL_Q7F31A[1807]),1,true) then
+			if text:find((__ARASAKA_OBF_STR_POOL_Q7F31A[1824]),1,true) then
 				BossReward.Unavailable=true
 				if BossReward.Prompt then refusedBossChestPrompts[BossReward.Prompt]=true end
-				BossReward.UnavailableReason=(__ARASAKA_OBF_STR_POOL_Q7F31A[1808])
-				bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1809])
+				BossReward.UnavailableReason=(__ARASAKA_OBF_STR_POOL_Q7F31A[1825])
+				bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1826])
 			end
 		end
-		for _,property in ipairs({(__ARASAKA_OBF_STR_POOL_Q7F31A[950]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1272]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1810])}) do
-			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[1803]),label:GetPropertyChangedSignal(property):Connect(changed))
+		for _,property in ipairs({(__ARASAKA_OBF_STR_POOL_Q7F31A[950]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1272]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1827])}) do
+			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[1820]),label:GetPropertyChangedSignal(property):Connect(changed))
 		end
 	end
 	local bossWarningGui=player:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[988]))
 	if bossWarningGui then
 		for _,label in ipairs(bossWarningGui:GetDescendants()) do observeBossRewardRefusal(label) end
-		Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[1803]),bossWarningGui.DescendantAdded:Connect(observeBossRewardRefusal))
+		Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[1820]),bossWarningGui.DescendantAdded:Connect(observeBossRewardRefusal))
 	end
 	local function bossRewardUnavailable()
 		if BossReward.Unavailable then return true end
 		if not BossReward.Awaiting or os.clock()-(BossReward.WaitStarted or os.clock())<8 then return false end
 		if bossEventMode==(__ARASAKA_OBF_STR_POOL_Q7F31A[985])then
-			local eligible=player:GetAttribute(normalBossConfig.CHEST_ELIGIBLE_ATTRIBUTE or(__ARASAKA_OBF_STR_POOL_Q7F31A[1811]))
-			local pending=player:GetAttribute(normalBossConfig.CHEST_PENDING_ATTRIBUTE or(__ARASAKA_OBF_STR_POOL_Q7F31A[1812]))
+			local eligible=player:GetAttribute(normalBossConfig.CHEST_ELIGIBLE_ATTRIBUTE or(__ARASAKA_OBF_STR_POOL_Q7F31A[1828]))
+			local pending=player:GetAttribute(normalBossConfig.CHEST_PENDING_ATTRIBUTE or(__ARASAKA_OBF_STR_POOL_Q7F31A[1829]))
 			if eligible==false and pending~=true then
-				bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1813])
+				bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1830])
 				return true
 			end
 		end
@@ -9128,7 +9262,7 @@ end
 		local prompt=getActiveBossChestPrompt()
 		if not prompt or not prompt.Parent or not prompt.Enabled then return false end
 		local chest=prompt:FindFirstAncestorOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1000]))
-		if chest and chest:GetAttribute(normalBossConfig.CHEST_EMERGING_ATTRIBUTE or(__ARASAKA_OBF_STR_POOL_Q7F31A[1814]))==true then return false end
+		if chest and chest:GetAttribute(normalBossConfig.CHEST_EMERGING_ATTRIBUTE or(__ARASAKA_OBF_STR_POOL_Q7F31A[1831]))==true then return false end
 		BossReward.Chest=chest
 		BossReward.Prompt=prompt
 		if not holdNearBossChest()then return false end
@@ -9196,7 +9330,7 @@ end
 			params.FilterDescendantsInstances=chest and{char,chest}or{char};params.RespectCanCollide=true
 			local ground=workspace:Raycast(Vector3.new(stand.X,promptPos.Y+35,stand.Z),Vector3.new(0,-250,0),params)
 			if not ground or ground.Material==Enum.Material.Water or ground.Normal.Y<.5 then
-				bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1815]);return false
+				bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1832]);return false
 			end
 			stand=Vector3.new(stand.X,ground.Position.Y+hum.HipHeight+root.Size.Y*.5+.1,stand.Z)
 			if(stand-promptPos).Magnitude>range then return false end
@@ -9207,7 +9341,7 @@ end
 		end
 		
 		root.AssemblyAngularVelocity=Vector3.zero
-		bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1816])
+		bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1833])
 		return true
 	end
 	local function releaseBossChestHold()
@@ -9218,11 +9352,11 @@ end
 		end
 	end
 	local function getNormalBossTargetPosition()
-		local events = workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1817]))
+		local events = workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1834]))
 		if not events then return nil end
-		local bossArena = events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1818]))
+		local bossArena = events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1835]))
 		if not bossArena then return nil end
-		local targetBosses = {(__ARASAKA_OBF_STR_POOL_Q7F31A[1819]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1820]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1821]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1822]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1823]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1652]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1653]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1654])}
+		local targetBosses = {(__ARASAKA_OBF_STR_POOL_Q7F31A[1836]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1837]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1838]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1839]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1840]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1652]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1653]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1654])}
 		local sawNamedBoss = false
 		for _, bossName in ipairs(targetBosses) do
 			local bossObj = bossArena:FindFirstChild(bossName)
@@ -9232,8 +9366,8 @@ end
 					if bossObj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1000])) then
 						local humanoid = bossObj:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004]))
 						local health=tonumber(bossObj:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1005])))
-						if (health==nil or health>0)and bossObj:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1824]))~=true and(not humanoid or humanoid.Health>0)then
-							local part = bossObj.PrimaryPart or bossObj:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006])) or bossObj:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1825])) or bossObj:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[999]))
+						if (health==nil or health>0)and bossObj:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1841]))~=true and(not humanoid or humanoid.Health>0)then
+							local part = bossObj.PrimaryPart or bossObj:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006])) or bossObj:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1842])) or bossObj:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[999]))
 							if part then
 								return part.Position, bossObj
 							end
@@ -9262,7 +9396,7 @@ end
 	local damageCharacterConnection = nil
 	local damageCount = 0
 	local function disconnectBossDamageChecks()
-		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1826]))
+		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1843]))
 		if damageCharacterConnection then
 			damageCharacterConnection:Disconnect()
 			damageCharacterConnection = nil
@@ -9295,8 +9429,8 @@ end
 	getBossTargetForFarm = function()
 		if Core.HarvestBossBusy then
 			local target=Core.HarvestBossTarget
-			if target and target.Parent and (tonumber(target:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1005])))or 0)>0 and target:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1824]))~=true then
-				local part=target:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1827]))or target.PrimaryPart or target:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
+			if target and target.Parent and (tonumber(target:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1005])))or 0)>0 and target:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1841]))~=true then
+				local part=target:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1844]))or target.PrimaryPart or target:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
 				if part then return part.Position,target end
 			end
 			return nil
@@ -9306,7 +9440,7 @@ end
 	BossAutoEnabled = function() return autoFarmActive and bossEventMode == (__ARASAKA_OBF_STR_POOL_Q7F31A[985]) end
 	BossPriorityNow = function()
 		if not autoFarmActive then return false end
-		if bossReturnDeadline or Core.BossReturnPending then return true, (__ARASAKA_OBF_STR_POOL_Q7F31A[1828]) end
+		if bossReturnDeadline or Core.BossReturnPending then return true, (__ARASAKA_OBF_STR_POOL_Q7F31A[1845]) end
 		local position, boss = getBossTargetForFarm()
 		if position and boss and boss.Parent then
 			local health = tonumber(boss:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1005])))
@@ -9315,10 +9449,10 @@ end
 				humanoid = boss.Parent:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004]))
 			end
 			if (health and health > 0) or (health == nil and humanoid and humanoid.Health > 0) then
-				return true, (__ARASAKA_OBF_STR_POOL_Q7F31A[1829])
+				return true, (__ARASAKA_OBF_STR_POOL_Q7F31A[1846])
 			end
 		end
-		if Core.BossFarmPaused then return true, (__ARASAKA_OBF_STR_POOL_Q7F31A[1828]) end
+		if Core.BossFarmPaused then return true, (__ARASAKA_OBF_STR_POOL_Q7F31A[1845]) end
 		return false
 	end
 	local function resetBossCycleState()
@@ -9333,7 +9467,7 @@ end
 		if bossFarmPauseSnapshot then return end
 		pcall(CaptureBossReturnContext)
 		bossFarmPauseSnapshot = {
-			nativeAutoLift=player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1830])),nativeAutoRebirth=player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1831])),
+			nativeAutoLift=player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1847])),nativeAutoRebirth=player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1848])),
 			target = targetRebirthActive,
 			custom = customRebirthActive,
 			autoReps = autoRepsActive,
@@ -9343,7 +9477,7 @@ end
 			mainStrengthOp = mainStrengthOpActive,
 			travar = travarLocalActive,
 		}
-		player:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1830]),false);player:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1831]),false)
+		player:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1847]),false);player:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1848]),false)
 		for _, workerName in ipairs({
 			(__ARASAKA_OBF_STR_POOL_Q7F31A[973]),
 			(__ARASAKA_OBF_STR_POOL_Q7F31A[974]),
@@ -9367,7 +9501,7 @@ end
 		local snapshot = bossFarmPauseSnapshot
 		bossFarmPauseSnapshot = nil
 		if not snapshot then return end
-		player:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1830]),snapshot.nativeAutoLift);player:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1831]),snapshot.nativeAutoRebirth)
+		player:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1847]),snapshot.nativeAutoLift);player:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1848]),snapshot.nativeAutoRebirth)
 		if FarmQuestPaused then return end
 		if snapshot.target and targetRebirthActive and startTargetRebirthWorker then
 			startTargetRebirthWorker()
@@ -9421,7 +9555,7 @@ end
 		bossRuntimeEpoch += 1
 		local runtimeEpoch = bossRuntimeEpoch
 		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[984]))
-		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1832]))
+		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1849]))
 		resetBossCycleState()
 		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[984]), function(isAlive)
 			local function stopped()
@@ -9433,7 +9567,7 @@ end
 				if not bossCycleInArena and(Core.MasteryTravelling or Core.MasteryReturning)then task.wait(.2);continue end
 				if not bossCycleInArena and not bossReturnDeadline then
 					local prompt=getActiveBossChestPrompt()
-					local pendingValue=player:GetAttribute(normalBossConfig.CHEST_PENDING_ATTRIBUTE or(__ARASAKA_OBF_STR_POOL_Q7F31A[1812]))
+					local pendingValue=player:GetAttribute(normalBossConfig.CHEST_PENDING_ATTRIBUTE or(__ARASAKA_OBF_STR_POOL_Q7F31A[1829]))
 					local pending = bossEventMode == (__ARASAKA_OBF_STR_POOL_Q7F31A[985]) and pendingValue == true
 					if prompt and not refusedBossChestPrompts[prompt] and(pending)then
 						pauseAllFarmsForBoss();beginBossRewardCycle(nil,bossEventMode)
@@ -9464,8 +9598,8 @@ end
 						if stopped() then return end
 						if DamageTeam.Enabled and bossEventMode==(__ARASAKA_OBF_STR_POOL_Q7F31A[985])and not normalBossChestClaimed and getActiveBossChestPrompt()then
 							local chest=getActiveBossChestPrompt()
-							if not chest:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1833]))then chest:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1833]),os.clock())end
-							if os.clock()-chest:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1833]))<30 then bossReturnDeadline=math.max(bossReturnDeadline,os.clock()+1)end
+							if not chest:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1850]))then chest:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1850]),os.clock())end
+							if os.clock()-chest:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1850]))<30 then bossReturnDeadline=math.max(bossReturnDeadline,os.clock()+1)end
 						end
 						local rewardFinished = bossChestCollected or bossRewardUnavailable()
 						if rewardFinished or os.clock() >= bossReturnDeadline then
@@ -9535,7 +9669,7 @@ end
 								 
 								lastBossSeen = false
 							end
-							local pending = player:GetAttribute(normalBossConfig.CHEST_PENDING_ATTRIBUTE or (__ARASAKA_OBF_STR_POOL_Q7F31A[1812])) == true
+							local pending = player:GetAttribute(normalBossConfig.CHEST_PENDING_ATTRIBUTE or (__ARASAKA_OBF_STR_POOL_Q7F31A[1829])) == true
 							local normalPrompt = bossEventMode == (__ARASAKA_OBF_STR_POOL_Q7F31A[985]) and getActiveBossChestPrompt()
 							local waitForReward = (pending or normalPrompt) and 45 or 6
 							bossReturnDeadline = os.clock() + waitForReward
@@ -9560,7 +9694,7 @@ end
 			setNoclip(false)
 			resumeAllFarmsAfterBoss()
 		end)
-		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1832]), function(isAlive)
+		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1849]), function(isAlive)
 			local useLeftHand = true
 			while isAlive() and autoFarmActive and not FarmQuestPaused do
 				if bossCycleInArena and not bossReturnDeadline and DamageTeam.Ready then
@@ -9575,7 +9709,7 @@ end
 							end
 							local event = getMuscleEvent()
 							if event then
-								local hand = useLeftHand and (__ARASAKA_OBF_STR_POOL_Q7F31A[1834]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1835])
+								local hand = useLeftHand and (__ARASAKA_OBF_STR_POOL_Q7F31A[1851]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1852])
 								pcall(function()
 									event:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1018]), hand)
 								end)
@@ -9592,13 +9726,13 @@ end
 				task.wait(0.1)
 			end
 		end)
-		if not Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[1836])) then
-			Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1836]), function(isAlive)
+		if not Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[1853])) then
+			Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1853]), function(isAlive)
 				while isAlive() and autoFarmActive do
 					task.wait(0.5)
 					if not isAlive() or not autoFarmActive then break end
 					if not FarmQuestPaused and (not Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[984]))
-						or not Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[1832]))) then
+						or not Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[1849]))) then
 						startBossFarmRuntime()
 					end
 				end
@@ -9607,23 +9741,23 @@ end
 	end
 	local function refreshBossConfigButtonText()
 		local count = 0
-		for _, key in ipairs({(__ARASAKA_OBF_STR_POOL_Q7F31A[1819]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1820]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1821]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1822]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1823])}) do
+		for _, key in ipairs({(__ARASAKA_OBF_STR_POOL_Q7F31A[1836]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1837]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1838]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1839]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1840])}) do
 			if BossSelection[key] then count += 1 end
 		end
 		if count == 5 then
 			btnBossConfig.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1689])
 		elseif count == 0 then
-			btnBossConfig.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1837])
+			btnBossConfig.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1854])
 		else
-			btnBossConfig.Text = string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1838]), count)
+			btnBossConfig.Text = string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1855]), count)
 		end
 	end
 	local function openBossSelectionMenu()
-		local old = targetGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1839]))
+		local old = targetGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1856]))
 		if old then old:Destroy() end
 		local gui = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[946]), targetGui)
 		gui.AutoLocalize = false
-		gui.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1839])
+		gui.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1856])
 		gui.IgnoreGuiInset = true
 		gui.ResetOnSpawn = false
 		gui.DisplayOrder = 7000
@@ -9665,7 +9799,7 @@ end
 		title.Size = UDim2.new(1, -105, 0, 24)
 		title.Position = UDim2.new(0, 56, 0, 10)
 		title.BackgroundTransparency = 1
-		title.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1840])
+		title.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1857])
 		title.TextColor3 = Color3.fromRGB(244, 247, 252)
 		title.Font = Enum.Font.GothamBlack
 		title.TextSize = 13
@@ -9702,11 +9836,11 @@ end
 		ll.Padding = UDim.new(0, 5)
 		ll.SortOrder = Enum.SortOrder.LayoutOrder
 		local rows = {
-			{key = (__ARASAKA_OBF_STR_POOL_Q7F31A[1819]), label = (__ARASAKA_OBF_STR_POOL_Q7F31A[1841]), internal = (__ARASAKA_OBF_STR_POOL_Q7F31A[1819])},
-			{key = (__ARASAKA_OBF_STR_POOL_Q7F31A[1820]), label = (__ARASAKA_OBF_STR_POOL_Q7F31A[1842]), internal = (__ARASAKA_OBF_STR_POOL_Q7F31A[1820])},
-			{key = (__ARASAKA_OBF_STR_POOL_Q7F31A[1821]), label = (__ARASAKA_OBF_STR_POOL_Q7F31A[1843]), internal = (__ARASAKA_OBF_STR_POOL_Q7F31A[1821])},
-			{key = (__ARASAKA_OBF_STR_POOL_Q7F31A[1822]), label = (__ARASAKA_OBF_STR_POOL_Q7F31A[1844]), internal = (__ARASAKA_OBF_STR_POOL_Q7F31A[1822])},
-			{key = (__ARASAKA_OBF_STR_POOL_Q7F31A[1823]), label = (__ARASAKA_OBF_STR_POOL_Q7F31A[1845]), internal = (__ARASAKA_OBF_STR_POOL_Q7F31A[1823])},
+			{key = (__ARASAKA_OBF_STR_POOL_Q7F31A[1836]), label = (__ARASAKA_OBF_STR_POOL_Q7F31A[1858]), internal = (__ARASAKA_OBF_STR_POOL_Q7F31A[1836])},
+			{key = (__ARASAKA_OBF_STR_POOL_Q7F31A[1837]), label = (__ARASAKA_OBF_STR_POOL_Q7F31A[1859]), internal = (__ARASAKA_OBF_STR_POOL_Q7F31A[1837])},
+			{key = (__ARASAKA_OBF_STR_POOL_Q7F31A[1838]), label = (__ARASAKA_OBF_STR_POOL_Q7F31A[1860]), internal = (__ARASAKA_OBF_STR_POOL_Q7F31A[1838])},
+			{key = (__ARASAKA_OBF_STR_POOL_Q7F31A[1839]), label = (__ARASAKA_OBF_STR_POOL_Q7F31A[1861]), internal = (__ARASAKA_OBF_STR_POOL_Q7F31A[1839])},
+			{key = (__ARASAKA_OBF_STR_POOL_Q7F31A[1840]), label = (__ARASAKA_OBF_STR_POOL_Q7F31A[1862]), internal = (__ARASAKA_OBF_STR_POOL_Q7F31A[1840])},
 		}
 		local rowButtons = {}
 		local function repaintRow(row, button, status)
@@ -9731,7 +9865,7 @@ end
 			name.Size = UDim2.new(0.58, 0, 1, 0)
 			name.Position = UDim2.new(0, 12, 0, 0)
 			name.BackgroundTransparency = 1
-			name.Text = row.label .. (__ARASAKA_OBF_STR_POOL_Q7F31A[1846]) .. row.internal
+			name.Text = row.label .. (__ARASAKA_OBF_STR_POOL_Q7F31A[1863]) .. row.internal
 			name.TextColor3 = Color3.fromRGB(244, 247, 252)
 			name.Font = Enum.Font.GothamBold
 			name.TextSize = 11
@@ -9800,12 +9934,12 @@ end
 	end)
 	refreshBossConfigButtonText()
 	local function setBossFarmEnabled(enabled, mode)
-		if enabled and Core.BossReturnPending then bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1847]);return false end
+		if enabled and Core.BossReturnPending then bossTeamStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1864]);return false end
 		DamageTeam.Enabled=true
 		autoFarmActive = enabled
 		if enabled then bossEventMode = mode else bossRuntimeEpoch += 1 end
 		if not enabled then
-			btnFarm.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1848])
+			btnFarm.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1865])
 			btnFarm.BackgroundColor3 = Color3.fromRGB(180,30,30)
 		end
 		BossDamageHudState.AutoBossEnabled = autoFarmActive
@@ -9820,22 +9954,22 @@ end
 					bindBossDamageCheck()
 				end
 			end)
-			btnFarm.Text = bossEventMode == (__ARASAKA_OBF_STR_POOL_Q7F31A[985]) and (__ARASAKA_OBF_STR_POOL_Q7F31A[1849]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1848])
+			btnFarm.Text = bossEventMode == (__ARASAKA_OBF_STR_POOL_Q7F31A[985]) and (__ARASAKA_OBF_STR_POOL_Q7F31A[1866]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1865])
 			btnFarm.BackgroundColor3 = bossEventMode == (__ARASAKA_OBF_STR_POOL_Q7F31A[985]) and Color3.fromRGB(40, 160, 40) or Color3.fromRGB(180, 30, 30)
 			startBossFarmRuntime()
 		else
 			BossDamageHudState.BossAlive = false
 			disconnectBossDamageChecks()
-			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1836]))
+			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1853]))
 			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[984]))
-			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1832]))
+			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1849]))
 			setNoclip(false)
 			if bossCycleInArena or bossReturnDeadline then
 				pcall(jumpBeforeFarmReturn)
 				local ok,restored=pcall(restoreBossFarm,function()return not Core:IsAlive()end)
 				if not ok or not restored then
 					Core.BossReturnPending=true
-					Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1850]),function(alive)
+					Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1867]),function(alive)
 						while alive()and Core.BossReturnPending do
 							local success,result=pcall(restoreBossFarm,function()return not alive()end)
 							if success and result then
@@ -9852,7 +9986,7 @@ end
 			DamageTeam.VerifyTraining()
 			damageCount = 0
 			currentOffsetY = 45
-			btnFarm.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1848])
+			btnFarm.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1865])
 			btnFarm.BackgroundColor3 = Color3.fromRGB(180, 30, 30)
 		end
 		
@@ -9879,8 +10013,8 @@ end
 					success=not target.Parent or(tonumber(target:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1005])))or 0)<=0;break
 				end
 				if report then
-					if bossReturnDeadline then report(bossChestCollected and(__ARASAKA_OBF_STR_POOL_Q7F31A[1851])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1852]))
-					else report(DamageTeam.Ready and(__ARASAKA_OBF_STR_POOL_Q7F31A[1853])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1854]))end
+					if bossReturnDeadline then report(bossChestCollected and(__ARASAKA_OBF_STR_POOL_Q7F31A[1868])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1869]))
+					else report(DamageTeam.Ready and(__ARASAKA_OBF_STR_POOL_Q7F31A[1870])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1871]))end
 				end
 				task.wait(.1)
 			end
@@ -9888,8 +10022,8 @@ end
 		local clean,cleanupError=pcall(setBossFarmEnabled,false,(__ARASAKA_OBF_STR_POOL_Q7F31A[985]))
 		self.HarvestBossTarget=nil;self.HarvestBossBusy=false
 		if previous.active and self:IsAlive()and not self.BossReturnPending then setBossFarmEnabled(true,previous.mode)end
-		if not ok then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1855]),err)end
-		if not clean then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1856]),cleanupError)end
+		if not ok then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1872]),err)end
+		if not clean then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1873]),cleanupError)end
 		return ok and clean and success
 	end
 	local bossToggleBusy, lastBossToggleAt = false, -math.huge
@@ -9909,16 +10043,16 @@ end
 		if not ok then
 			autoFarmActive = false
 			bossRuntimeEpoch += 1
-			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1836]))
+			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1853]))
 			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[984]))
-			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1832]))
+			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1849]))
 			setNoclip(false)
 			pcall(resetBossCycleState)
 			pcall(resumeAllFarmsAfterBoss)
 			BossDamageHudState.AutoBossEnabled, BossDamageHudState.BossAlive = false, false
-			btnFarm.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1848])
+			btnFarm.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1865])
 			btnFarm.BackgroundColor3 = Color3.fromRGB(180,30,30)
-			warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1857]), err)
+			warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1874]), err)
 		end
 	end
 	;(function()
@@ -9932,9 +10066,9 @@ end
 			local padding=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1118]),label);padding.PaddingLeft=UDim.new(0,10);padding.PaddingRight=UDim.new(0,10)
 			return label
 		end
-		local bossStatus=statusLabel(farmBossScroll,(__ARASAKA_OBF_STR_POOL_Q7F31A[1858]))
-		local rebirthStatus=statusLabel(farmRebirthScroll,(__ARASAKA_OBF_STR_POOL_Q7F31A[1859]))
-		local trainingStatus=statusLabel(farmForcaScroll,(__ARASAKA_OBF_STR_POOL_Q7F31A[1860]))
+		local bossStatus=statusLabel(farmBossScroll,(__ARASAKA_OBF_STR_POOL_Q7F31A[1875]))
+		local rebirthStatus=statusLabel(farmRebirthScroll,(__ARASAKA_OBF_STR_POOL_Q7F31A[1876]))
+		local trainingStatus=statusLabel(farmForcaScroll,(__ARASAKA_OBF_STR_POOL_Q7F31A[1877]))
 		local function customReady()
 			local folder=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1387]))
 			local count=0
@@ -9947,7 +10081,7 @@ end
 			end
 			return count==0 and (__ARASAKA_OBF_STR_POOL_Q7F31A[903])or(__ARASAKA_OBF_STR_POOL_Q7F31A[901])
 		end
-		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1861]),function(isAlive)
+		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1878]),function(isAlive)
 			while isAlive()do
 				local character=player.Character
 				local hum=character and character:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004]))
@@ -9955,36 +10089,36 @@ end
 				local message=(__ARASAKA_OBF_STR_POOL_Q7F31A[883])
 				if autoFarmActive and bossEventMode==(__ARASAKA_OBF_STR_POOL_Q7F31A[985])then
 					if waiting then message=(__ARASAKA_OBF_STR_POOL_Q7F31A[885])
-					elseif bossReturnDeadline then message=bossChestCollected and (__ARASAKA_OBF_STR_POOL_Q7F31A[929])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1862])
-					elseif FarmQuestPaused then message=(__ARASAKA_OBF_STR_POOL_Q7F31A[1863])
-					elseif not Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[984])) then message=(__ARASAKA_OBF_STR_POOL_Q7F31A[1864])
-					elseif getBossTargetForFarm()then message=DamageTeam.Ready and (__ARASAKA_OBF_STR_POOL_Q7F31A[895])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1865])
+					elseif bossReturnDeadline then message=bossChestCollected and (__ARASAKA_OBF_STR_POOL_Q7F31A[929])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1879])
+					elseif FarmQuestPaused then message=(__ARASAKA_OBF_STR_POOL_Q7F31A[1880])
+					elseif not Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[984])) then message=(__ARASAKA_OBF_STR_POOL_Q7F31A[1881])
+					elseif getBossTargetForFarm()then message=DamageTeam.Ready and (__ARASAKA_OBF_STR_POOL_Q7F31A[895])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1882])
 					elseif bossCycleInArena then message=(__ARASAKA_OBF_STR_POOL_Q7F31A[891])
 					else
 						local any=false;for _,selected in pairs(BossSelection)do if selected then any=true;break end end
 						message=any and (__ARASAKA_OBF_STR_POOL_Q7F31A[889])or(__ARASAKA_OBF_STR_POOL_Q7F31A[887])
 					end
 				end
-				bossStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1866])..message
+				bossStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1883])..message
 				local farming=customRebirthActive or targetRebirthActive or autoRepsActive or autoUnifiedFarmActive or farmOpActive or mainStrengthOpActive
 				local farmMessage=(__ARASAKA_OBF_STR_POOL_Q7F31A[899])
 				if farming then
 					if waiting then farmMessage=(__ARASAKA_OBF_STR_POOL_Q7F31A[885])
 					elseif bossFarmPauseSnapshot then
 						local _, phase = BossPriorityNow()
-						farmMessage = phase == (__ARASAKA_OBF_STR_POOL_Q7F31A[1829]) and (__ARASAKA_OBF_STR_POOL_Q7F31A[1867])
-							or (__ARASAKA_OBF_STR_POOL_Q7F31A[1868])
-					elseif Core.QuestFarmPaused or Core.QuestAgilityTrainingPaused then farmMessage=(__ARASAKA_OBF_STR_POOL_Q7F31A[1869])
+						farmMessage = phase == (__ARASAKA_OBF_STR_POOL_Q7F31A[1846]) and (__ARASAKA_OBF_STR_POOL_Q7F31A[1884])
+							or (__ARASAKA_OBF_STR_POOL_Q7F31A[1885])
+					elseif Core.QuestFarmPaused or Core.QuestAgilityTrainingPaused then farmMessage=(__ARASAKA_OBF_STR_POOL_Q7F31A[1886])
 					elseif mainStrengthOpActive then
 						local ping=mainStrengthState.lastPing
-						farmMessage=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1870]),
-							mainStrengthState.pingPaused and (__ARASAKA_OBF_STR_POOL_Q7F31A[1871])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1872]),
-							mainStrengthState.sendRate,ping and string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1873]),ping)or(__ARASAKA_OBF_STR_POOL_Q7F31A[1874]))
+						farmMessage=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1887]),
+							mainStrengthState.pingPaused and (__ARASAKA_OBF_STR_POOL_Q7F31A[1888])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1889]),
+							mainStrengthState.sendRate,ping and string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1890]),ping)or(__ARASAKA_OBF_STR_POOL_Q7F31A[1891]))
 					elseif customRebirthActive then farmMessage=customReady()
 					elseif targetRebirthActive or overlordRebirthActive then farmMessage=(__ARASAKA_OBF_STR_POOL_Q7F31A[907])
 					else farmMessage=(__ARASAKA_OBF_STR_POOL_Q7F31A[909])end
 				end
-				trainingStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1866])..farmMessage;rebirthStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1866])..farmMessage
+				trainingStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1883])..farmMessage;rebirthStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1883])..farmMessage
 				task.wait(.5)
 			end
 		end)
@@ -10000,7 +10134,7 @@ end
 			local hrp = character and character:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
 			if hrp then
 				lockedCFrame = hrp.CFrame
-				btnTravarLocal.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1875])
+				btnTravarLocal.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1892])
 				btnTravarLocal.BackgroundColor3 = Color3.fromRGB(40, 160, 40)
 				if lockConnection then lockConnection:Disconnect() end
 				lockConnection = RunService.RenderStepped:Connect(function()
@@ -10022,14 +10156,14 @@ end
 		else
 			if lockConnection then lockConnection:Disconnect(); lockConnection = nil end
 			lockedCFrame = nil
-			btnTravarLocal.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1876])
+			btnTravarLocal.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1893])
 			btnTravarLocal.BackgroundColor3 = Color3.fromRGB(180, 30, 30)
 		end
 	end)
 	local function getPromptWorldPosition(prompt)
 		if not prompt or not prompt.Parent then return nil end
 		local parent = prompt.Parent
-		if parent:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1768])) then
+		if parent:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1786])) then
 			local bp = parent.Parent
 			return (bp and bp:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[999]))) and bp.Position or nil
 		end
@@ -10054,13 +10188,13 @@ end
 	CaptureBossReturnContext=function()
 		local snapshot=Core:CaptureTrainingReturn(player)
 		if not snapshot then return false end
-		snapshot.FarmName=FarmResumeContext.FarmName or (__ARASAKA_OBF_STR_POOL_Q7F31A[1877])
+		snapshot.FarmName=FarmResumeContext.FarmName or (__ARASAKA_OBF_STR_POOL_Q7F31A[1894])
 		FarmResumeContext=snapshot
 		return true
 	end
 	local function captureFarmContext(name)
 		local snapshot=Core:CaptureTrainingReturn(player)
-		if snapshot then snapshot.FarmName=tostring(name or (__ARASAKA_OBF_STR_POOL_Q7F31A[1878]));FarmResumeContext=snapshot end
+		if snapshot then snapshot.FarmName=tostring(name or (__ARASAKA_OBF_STR_POOL_Q7F31A[1895]));FarmResumeContext=snapshot end
 	end
 	RestoreFarmContext=function(abort)
 		return Core:RestoreTrainingReturn(player,FarmResumeContext,abort)
@@ -10072,7 +10206,7 @@ end
 		local conn = obj.MouseButton1Down:Connect(function()
 			local txt = tostring(obj.Text or (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
 			if txt:find((__ARASAKA_OBF_STR_POOL_Q7F31A[589]), 1, true) then
-				captureFarmContext(txt:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[1879]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940])))
+				captureFarmContext(txt:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[1896]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940])))
 			end
 		end)
 	end
@@ -10080,7 +10214,7 @@ end
 		for _, obj in ipairs(scroll:GetDescendants()) do
 			attachFarmContextCapture(obj)
 		end
-		Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[1880]), scroll.DescendantAdded:Connect(function(obj)
+		Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[1897]), scroll.DescendantAdded:Connect(function(obj)
 			if obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[953])) then
 				task.defer(function()
 					attachFarmContextCapture(obj)
@@ -10109,7 +10243,7 @@ end
 		Core:SetBossInverted((__ARASAKA_OBF_STR_POOL_Q7F31A[985]), false)
 		disconnectBossDamageChecks()
 		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[984]))
-		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1832]))
+		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1849]))
 		setNoclip(false)
 	end
 	local function startBossRuntimeAfterQuest()
@@ -10235,23 +10369,23 @@ end
 		Utils.PerfEnd((__ARASAKA_OBF_STR_POOL_Q7F31A[1648]))
 	end
 	function Farms:Stop()
-		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1756]))
+		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1774]))
 		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1634]))
 		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1639]))
-		Core:CleanupOwner((__ARASAKA_OBF_STR_POOL_Q7F31A[1803]))
+		Core:CleanupOwner((__ARASAKA_OBF_STR_POOL_Q7F31A[1820]))
 		for _, workerName in ipairs({
 			(__ARASAKA_OBF_STR_POOL_Q7F31A[1672]), (__ARASAKA_OBF_STR_POOL_Q7F31A[973]), (__ARASAKA_OBF_STR_POOL_Q7F31A[974]),
 			(__ARASAKA_OBF_STR_POOL_Q7F31A[975]), (__ARASAKA_OBF_STR_POOL_Q7F31A[976]), (__ARASAKA_OBF_STR_POOL_Q7F31A[977]), (__ARASAKA_OBF_STR_POOL_Q7F31A[978]),
-			(__ARASAKA_OBF_STR_POOL_Q7F31A[979]), (__ARASAKA_OBF_STR_POOL_Q7F31A[980]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1826]), (__ARASAKA_OBF_STR_POOL_Q7F31A[984]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1832]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1836])
+			(__ARASAKA_OBF_STR_POOL_Q7F31A[979]), (__ARASAKA_OBF_STR_POOL_Q7F31A[980]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1843]), (__ARASAKA_OBF_STR_POOL_Q7F31A[984]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1849]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1853])
 		}) do
 			Core:StopWorker(workerName)
 		end
 	end
 	Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[954]), Farms)
 	local farmsOk, farmsErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[954]))
-	if not farmsOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1881]), farmsErr) end
+	if not farmsOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1898]), farmsErr) end
 	function Teleports:Init()
-		Utils.PerfBegin((__ARASAKA_OBF_STR_POOL_Q7F31A[1882]))
+		Utils.PerfBegin((__ARASAKA_OBF_STR_POOL_Q7F31A[1899]))
 	local teleScroll = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1115]), tabTeleports)
 	teleScroll.Size = UDim2.new(1, -20, 1, -10)
 	teleScroll.Position = UDim2.new(0, 10, 0, 5)
@@ -10265,21 +10399,21 @@ end
 	end)
 	local locations = {
 		{(__ARASAKA_OBF_STR_POOL_Q7F31A[94]), CFrame.new(16, 9, 133)},
-		{(__ARASAKA_OBF_STR_POOL_Q7F31A[96]), nil, (__ARASAKA_OBF_STR_POOL_Q7F31A[1883])},
+		{(__ARASAKA_OBF_STR_POOL_Q7F31A[96]), nil, (__ARASAKA_OBF_STR_POOL_Q7F31A[1900])},
 		{(__ARASAKA_OBF_STR_POOL_Q7F31A[98]), nil, (__ARASAKA_OBF_STR_POOL_Q7F31A[99])},
 		{(__ARASAKA_OBF_STR_POOL_Q7F31A[100]), nil, (__ARASAKA_OBF_STR_POOL_Q7F31A[101])},
 		{(__ARASAKA_OBF_STR_POOL_Q7F31A[102]), nil, (__ARASAKA_OBF_STR_POOL_Q7F31A[103])},
 		{(__ARASAKA_OBF_STR_POOL_Q7F31A[104]), nil, (__ARASAKA_OBF_STR_POOL_Q7F31A[105])},
 		{(__ARASAKA_OBF_STR_POOL_Q7F31A[106]), nil, (__ARASAKA_OBF_STR_POOL_Q7F31A[107])},
 		{(__ARASAKA_OBF_STR_POOL_Q7F31A[108]), nil, (__ARASAKA_OBF_STR_POOL_Q7F31A[109])},
-		{(__ARASAKA_OBF_STR_POOL_Q7F31A[1884]), nil, (__ARASAKA_OBF_STR_POOL_Q7F31A[1885])}
+		{(__ARASAKA_OBF_STR_POOL_Q7F31A[1901]), nil, (__ARASAKA_OBF_STR_POOL_Q7F31A[1902])}
 	}
 	for idx, loc in ipairs(locations) do
 		local tpBtn = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]), teleScroll)
 		tpBtn.LayoutOrder = idx
 		tpBtn.Size = UDim2.new(1, -6, 0, 34)
 		tpBtn.BackgroundColor3 = Color3.fromRGB(28, 28, 28)
-		tpBtn.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1886]) .. loc[1]
+		tpBtn.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1903]) .. loc[1]
 		tpBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
 		tpBtn.Font = Enum.Font.GothamBold
 		tpBtn.TextSize = 13
@@ -10290,25 +10424,25 @@ end
 		    if loc[3] then
 		        task.spawn(function()
 		            local ok, err = pcall(function()
-		                local circles = workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1887]))
+		                local circles = workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1904]))
 		                local circle
 		                if circles then
 		                    for _, candidate in ipairs(circles:GetChildren()) do
-		                        local areaName = candidate:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1888]))
-		                        if areaName and areaName.Value == loc[3] and candidate:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1889])) then
+		                        local areaName = candidate:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1905]))
+		                        if areaName and areaName.Value == loc[3] and candidate:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1906])) then
 		                            circle = candidate
 		                            break
 		                        end
 		                    end
 		                end
-		                assert(circle, (__ARASAKA_OBF_STR_POOL_Q7F31A[1890]) .. tostring(loc[3]))
+		                assert(circle, (__ARASAKA_OBF_STR_POOL_Q7F31A[1907]) .. tostring(loc[3]))
 		                local character = player.Character
 		                local humanoid = character and character:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004]))
 		                local root = character and character:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
-		                assert(humanoid and root and humanoid.Health > 0, (__ARASAKA_OBF_STR_POOL_Q7F31A[1891]))
+		                assert(humanoid and root and humanoid.Health > 0, (__ARASAKA_OBF_STR_POOL_Q7F31A[1908]))
 		                local events = ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]))
-		                local travelRemote = events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1892]))
-		                assert(travelRemote and travelRemote:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1526])), (__ARASAKA_OBF_STR_POOL_Q7F31A[1893]))
+		                local travelRemote = events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1909]))
+		                assert(travelRemote and travelRemote:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1526])), (__ARASAKA_OBF_STR_POOL_Q7F31A[1910]))
 		                Core.PortalTravelInProgress=true
 local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1017])) == true
 		                local machine = player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1024]))
@@ -10321,24 +10455,24 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		                root.CFrame = circle.circleInner.CFrame + Vector3.new(0, 3, 0)
 		                root.AssemblyLinearVelocity = Vector3.zero
 		                task.wait(0.5)
-		                local result = travelRemote:InvokeServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1894]), circle)
-		                assert(result == true or result == (__ARASAKA_OBF_STR_POOL_Q7F31A[1895]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1896]) .. tostring(loc[1]))
+		                local result = travelRemote:InvokeServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1911]), circle)
+		                assert(result == true or result == (__ARASAKA_OBF_STR_POOL_Q7F31A[1912]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1913]) .. tostring(loc[1]))
 		            end)
 		            Core.PortalTravelInProgress=false
-                    if not ok then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1897]), err) end
+                    if not ok then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1914]), err) end
 		        end)
 		    elseif player.Character and player.Character:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006])) then
 		        player.Character.HumanoidRootPart.CFrame = loc[2]
 		    end
 		end)
 	end
-		Utils.PerfEnd((__ARASAKA_OBF_STR_POOL_Q7F31A[1882]))
+		Utils.PerfEnd((__ARASAKA_OBF_STR_POOL_Q7F31A[1899]))
 	end
 	Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[957]), Teleports)
 	local teleOk, teleErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[957]))
-	if not teleOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1898]), teleErr) end
+	if not teleOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1915]), teleErr) end
 	function Pets:Init()
-		Utils.PerfBegin((__ARASAKA_OBF_STR_POOL_Q7F31A[1899]))
+		Utils.PerfBegin((__ARASAKA_OBF_STR_POOL_Q7F31A[1916]))
 	local petScroll = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1115]), tabPets)
 	petScroll.Size = UDim2.new(1, -20, 1, -30)
 	petScroll.Position = UDim2.new(0, 10, 0, 10)
@@ -10386,13 +10520,13 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		table.sort(petNames)
 		return petNames
 	end
-	CriarSecaoTitulo((__ARASAKA_OBF_STR_POOL_Q7F31A[1900]), 1)
+	CriarSecaoTitulo((__ARASAKA_OBF_STR_POOL_Q7F31A[1917]), 1)
 	local SelectedEvolvePet = nil
 	local btnSelectEvolve = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]), petScroll)
 	btnSelectEvolve.LayoutOrder = 2
 	btnSelectEvolve.Size = UDim2.new(1, -6, 0, 38)
 	btnSelectEvolve.BackgroundColor3 = Color3.fromRGB(33, 44, 59)
-	btnSelectEvolve.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1901])
+	btnSelectEvolve.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1918])
 	btnSelectEvolve.TextColor3 = Color3.fromRGB(220, 220, 220)
 	btnSelectEvolve.Font = Enum.Font.GothamBold
 	btnSelectEvolve.TextSize = 15
@@ -10401,12 +10535,12 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		playClickSound()
 		local userPets = GetUserPetsList()
 		if #userPets > 0 then
-			AbrirMenuSelecao((__ARASAKA_OBF_STR_POOL_Q7F31A[1902]), userPets, function(val, text)
+			AbrirMenuSelecao((__ARASAKA_OBF_STR_POOL_Q7F31A[1919]), userPets, function(val, text)
 				SelectedEvolvePet = tostring(val)
-				btnSelectEvolve.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1903]) .. tostring(val)
+				btnSelectEvolve.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1920]) .. tostring(val)
 			end)
 		else
-			btnSelectEvolve.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1904])
+			btnSelectEvolve.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1921])
 		end
 	end)
 	local autoEvolveActive = false
@@ -10414,7 +10548,7 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 	btnEvolvePet.LayoutOrder = 3
 	btnEvolvePet.Size = UDim2.new(1, -6, 0, 38)
 	btnEvolvePet.BackgroundColor3 = Color3.fromRGB(180, 30, 30)
-	btnEvolvePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1905])
+	btnEvolvePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1922])
 	btnEvolvePet.TextColor3 = Color3.fromRGB(255, 255, 255)
 	btnEvolvePet.Font = Enum.Font.GothamBold
 	btnEvolvePet.TextSize = 15
@@ -10422,19 +10556,19 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 	btnEvolvePet.Activated:Connect(function()
 		playClickSound()
 		autoEvolveActive = not autoEvolveActive
-		if not autoEvolveActive then Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1906])) end
-		btnEvolvePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1907]) .. (autoEvolveActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		if not autoEvolveActive then Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1923])) end
+		btnEvolvePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1924]) .. (autoEvolveActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnEvolvePet.BackgroundColor3 = autoEvolveActive
 			and Color3.fromRGB(40, 160, 40)
 			or Color3.fromRGB(180, 30, 30)
 		if autoEvolveActive then
-			Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1906]), function(isAlive)
+			Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1923]), function(isAlive)
 				local rEvents = ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]))
-				local evolveEvent = rEvents and rEvents:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1908]))
+				local evolveEvent = rEvents and rEvents:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1925]))
 				if not evolveEvent then
-					warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1909]))
+					warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1926]))
 					autoEvolveActive = false
-					btnEvolvePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1905])
+					btnEvolvePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1922])
 					btnEvolvePet.BackgroundColor3 = Color3.fromRGB(180, 30, 30)
 					return
 				end
@@ -10443,25 +10577,25 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 					if petName and petName ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[940]) then
 						 
 						local ok, err = pcall(function()
-							evolveEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1910]), petName)
+							evolveEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1927]), petName)
 						end)
 						if not ok then
-							warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1911]), err)
+							warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1928]), err)
 						end
 					else
-						warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1912]))
+						warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1929]))
 					end
 					task.wait(0.5)
 				end
 			end)
 		end
 	end)
-	CriarSecaoTitulo((__ARASAKA_OBF_STR_POOL_Q7F31A[1913]), 4)
+	CriarSecaoTitulo((__ARASAKA_OBF_STR_POOL_Q7F31A[1930]), 4)
 	local btnSelectPlayer = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]), petScroll)
 	btnSelectPlayer.LayoutOrder = 5
 	btnSelectPlayer.Size = UDim2.new(1, -6, 0, 38)
 	btnSelectPlayer.BackgroundColor3 = Color3.fromRGB(33, 44, 59)
-	btnSelectPlayer.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1914])
+	btnSelectPlayer.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1931])
 	btnSelectPlayer.TextColor3 = Color3.fromRGB(220, 220, 220)
 	btnSelectPlayer.Font = Enum.Font.GothamBold
 	btnSelectPlayer.TextSize = 15
@@ -10470,22 +10604,22 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		playClickSound()
 		local plist = {}
 		for _, p in ipairs(Players:GetPlayers()) do
-			if p ~= player then table.insert(plist, {Text = p.DisplayName .. (__ARASAKA_OBF_STR_POOL_Q7F31A[1915]) .. p.Name .. (__ARASAKA_OBF_STR_POOL_Q7F31A[1133]), Value = p}) end
+			if p ~= player then table.insert(plist, {Text = p.DisplayName .. (__ARASAKA_OBF_STR_POOL_Q7F31A[1932]) .. p.Name .. (__ARASAKA_OBF_STR_POOL_Q7F31A[1133]), Value = p}) end
 		end
 		if #plist > 0 then
-			AbrirMenuSelecao((__ARASAKA_OBF_STR_POOL_Q7F31A[1916]), plist, function(val, text)
+			AbrirMenuSelecao((__ARASAKA_OBF_STR_POOL_Q7F31A[1933]), plist, function(val, text)
 				TradeData.SelectedPlayer = val
-				btnSelectPlayer.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1917]) .. text
+				btnSelectPlayer.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1934]) .. text
 			end)
 		else
-			btnSelectPlayer.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1918])
+			btnSelectPlayer.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1935])
 		end
 	end)
 	local btnSelectTradePet = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]), petScroll)
 	btnSelectTradePet.LayoutOrder = 6
 	btnSelectTradePet.Size = UDim2.new(1, -6, 0, 38)
 	btnSelectTradePet.BackgroundColor3 = Color3.fromRGB(33, 44, 59)
-	btnSelectTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1919])
+	btnSelectTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1936])
 	btnSelectTradePet.TextColor3 = Color3.fromRGB(220, 220, 220)
 	btnSelectTradePet.Font = Enum.Font.GothamBold
 	btnSelectTradePet.TextSize = 15
@@ -10494,12 +10628,12 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		playClickSound()
 		local userPets = GetUserPetsList()
 		if #userPets > 0 then
-			AbrirMenuSelecao((__ARASAKA_OBF_STR_POOL_Q7F31A[1920]), userPets, function(val, text)
+			AbrirMenuSelecao((__ARASAKA_OBF_STR_POOL_Q7F31A[1937]), userPets, function(val, text)
 				TradeData.SelectedPet = val
-				btnSelectTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1921]) .. val
+				btnSelectTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1938]) .. val
 			end)
 		else
-			btnSelectTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1922])
+			btnSelectTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1939])
 		end
 	end)
 	local autoTradeActive = false
@@ -10508,7 +10642,7 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 	btnTradePet.LayoutOrder = 7
 	btnTradePet.Size = UDim2.new(1, -6, 0, 38)
 	btnTradePet.BackgroundColor3 = Color3.fromRGB(180, 30, 30)
-	btnTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1923])
+	btnTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1940])
 	btnTradePet.TextColor3 = Color3.fromRGB(255, 255, 255)
 	btnTradePet.Font = Enum.Font.GothamBold
 	btnTradePet.TextSize = 15
@@ -10516,17 +10650,17 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 	btnTradePet.Activated:Connect(function()
 		playClickSound()
 		autoTradeActive = not autoTradeActive
-		if not autoTradeActive then Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1924])) end
-		btnTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1925]) .. (autoTradeActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		if not autoTradeActive then Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1941])) end
+		btnTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1942]) .. (autoTradeActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnTradePet.BackgroundColor3 = autoTradeActive and Color3.fromRGB(40, 160, 40) or Color3.fromRGB(180, 30, 30)
 		if autoTradeActive then
-			Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1924]), function(isAlive)
+			Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1941]), function(isAlive)
 				while isAlive() and autoTradeActive and Core:IsAlive() do
 					if TradeData.SelectedPlayer and TradeData.SelectedPet then
-						local tradingEvent = ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055])) and ReplicatedStorage.rEvents:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1926]))
+						local tradingEvent = ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055])) and ReplicatedStorage.rEvents:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1943]))
 						local petsFolder = player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1387]))
 						if tradingEvent and petsFolder then
-							local requested=pcall(function() tradingEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1927]), TradeData.SelectedPlayer) end)
+							local requested=pcall(function() tradingEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1944]), TradeData.SelectedPlayer) end)
 							tradeRequestState=requested and (__ARASAKA_OBF_STR_POOL_Q7F31A[921])or(__ARASAKA_OBF_STR_POOL_Q7F31A[925])
 							task.wait(0.01)
 							local offered = 0
@@ -10535,7 +10669,7 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 									for _, petObj in ipairs(folder:GetChildren()) do
 										if not isAlive() or not autoTradeActive or not Core:IsAlive() then break end
 										if petObj.Name == TradeData.SelectedPet then
-											pcall(function() tradingEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1928]), petObj) end)
+											pcall(function() tradingEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1945]), petObj) end)
 											offered += 1
 											task.wait(0.01)
 											if offered >= 10 then break end
@@ -10545,7 +10679,7 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 								if offered >= 10 then break end
 							end
 							task.wait(0.01)
-							if isAlive() and autoTradeActive and Core:IsAlive() then pcall(function() tradingEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1929])) end) end
+							if isAlive() and autoTradeActive and Core:IsAlive() then pcall(function() tradingEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1946])) end) end
 						end
 					end
 					task.wait(1)
@@ -10555,10 +10689,10 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 	end)
 	;(function()
 		local status=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[952]),petScroll)
-		status.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1930]);status.LayoutOrder=8;status.Size=UDim2.new(1,-6,0,58)
+		status.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1947]);status.LayoutOrder=8;status.Size=UDim2.new(1,-6,0,58)
 		status.BackgroundTransparency=1;status.Font=Enum.Font.Gotham;status.TextSize=14
 		status.TextColor3=Color3.fromRGB(190,195,205);status.TextWrapped=true;status.TextXAlignment=Enum.TextXAlignment.Left
-		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1931]),function(isAlive)
+		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1948]),function(isAlive)
 			while isAlive()do
 				local message=(__ARASAKA_OBF_STR_POOL_Q7F31A[883])
 				if autoTradeActive then
@@ -10569,34 +10703,34 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 						local folder=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1387]));local count=0
 						if folder then for _,tier in ipairs(folder:GetChildren())do for _,pet in ipairs(tier:GetChildren())do if pet.Name==TradeData.SelectedPet then count+=1 end end end end
 						local events=ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]))
-						local remote=events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1926]))
+						local remote=events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1943]))
 						message=not folder and (__ARASAKA_OBF_STR_POOL_Q7F31A[919])or(not remote and (__ARASAKA_OBF_STR_POOL_Q7F31A[927])or(count==0 and (__ARASAKA_OBF_STR_POOL_Q7F31A[917])or tradeRequestState))
 					end
 				end
-				status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1866])..message;task.wait(1)
+				status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1883])..message;task.wait(1)
 			end
 		end)
 	end)()
 
 		self.StopRuntime = function()
 			autoEvolveActive, autoTradeActive = false, false
-			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1906]))
-			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1924]))
-			btnEvolvePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1905])
-			btnTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1923])
+			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1923]))
+			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1941]))
+			btnEvolvePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1922])
+			btnTradePet.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1940])
 			btnEvolvePet.BackgroundColor3 = Color3.fromRGB(180, 30, 30)
 			btnTradePet.BackgroundColor3 = Color3.fromRGB(180, 30, 30)
 		end
-		Utils.PerfEnd((__ARASAKA_OBF_STR_POOL_Q7F31A[1899]))
+		Utils.PerfEnd((__ARASAKA_OBF_STR_POOL_Q7F31A[1916]))
 	end
 	function Pets:Stop()
 		if self.StopRuntime then self.StopRuntime() end
 	end
 	Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[958]), Pets)
 	local petsOk, petsErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[958]))
-	if not petsOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1932]), petsErr) end
+	if not petsOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[1949]), petsErr) end
 	function Visual:BuildSettings(parent)
-		Utils.PerfBegin((__ARASAKA_OBF_STR_POOL_Q7F31A[1933]))
+		Utils.PerfBegin((__ARASAKA_OBF_STR_POOL_Q7F31A[1950]))
 	local antiLagActive, fotorealistaActive, blackScreenActive = false, false, false
 	local defaultLighting = {
 		Ambient = Lighting.Ambient, OutdoorAmbient = Lighting.OutdoorAmbient, Brightness = Lighting.Brightness,
@@ -10606,12 +10740,12 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 	local function CriarBotaoVisual(parent, texto, posY)
 		local index=math.floor((posY-10)/35)+1
 		local descriptions={
-			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1934]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1935]), Color3.fromRGB(243,211,132)},
-			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1936]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1937]), Color3.fromRGB(191,159,255)},
-			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1938]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1939]), Color3.fromRGB(127,219,187)},
-			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1940]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1941]), Color3.fromRGB(244,117,133)},
-			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1942]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1943]), Color3.fromRGB(155,199,244)},
-			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1944]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1945]), Color3.fromRGB(187,197,215)},
+			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1951]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1952]), Color3.fromRGB(243,211,132)},
+			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1953]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1954]), Color3.fromRGB(191,159,255)},
+			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1955]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1956]), Color3.fromRGB(127,219,187)},
+			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1957]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1958]), Color3.fromRGB(244,117,133)},
+			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1959]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1960]), Color3.fromRGB(155,199,244)},
+			{(__ARASAKA_OBF_STR_POOL_Q7F31A[1961]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1962]), Color3.fromRGB(187,197,215)},
 		}
 		local info=descriptions[index]
 		local btn=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]),parent)
@@ -10623,7 +10757,7 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		btn.Text=texto..(__ARASAKA_OBF_STR_POOL_Q7F31A[1649])
 		btn.TextTransparency=1
 		local surface=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[992]),btn)
-		surface.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1946])
+		surface.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1963])
 		surface.Size=UDim2.fromScale(1,1)
 		surface.BorderSizePixel=0
 		surface.BackgroundColor3=Color3.fromRGB(16,16,16)
@@ -10641,11 +10775,11 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		description.Text=info[2];description.TextColor3=Color3.fromRGB(220,220,220);description.Font=Enum.Font.GothamMedium;description.TextSize=13
 		description.TextXAlignment=Enum.TextXAlignment.Left;description.TextWrapped=true
 		local state=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[952]),surface)
-		state.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1947])
+		state.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1964])
 		state.BackgroundTransparency=1;state.Size=UDim2.fromOffset(86,24);state.Position=UDim2.new(1,-100,.5,-12)
 		state.Font=Enum.Font.GothamBold;state.TextSize=13;state.TextXAlignment=Enum.TextXAlignment.Right
 		local function updateCard()
-			local enabled=btn.Text:find((__ARASAKA_OBF_STR_POOL_Q7F31A[1948]))~=nil
+			local enabled=btn.Text:find((__ARASAKA_OBF_STR_POOL_Q7F31A[1965]))~=nil
 			surface.BackgroundColor3=enabled and Color3.fromRGB(39,21,24) or Color3.fromRGB(16,16,16)
 			stroke.Color=enabled and info[3] or Color3.fromRGB(55,45,46)
 			state.Text=enabled and (__ARASAKA_OBF_STR_POOL_Q7F31A[690]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[588])
@@ -10655,18 +10789,18 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		updateCard()
 		return btn
 	end
-	local btnAntiLag = CriarBotaoVisual(parent, (__ARASAKA_OBF_STR_POOL_Q7F31A[1949]), 80)
-	local btnFotorealista = CriarBotaoVisual(parent, (__ARASAKA_OBF_STR_POOL_Q7F31A[1950]), 150)
-	local btnBlackScreen = CriarBotaoVisual(parent, (__ARASAKA_OBF_STR_POOL_Q7F31A[1951]), 185)
+	local btnAntiLag = CriarBotaoVisual(parent, (__ARASAKA_OBF_STR_POOL_Q7F31A[1966]), 80)
+	local btnFotorealista = CriarBotaoVisual(parent, (__ARASAKA_OBF_STR_POOL_Q7F31A[1967]), 150)
+	local btnBlackScreen = CriarBotaoVisual(parent, (__ARASAKA_OBF_STR_POOL_Q7F31A[1968]), 185)
 	btnAntiLag.Activated:Connect(function()
 		playClickSound()
 		antiLagActive = not antiLagActive
-		btnAntiLag.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1952]) .. (antiLagActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		btnAntiLag.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1969]) .. (antiLagActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnAntiLag.BackgroundColor3 = antiLagActive and Color3.fromRGB(40, 160, 40) or Color3.fromRGB(180, 30, 30)
 		if antiLagActive then
 			for _, v in pairs(workspace:GetDescendants()) do
 				if v:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[999])) then v.Material = Enum.Material.SmoothPlastic
-				elseif v:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1953])) or v:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1954])) then v:Destroy() end
+				elseif v:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1970])) or v:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1971])) then v:Destroy() end
 			end
 			Lighting.GlobalShadows = false
 		else
@@ -10711,7 +10845,7 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		fotorealistaActive = not fotorealistaActive
 		fotoLoopGeneration += 1
 		local ownFotoGeneration = fotoLoopGeneration
-		btnFotorealista.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1955]) .. (fotorealistaActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		btnFotorealista.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1972]) .. (fotorealistaActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnFotorealista.BackgroundColor3 = fotorealistaActive and Color3.fromRGB(40, 160, 40) or Color3.fromRGB(180, 30, 30)
 		if fotorealistaActive then
 			Lighting.Technology = Enum.Technology.Future
@@ -10724,33 +10858,33 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 			Lighting.Ambient = Color3.fromRGB(90, 95, 100)
 			Lighting.ClockTime = 14.5
 			Lighting.GeographicLatitude = 35
-			local cc = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1956]), Lighting)
-			cc.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1957])
+			local cc = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1973]), Lighting)
+			cc.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1974])
 			cc.Brightness = 0.03
 			cc.Contrast = 0.18
 			cc.Saturation = 0.15
 			cc.TintColor = Color3.fromRGB(255, 252, 245)
 			table.insert(fotoEffects, cc)
-			local bloom = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1958]), Lighting)
-			bloom.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1959])
+			local bloom = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1975]), Lighting)
+			bloom.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1976])
 			bloom.Intensity = 0.35
 			bloom.Size = 18
 			bloom.Threshold = 0.85
 			table.insert(fotoEffects, bloom)
-			local sunRays = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1960]), Lighting)
-			sunRays.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1961])
+			local sunRays = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1977]), Lighting)
+			sunRays.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1978])
 			sunRays.Intensity = 0.12
 			sunRays.Spread = 0.8
 			table.insert(fotoEffects, sunRays)
-			local dof = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1962]), Lighting)
-			dof.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1963])
+			local dof = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1979]), Lighting)
+			dof.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1980])
 			dof.FarIntensity = 0.15
 			dof.FocusDistance = 25
 			dof.InFocusRadius = 30
 			dof.NearIntensity = 0
 			table.insert(fotoEffects, dof)
-			local blur = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1964]), Lighting)
-			blur.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1965])
+			local blur = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1981]), Lighting)
+			blur.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1982])
 			blur.Size = 0
 			table.insert(fotoEffects, blur)
 			blurConn = RunService.RenderStepped:Connect(function()
@@ -10817,37 +10951,37 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		if not blackScreenActive or not obj then return end
 		if obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[946])) then
 			if obj.Name ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[1072])
-				and obj.Name ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[1966]) then
+				and obj.Name ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[1983]) then
 				rememberEnabled(blackScreenStates.Gui, obj)
 				pcall(function() obj.Enabled = false end)
 			end
 			return
 		end
-		if obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1967])) or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1968])) then
+		if obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1984])) or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1985])) then
 			rememberEnabled(blackScreenStates.Billboard, obj)
 			pcall(function() obj.Enabled = false end)
 			return
 		end
 		if obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1670]))
-			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1969]))
-			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1970]))
-			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1971]))
-			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1972]))
-			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1973])) then
+			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1986]))
+			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1987]))
+			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1988]))
+			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1989]))
+			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1990])) then
 			rememberEnabled(blackScreenStates.Effects, obj)
 			pcall(function() obj.Enabled = false end)
 			return
 		end
-		if obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1974])) or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1975])) or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1976])) then
+		if obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1991])) or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1992])) or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1993])) then
 			rememberEnabled(blackScreenStates.Lights, obj)
 			pcall(function() obj.Enabled = false end)
 			return
 		end
-		if obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1958]))
-			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1964]))
-			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1956]))
-			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1962]))
-			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1960])) then
+		if obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1975]))
+			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1981]))
+			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1973]))
+			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1979]))
+			or obj:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1977])) then
 			rememberEnabled(blackScreenStates.Effects, obj)
 			pcall(function() obj.Enabled = false end)
 			return
@@ -10918,7 +11052,7 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 	end
 	local function setBlackScreenState(enabled)
 		blackScreenActive = enabled == true
-		btnBlackScreen.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1977]) .. (blackScreenActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		btnBlackScreen.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1994]) .. (blackScreenActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnBlackScreen.BackgroundColor3 = blackScreenActive and Color3.fromRGB(40, 160, 40) or Color3.fromRGB(180, 30, 30)
 		if blackScreenActive then
 			if not blackScreenGui then
@@ -10938,7 +11072,7 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 				label.Size = UDim2.new(1, 0, 0, 44)
 				label.Position = UDim2.new(0, 0, 0.02, 0)
 				label.BackgroundTransparency = 1
-				label.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1978])
+				label.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1995])
 				label.TextColor3 = Color3.fromRGB(236, 64, 88)
 				label.Font = Enum.Font.GothamBold
 				label.TextSize = 14
@@ -10947,7 +11081,7 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 				sub.Size = UDim2.new(1, 0, 0, 34)
 				sub.Position = UDim2.new(0, 0, 0.02, 42)
 				sub.BackgroundTransparency = 1
-				sub.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1979])
+				sub.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1996])
 				sub.TextColor3 = Color3.fromRGB(130, 130, 130)
 				sub.Font = Enum.Font.Code
 				sub.TextSize = 10
@@ -11019,12 +11153,12 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 			blackScreenGui = nil
 		end
 	end)
-		Utils.PerfEnd((__ARASAKA_OBF_STR_POOL_Q7F31A[1933]))
+		Utils.PerfEnd((__ARASAKA_OBF_STR_POOL_Q7F31A[1950]))
 	end
 	function System:Init()
-		Utils.PerfBegin((__ARASAKA_OBF_STR_POOL_Q7F31A[1980]))
+		Utils.PerfBegin((__ARASAKA_OBF_STR_POOL_Q7F31A[1997]))
 	local outrosScroll = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1115]))
-	outrosScroll.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1981])
+	outrosScroll.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1998])
 	outrosScroll:SetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1597]), true)
 	outrosScroll.Size = UDim2.new(1, -20, 1, -10)
 	outrosScroll.Position = UDim2.new(0, 10, 0, 5)
@@ -11059,7 +11193,7 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 	end
 	local autoSpinWheelActive = false
 	local sizeButton = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]), outrosScroll)
-	sizeButton.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1982])
+	sizeButton.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1999])
 	sizeButton.LayoutOrder = 110
 	sizeButton.Size = UDim2.new(1, -6, 0, 48)
 	sizeButton.BackgroundColor3 = Color3.fromRGB(35, 25, 38)
@@ -11068,9 +11202,9 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 	sizeButton.Font = Enum.Font.GothamBold
 	sizeButton.TextSize = 13
 	Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]), sizeButton).CornerRadius = UDim.new(0, 6)
-	local sizeNames = {(__ARASAKA_OBF_STR_POOL_Q7F31A[1983]), (__ARASAKA_OBF_STR_POOL_Q7F31A[116]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1984])}
+	local sizeNames = {(__ARASAKA_OBF_STR_POOL_Q7F31A[2000]), (__ARASAKA_OBF_STR_POOL_Q7F31A[116]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2001])}
 	local function refreshSizeButton()
-		sizeButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[1985]) .. sizeNames[Core.PanelSizeMode]
+		sizeButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2002]) .. sizeNames[Core.PanelSizeMode]
 	end
 	Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]), sizeButton.Activated:Connect(function()
 		playClickSound()
@@ -11083,12 +11217,12 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		local hiddenHud,hiddenList=false,false
 		local savedHud=setmetatable({},{__mode=(__ARASAKA_OBF_STR_POOL_Q7F31A[17])})
 		local savedList=nil
-		local starter=game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[1986]))
+		local starter=game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[2003]))
 		local hudButton=CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[934]),150)
 		local listButton=CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[936]),160)
 		local function paint()
-			hudButton.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1987])..(hiddenHud and(__ARASAKA_OBF_STR_POOL_Q7F31A[1710])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
-			listButton.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1988])..(hiddenList and(__ARASAKA_OBF_STR_POOL_Q7F31A[1710])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+			hudButton.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2004])..(hiddenHud and(__ARASAKA_OBF_STR_POOL_Q7F31A[1725])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
+			listButton.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2005])..(hiddenList and(__ARASAKA_OBF_STR_POOL_Q7F31A[1725])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 			hudButton.BackgroundColor3=hiddenHud and Color3.fromRGB(40,160,40)or Color3.fromRGB(180,30,30)
 			listButton.BackgroundColor3=hiddenList and Color3.fromRGB(40,160,40)or Color3.fromRGB(180,30,30)
 		end
@@ -11099,19 +11233,19 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 		local function applyHud()
 			local pg=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[988]))
 			local gameGui=pg and pg:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1364]))
-			local menu=gameGui and gameGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1989]))
-			local top=menu and menu:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1990]))
-			local slots=top and top:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1991]))
+			local menu=gameGui and gameGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2006]))
+			local top=menu and menu:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2007]))
+			local slots=top and top:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2008]))
 			if slots and slots:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1164]))then
 				if savedHud[slots]==nil then savedHud[slots]=slots.Visible end
 				slots.Visible=false
 			end
 		end
-		Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[1992]),hudButton.Activated:Connect(function()
+		Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2009]),hudButton.Activated:Connect(function()
 			playClickSound();hiddenHud=not hiddenHud
 			if hiddenHud then applyHud()else restoreHud()end;paint()
 		end))
-		Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[1992]),listButton.Activated:Connect(function()
+		Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2009]),listButton.Activated:Connect(function()
 			playClickSound()
 			if not hiddenList then
 				local ok,visible=pcall(function()return starter:GetCoreGuiEnabled(Enum.CoreGuiType.PlayerList)end)
@@ -11124,11 +11258,11 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 			end
 			paint()
 		end))
-		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1993]),function(alive)
+		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2010]),function(alive)
 			while alive()do if hiddenHud then pcall(applyHud)end;task.wait(.3)end
 		end)
-		Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[1992]),function()
-			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[1993]));restoreHud()
+		Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[2009]),function()
+			Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2010]));restoreHud()
 			if hiddenList and savedList~=nil then pcall(function()starter:SetCoreGuiEnabled(Enum.CoreGuiType.PlayerList,savedList)end)end
 			hiddenHud,hiddenList=false,false;paint()
 		end)
@@ -11137,10 +11271,10 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
 
 
 ;(function()
- tabIcons[(__ARASAKA_OBF_STR_POOL_Q7F31A[1994])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[1460])
- local tab=CriarAba((__ARASAKA_OBF_STR_POOL_Q7F31A[1994]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1995]))
+ tabIcons[(__ARASAKA_OBF_STR_POOL_Q7F31A[2011])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[1460])
+ local tab=CriarAba((__ARASAKA_OBF_STR_POOL_Q7F31A[2011]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2012]))
  local scroll=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1115]),tab)
- scroll.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1996]);scroll.Size=UDim2.fromScale(1,1);scroll.BackgroundTransparency=1;scroll.BorderSizePixel=0
+ scroll.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2013]);scroll.Size=UDim2.fromScale(1,1);scroll.BackgroundTransparency=1;scroll.BorderSizePixel=0
  scroll.Active=true;scroll.ScrollingEnabled=true;scroll.ScrollingDirection=Enum.ScrollingDirection.Y;scroll.ScrollBarThickness=6
  scroll.AutomaticCanvasSize=Enum.AutomaticSize.Y;scroll.CanvasSize=UDim2.new()
  local layout=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1033]),scroll);layout.Padding=UDim.new(0,10);layout.SortOrder=Enum.SortOrder.LayoutOrder
@@ -11150,15 +11284,15 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
   o.Font=Enum.Font.Gotham;o.TextColor3=Color3.fromRGB(225,225,230);o.TextXAlignment=Enum.TextXAlignment.Left;o.LayoutOrder=order;o.AutoLocalize=false
   return o
  end
- local heading=label((__ARASAKA_OBF_STR_POOL_Q7F31A[1997]),32,1);heading.Font=Enum.Font.GothamBold;heading.TextColor3=Color3.fromRGB(240,60,80)
- label((__ARASAKA_OBF_STR_POOL_Q7F31A[1998]),86,2)
- local button=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]),scroll);button.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[1999]);button.LayoutOrder=3;button.Size=UDim2.new(1,-8,0,46)
- button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2000]);button.Font=Enum.Font.GothamBold;button.TextSize=15;button.TextColor3=Color3.new(1,1,1)
+ local heading=label((__ARASAKA_OBF_STR_POOL_Q7F31A[2014]),32,1);heading.Font=Enum.Font.GothamBold;heading.TextColor3=Color3.fromRGB(240,60,80)
+ label((__ARASAKA_OBF_STR_POOL_Q7F31A[2015]),86,2)
+ local button=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]),scroll);button.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2016]);button.LayoutOrder=3;button.Size=UDim2.new(1,-8,0,46)
+ button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2017]);button.Font=Enum.Font.GothamBold;button.TextSize=15;button.TextColor3=Color3.new(1,1,1)
  button.BackgroundColor3=Color3.fromRGB(180,30,45);button.BorderSizePixel=0;button.AutoLocalize=false
  Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]),button).CornerRadius=UDim.new(0,8)
- local status=label((__ARASAKA_OBF_STR_POOL_Q7F31A[2001]),64,4)
+ local status=label((__ARASAKA_OBF_STR_POOL_Q7F31A[2018]),64,4)
  local ok,config=pcall(function()return require(ReplicatedStorage.shared.config.GymMasteryConfig)end)
- if not ok then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2002]);button.Active=false;return end
+ if not ok then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2019]);button.Active=false;return end
  local data=require(ReplicatedStorage.packages.ReplicatorClient).get((__ARASAKA_OBF_STR_POOL_Q7F31A[1365]))
  local env=(getgenv and getgenv())or _G
  local previousMastery=env.ArasakaMastery
@@ -11170,10 +11304,10 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
   end
   return false
  end
- local titles={Frost=(__ARASAKA_OBF_STR_POOL_Q7F31A[2003]),Mythical=(__ARASAKA_OBF_STR_POOL_Q7F31A[2004]),Eternal=(__ARASAKA_OBF_STR_POOL_Q7F31A[2005]),Legends=(__ARASAKA_OBF_STR_POOL_Q7F31A[2006]),Jungle=(__ARASAKA_OBF_STR_POOL_Q7F31A[2007]),Industrial=(__ARASAKA_OBF_STR_POOL_Q7F31A[2008]),ZeroDegrees=(__ARASAKA_OBF_STR_POOL_Q7F31A[2009])}
+ local titles={Frost=(__ARASAKA_OBF_STR_POOL_Q7F31A[2020]),Mythical=(__ARASAKA_OBF_STR_POOL_Q7F31A[2021]),Eternal=(__ARASAKA_OBF_STR_POOL_Q7F31A[2022]),Legends=(__ARASAKA_OBF_STR_POOL_Q7F31A[2023]),Jungle=(__ARASAKA_OBF_STR_POOL_Q7F31A[2024]),Industrial=(__ARASAKA_OBF_STR_POOL_Q7F31A[2025]),ZeroDegrees=(__ARASAKA_OBF_STR_POOL_Q7F31A[2026])}
  local rows={}
  for i,id in ipairs(config.ORDER)do rows[id]=label(i..(__ARASAKA_OBF_STR_POOL_Q7F31A[1160])..titles[id],48,4+i)end
- local function read()return config.Normalize(data:TryIndex({(__ARASAKA_OBF_STR_POOL_Q7F31A[2010])}))end
+ local function read()return config.Normalize(data:TryIndex({(__ARASAKA_OBF_STR_POOL_Q7F31A[2027])}))end
  local function char()
   local c=player.Character;local h=c and c:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004]));local r=c and c:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
   if h and h.Health>0 and r then return c,h,r end
@@ -11181,25 +11315,25 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
  local train
  local nextRespawnSpot=0
  local function performTravel(mapName,expectedGym,alternate)
-  local circles=workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1887]));local circle
-  if circles then for _,o in ipairs(circles:GetChildren())do local name=o:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1888]));if name and name.Value==mapName and o:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1889]))then
+  local circles=workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1904]));local circle
+  if circles then for _,o in ipairs(circles:GetChildren())do local name=o:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1905]));if name and name.Value==mapName and o:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1906]))then
     local _,_,rootPart=char()
     if not circle or(rootPart and(o.circleInner.Position-rootPart.Position).Magnitude<(circle.circleInner.Position-rootPart.Position).Magnitude)then circle=o end
    end end end
-  assert(circle,(__ARASAKA_OBF_STR_POOL_Q7F31A[1890])..tostring(mapName))
-  local c,h,r=char();assert(c,(__ARASAKA_OBF_STR_POOL_Q7F31A[2011]))
+  assert(circle,(__ARASAKA_OBF_STR_POOL_Q7F31A[1907])..tostring(mapName))
+  local c,h,r=char();assert(c,(__ARASAKA_OBF_STR_POOL_Q7F31A[2028]))
   if expectedGym and player:GetAttribute(config.CURRENT_GYM_ATTRIBUTE)==expectedGym then return end
   h.Sit=false;h.Jump=true;task.wait(.25)
   r.CFrame=circle.circleInner.CFrame+Vector3.new(0,3,0);r.AssemblyLinearVelocity=Vector3.zero;task.wait(.5)
-  local result=ReplicatedStorage.rEvents.areaTravelRemote:InvokeServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1894]),circle)
-  assert(result==true or result==(__ARASAKA_OBF_STR_POOL_Q7F31A[1895]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2012])..mapName)
+  local result=ReplicatedStorage.rEvents.areaTravelRemote:InvokeServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1911]),circle)
+  assert(result==true or result==(__ARASAKA_OBF_STR_POOL_Q7F31A[1912]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2029])..mapName)
   local deadline=os.clock()+6
   repeat
    if expectedGym and(A.Enabled or Core.MasteryReturning)and A.Alive and train then pcall(train)end
    task.wait(.2)
   until not expectedGym or player:GetAttribute(config.CURRENT_GYM_ATTRIBUTE)==expectedGym or(not A.Enabled and not Core.MasteryReturning)or not A.Alive or os.clock()>=deadline
   if expectedGym then
-   assert(player:GetAttribute(config.CURRENT_GYM_ATTRIBUTE)==expectedGym,(__ARASAKA_OBF_STR_POOL_Q7F31A[2013])..mapName)
+   assert(player:GetAttribute(config.CURRENT_GYM_ATTRIBUTE)==expectedGym,(__ARASAKA_OBF_STR_POOL_Q7F31A[2030])..mapName)
    if alternate then
     c,h,r=char()
     if c then
@@ -11248,20 +11382,20 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
   return true
  end
  local function paint()
-  button.Text=A.Enabled and(__ARASAKA_OBF_STR_POOL_Q7F31A[2014])or(__ARASAKA_OBF_STR_POOL_Q7F31A[2000])
+  button.Text=A.Enabled and(__ARASAKA_OBF_STR_POOL_Q7F31A[2031])or(__ARASAKA_OBF_STR_POOL_Q7F31A[2017])
   button.BackgroundColor3=A.Enabled and Color3.fromRGB(40,140,60)or Color3.fromRGB(180,30,45)
  end
  function A.Stop()
   A.Enabled=false
   if A.TrainingTool and A.TrainingTool.Parent and not farmActive() then pcall(function()A.TrainingTool:Deactivate()end)end
   A.TrainingTool=nil
-  paint();if A.Busy then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2015])end
+  paint();if A.Busy then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2032])end
  end
  function A.Start()
   if A.Busy or not A.Alive then return end
   local harvest=env.ArasakaHarvestQuests
   if Core.QuestFarmPaused or Core.QuestAgilityTrainingPaused or Core.BossFarmPaused or Core.HarvestActionBusy or Core.HarvestBossBusy then
-   A.Enabled=true;A.Busy=true;paint();status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2016])
+   A.Enabled=true;A.Busy=true;paint();status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2033])
    task.spawn(function()
     while A.Alive and A.Enabled and Core:IsAlive()and(Core.QuestFarmPaused or Core.QuestAgilityTrainingPaused or Core.BossFarmPaused or Core.HarvestActionBusy or Core.HarvestBossBusy)do task.wait(.2)end
     A.Busy=false
@@ -11269,10 +11403,10 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
    end)
    return
   end
-  local c,h,r=char();if not c then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2017]);return end
-  local home=r.CFrame;local homeGym=player:GetAttribute(config.CURRENT_GYM_ATTRIBUTE);local homeMap=homeGym and config.GYMS[homeGym]and config.GYMS[homeGym].MapName or (__ARASAKA_OBF_STR_POOL_Q7F31A[2018]);local originalTool=c:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1015]))
+  local c,h,r=char();if not c then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2034]);return end
+  local home=r.CFrame;local homeGym=player:GetAttribute(config.CURRENT_GYM_ATTRIBUTE);local homeMap=homeGym and config.GYMS[homeGym]and config.GYMS[homeGym].MapName or (__ARASAKA_OBF_STR_POOL_Q7F31A[2035]);local originalTool=c:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1015]))
   local homeContext=Core:CaptureTrainingReturn(player)
-  if not homeContext then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2019]);return end
+  if not homeContext then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2036]);return end
   if not farmActive() then Core:BeginFarmTraining(player) end
   A.Enabled=true;A.Busy=true;Core.MasteryRunning=true;paint()
   task.spawn(function()
@@ -11282,28 +11416,28 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
     local travelFailures=0;local respawned=false;local previousCharacter=c
     while A.Alive and A.Enabled and Core:IsAlive()do
      if Core.QuestFarmPaused or Core.QuestAgilityTrainingPaused or Core.BossFarmPaused or Core.HarvestActionBusy or Core.HarvestBossBusy then
-      status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2020])
+      status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2037])
       lastAt=os.clock();task.wait(.2);continue
      end
      local readOk,s=pcall(read)
      if not readOk then
-      status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2021])
+      status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2038])
       task.wait(2);continue
      end
      local id=selected(s)
-     if not id then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2022]);break end
+     if not id then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2039]);break end
      c,h,r=char()
-     if not c then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2023]);current=nil;respawned=true;task.wait(.5);continue end
+     if not c then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2040]);current=nil;respawned=true;task.wait(.5);continue end
      if c~=previousCharacter then previousCharacter=c;current=nil;respawned=true end
      if current~=id then
       if not A.Enabled or not A.Alive then break end
-      status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2024])..titles[id]..(__ARASAKA_OBF_STR_POOL_Q7F31A[2025])
+      status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2041])..titles[id]..(__ARASAKA_OBF_STR_POOL_Q7F31A[2042])
       local moved,moveError=pcall(travel,config.GYMS[id].MapName,id,respawned)
       if not A.Enabled or not A.Alive then break end
       if not moved then
        current=nil;travelFailures+=1;A.LastTravelError=tostring(moveError)
        local now=char();if not now or now~=c then respawned=true end
-       status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2026])..titles[id]..(__ARASAKA_OBF_STR_POOL_Q7F31A[2027])..tostring(moveError):sub(1,180)
+       status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2043])..titles[id]..(__ARASAKA_OBF_STR_POOL_Q7F31A[2044])..tostring(moveError):sub(1,180)
        task.wait(math.min(10,travelFailures*2));continue
       end
       
@@ -11311,17 +11445,17 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
      end
      local trained,trainError=pcall(train)
      if not trained then
-      status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2028])
+      status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2045])
       A.LastTrainingError=tostring(trainError);task.wait(2);continue
      end
-     status.Text=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[2029]),titles[id],s.Levels[id],config.FormatTime(s.Seconds[id]),config.FormatTime(config.Threshold(id,5)))
+     status.Text=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[2046]),titles[id],s.Levels[id],config.FormatTime(s.Seconds[id]),config.FormatTime(config.Threshold(id,5)))
      if s.Seconds[id]>lastProgress then lastProgress=s.Seconds[id];lastAt=os.clock()end
      if os.clock()-lastAt>30 then
       if player:GetAttribute(config.CURRENT_GYM_ATTRIBUTE)~=id then
        current=nil
-       status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2030])..titles[id]..(__ARASAKA_OBF_STR_POOL_Q7F31A[2031])
+       status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2047])..titles[id]..(__ARASAKA_OBF_STR_POOL_Q7F31A[2048])
       else
-       status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2032])..titles[id]..(__ARASAKA_OBF_STR_POOL_Q7F31A[2033])
+       status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2049])..titles[id]..(__ARASAKA_OBF_STR_POOL_Q7F31A[2050])
       end
       lastAt=os.clock()
      end
@@ -11333,98 +11467,98 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute((__ARASAKA_OB
    
    homeContext.Expected=false
    while Core:IsAlive()and(Core.QuestFarmPaused or Core.QuestAgilityTrainingPaused or Core.BossFarmPaused or Core.HarvestActionBusy or Core.HarvestBossBusy)do
-    status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2034]);task.wait(.2)
+    status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2051]);task.wait(.2)
    end
    if not Core:IsAlive() or not A.Alive or env.ArasakaMastery~=A then return end
    Core.MasteryReturning=true
    local travelOk,travelError=pcall(travel,homeMap,homeGym)
-   if not travelOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2035]),travelError)end
+   if not travelOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2052]),travelError)end
    local returnOk,returnResult=pcall(function()Core.MasteryReturning=true;return Core:RestoreTrainingReturn(player,homeContext,function()return not Core:IsAlive()end)end)
    restored=returnOk and returnResult==true
    if not restored then
     c,h,r=char();if c then h:UnequipTools();h.Sit=false;h.Jump=true;task.wait(.2);r.CFrame=home;r.AssemblyLinearVelocity=Vector3.zero;if originalTool and originalTool.Parent then h:EquipTool(originalTool)end end
    end
    Core.MasteryReturning=false;Core.MasteryTargetGym=nil;A.Busy=false;Core.MasteryRunning=false
-   if not success then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2036])..tostring(err);warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2037]),err)
-   elseif status.Text:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2038]),1,true)then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2039])end
+   if not success then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2053])..tostring(err);warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2054]),err)
+   elseif status.Text:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2055]),1,true)then status.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2056])end
   end)
  end
  Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]),button.Activated:Connect(function()playClickSound();if A.Enabled then A.Stop()else A.Start()end end))
- Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[1994]),function()A.Alive=false;A.Stop();if env.ArasakaMastery==A then env.ArasakaMastery=nil end end)
- Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2040]),function(alive)
+ Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[2011]),function()A.Alive=false;A.Stop();if env.ArasakaMastery==A then env.ArasakaMastery=nil end end)
+ Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2057]),function(alive)
   while alive()and A.Alive do
    if not tab.Visible then task.wait(2);continue end
    local ok,s=pcall(read)
-   if ok then for i,id in ipairs(config.ORDER)do rows[id].Text=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[2041]),i,titles[id],s.Levels[id],config.FormatTime(s.Seconds[id]),config.FormatTime(config.Threshold(id,5)))end end
+   if ok then for i,id in ipairs(config.ORDER)do rows[id].Text=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[2058]),i,titles[id],s.Levels[id],config.FormatTime(s.Seconds[id]),config.FormatTime(config.Threshold(id,5)))end end
    task.wait(1)
   end
  end)
 end)()
 
 ;(function()
- tabIcons[(__ARASAKA_OBF_STR_POOL_Q7F31A[931])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2042])
+ tabIcons[(__ARASAKA_OBF_STR_POOL_Q7F31A[931])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2059])
  local tab=CriarAba((__ARASAKA_OBF_STR_POOL_Q7F31A[931]),(__ARASAKA_OBF_STR_POOL_Q7F31A[706]))
  local chosen=player
  local page=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[992]),tab);page.Size=UDim2.fromScale(1,1);page.BackgroundTransparency=1
  local function text(parent,value,pos,size,fontSize)
   local o=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[952]),parent);o.Text=value;o.Position=pos;o.Size=size;o.TextSize=fontSize or 15;o.Font=Enum.Font.GothamBold;o.TextColor3=Color3.fromRGB(235,235,240);o.BackgroundTransparency=1;o.TextXAlignment=Enum.TextXAlignment.Left;o.TextWrapped=true;o.AutoLocalize=false;return o
  end
- local title=text(page,(__ARASAKA_OBF_STR_POOL_Q7F31A[2043]),UDim2.fromOffset(12,4),UDim2.new(1,-24,0,30),17)
+ local title=text(page,(__ARASAKA_OBF_STR_POOL_Q7F31A[2060]),UDim2.fromOffset(12,4),UDim2.new(1,-24,0,30),17)
  title.TextColor3=Color3.fromRGB(240,60,80)
  local function button(name,x)
   local o=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]),page);o.Text=name;o.Position=UDim2.new(x,12,0,40);o.Size=UDim2.new(.5,-18,0,40);o.TextSize=15;o.Font=Enum.Font.GothamBold;o.TextColor3=Color3.new(1,1,1);o.BackgroundColor3=Color3.fromRGB(31,30,35);o.BorderSizePixel=0;o.AutoLocalize=false;Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]),o).CornerRadius=UDim.new(0,8);return o
  end
- local mine=button((__ARASAKA_OBF_STR_POOL_Q7F31A[2044]),0);local people=button((__ARASAKA_OBF_STR_POOL_Q7F31A[600]),.5)
+ local mine=button((__ARASAKA_OBF_STR_POOL_Q7F31A[2061]),0);local people=button((__ARASAKA_OBF_STR_POOL_Q7F31A[600]),.5)
  local function scrolling(name)
   local o=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1115]),page);o.Name=name;o.Position=UDim2.fromOffset(12,90);o.Size=UDim2.new(1,-24,1,-100);o.BackgroundTransparency=1;o.BorderSizePixel=0;o.Active=true;o.ScrollingEnabled=true;o.ScrollingDirection=Enum.ScrollingDirection.Y;o.ScrollBarThickness=6;o.AutomaticCanvasSize=Enum.AutomaticSize.Y;o.CanvasSize=UDim2.new()
   local l=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1033]),o);l.Padding=UDim.new(0,8);l.SortOrder=Enum.SortOrder.LayoutOrder
   local pad=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1118]),o);pad.PaddingBottom=UDim.new(0,12)
   return o
  end
- local stats=scrolling((__ARASAKA_OBF_STR_POOL_Q7F31A[2045]));local users=scrolling((__ARASAKA_OBF_STR_POOL_Q7F31A[2046]));users.Visible=false
- local identity=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[992]),stats);identity.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2047]);identity.Size=UDim2.new(1,-8,0,70);identity.BackgroundColor3=Color3.fromRGB(24,23,29);identity.BorderSizePixel=0;identity.LayoutOrder=0
+ local stats=scrolling((__ARASAKA_OBF_STR_POOL_Q7F31A[2062]));local users=scrolling((__ARASAKA_OBF_STR_POOL_Q7F31A[2063]));users.Visible=false
+ local identity=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[992]),stats);identity.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2064]);identity.Size=UDim2.new(1,-8,0,70);identity.BackgroundColor3=Color3.fromRGB(24,23,29);identity.BorderSizePixel=0;identity.LayoutOrder=0
  Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]),identity).CornerRadius=UDim.new(0,9)
  local avatar=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1063]),identity);avatar.Size=UDim2.fromOffset(48,48);avatar.Position=UDim2.fromOffset(10,10);avatar.BackgroundTransparency=1;Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]),avatar).CornerRadius=UDim.new(1,0)
  local who=text(identity,(__ARASAKA_OBF_STR_POOL_Q7F31A[940]),UDim2.fromOffset(70,6),UDim2.new(1,-80,0,58),15)
  local fields={
-  {(__ARASAKA_OBF_STR_POOL_Q7F31A[2048]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1008])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2049]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1010])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2050]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1011])},
-  {(__ARASAKA_OBF_STR_POOL_Q7F31A[2051]),(__ARASAKA_OBF_STR_POOL_Q7F31A[826])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2052]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2053])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2054]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2055])},
-  {(__ARASAKA_OBF_STR_POOL_Q7F31A[2056]),(__ARASAKA_OBF_STR_POOL_Q7F31A[824])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2057]),(__ARASAKA_OBF_STR_POOL_Q7F31A[825])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2058]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2059])},
+  {(__ARASAKA_OBF_STR_POOL_Q7F31A[2065]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1008])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2066]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1010])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2067]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1011])},
+  {(__ARASAKA_OBF_STR_POOL_Q7F31A[2068]),(__ARASAKA_OBF_STR_POOL_Q7F31A[826])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2069]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2070])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2071]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2072])},
+  {(__ARASAKA_OBF_STR_POOL_Q7F31A[2073]),(__ARASAKA_OBF_STR_POOL_Q7F31A[824])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2074]),(__ARASAKA_OBF_STR_POOL_Q7F31A[825])},{(__ARASAKA_OBF_STR_POOL_Q7F31A[2075]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2076])},
  }
  local rows={}
  for i,f in ipairs(fields)do
-  local card=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[992]),stats);card.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2060])..f[2];card.Size=UDim2.new(1,-8,0,72);card.BackgroundColor3=Color3.fromRGB(24,23,29);card.BorderSizePixel=0;card.LayoutOrder=i
+  local card=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[992]),stats);card.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2077])..f[2];card.Size=UDim2.new(1,-8,0,72);card.BackgroundColor3=Color3.fromRGB(24,23,29);card.BorderSizePixel=0;card.LayoutOrder=i
   Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]),card).CornerRadius=UDim.new(0,8)
   text(card,f[1],UDim2.fromOffset(12,5),UDim2.new(1,-24,0,24),14)
   local value=text(card,(__ARASAKA_OBF_STR_POOL_Q7F31A[1430]),UDim2.fromOffset(12,32),UDim2.new(1,-24,0,32),16)
   rows[i]={card=card,value=value}
  end
  local function full(value)
-  local n=tonumber(value);if not n or n~=n or math.abs(n)==math.huge then return (__ARASAKA_OBF_STR_POOL_Q7F31A[2061])end
+  local n=tonumber(value);if not n or n~=n or math.abs(n)==math.huge then return (__ARASAKA_OBF_STR_POOL_Q7F31A[2078])end
   local raw=string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[1101]),n)
   local sign=raw:sub(1,1)==(__ARASAKA_OBF_STR_POOL_Q7F31A[1222])and(__ARASAKA_OBF_STR_POOL_Q7F31A[1222])or(__ARASAKA_OBF_STR_POOL_Q7F31A[940]);if sign~=(__ARASAKA_OBF_STR_POOL_Q7F31A[940])then raw=raw:sub(2)end
-  return sign..raw:reverse():gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2062]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2063])):reverse():gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2064]),(__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
+  return sign..raw:reverse():gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2079]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2080])):reverse():gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2081]),(__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
  end
  local function read(p,key)
   if not p or p.Parent~=Players then return nil end
-  local root=p:FindFirstChild(key);if root and root:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[2065]))then return root.Value end
+  local root=p:FindFirstChild(key);if root and root:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1755]))then return root.Value end
   local leader=p:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1007]));local stat=leader and leader:FindFirstChild(key)
-  if stat and stat:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[2065]))then return stat.Value end
+  if stat and stat:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1755]))then return stat.Value end
  end
  local function show(p)
   chosen=p or player;stats.Visible=true;users.Visible=false;stats.CanvasPosition=Vector2.zero
   mine.BackgroundColor3=chosen==player and Color3.fromRGB(160,27,46)or Color3.fromRGB(31,30,35)
   people.BackgroundColor3=chosen~=player and Color3.fromRGB(160,27,46)or Color3.fromRGB(31,30,35)
-  who.Text=chosen.DisplayName..(__ARASAKA_OBF_STR_POOL_Q7F31A[1915])..chosen.Name..(__ARASAKA_OBF_STR_POOL_Q7F31A[1133])..(chosen==player and(__ARASAKA_OBF_STR_POOL_Q7F31A[2066])or(__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
+  who.Text=chosen.DisplayName..(__ARASAKA_OBF_STR_POOL_Q7F31A[1932])..chosen.Name..(__ARASAKA_OBF_STR_POOL_Q7F31A[1133])..(chosen==player and(__ARASAKA_OBF_STR_POOL_Q7F31A[2082])or(__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
   avatar.Image=(__ARASAKA_OBF_STR_POOL_Q7F31A[1279])..chosen.UserId..(__ARASAKA_OBF_STR_POOL_Q7F31A[1280])
  end
  local function rebuild()
   for _,o in ipairs(users:GetChildren())do if o:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1164]))then o:Destroy()end end
   local list=Players:GetPlayers();table.sort(list,function(a,b)return a.Name:lower()<b.Name:lower()end)
   for i,p in ipairs(list)do
-   local row=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]),users);row.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2067]);row.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[940]);row.Size=UDim2.new(1,-8,0,64);row.BackgroundColor3=Color3.fromRGB(24,23,29);row.BorderSizePixel=0;row.LayoutOrder=i;Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]),row).CornerRadius=UDim.new(0,8)
+   local row=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]),users);row.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2083]);row.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[940]);row.Size=UDim2.new(1,-8,0,64);row.BackgroundColor3=Color3.fromRGB(24,23,29);row.BorderSizePixel=0;row.LayoutOrder=i;Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]),row).CornerRadius=UDim.new(0,8)
    local image=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1063]),row);image.Position=UDim2.fromOffset(8,10);image.Size=UDim2.fromOffset(42,42);image.BackgroundTransparency=1;image.Image=(__ARASAKA_OBF_STR_POOL_Q7F31A[1279])..p.UserId..(__ARASAKA_OBF_STR_POOL_Q7F31A[1280]);Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]),image).CornerRadius=UDim.new(1,0)
-   text(row,p.DisplayName..(__ARASAKA_OBF_STR_POOL_Q7F31A[2068])..p.Name..(p==player and(__ARASAKA_OBF_STR_POOL_Q7F31A[2066])or(__ARASAKA_OBF_STR_POOL_Q7F31A[940])),UDim2.fromOffset(62,4),UDim2.new(1,-74,1,-8),14)
+   text(row,p.DisplayName..(__ARASAKA_OBF_STR_POOL_Q7F31A[2084])..p.Name..(p==player and(__ARASAKA_OBF_STR_POOL_Q7F31A[2082])or(__ARASAKA_OBF_STR_POOL_Q7F31A[940])),UDim2.fromOffset(62,4),UDim2.new(1,-74,1,-8),14)
    row.Activated:Connect(function()show(p)end)
   end
  end
@@ -11433,16 +11567,16 @@ end)()
  Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]),Players.PlayerAdded:Connect(function()if users.Visible then rebuild()end end))
  Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]),Players.PlayerRemoving:Connect(function(p)if chosen==p then show(player)end;if users.Visible then task.defer(rebuild)end end))
  show(player)
- Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2069]),function(alive)
+ Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2085]),function(alive)
   local measure=game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[1081]))
   while alive()do
    if not tab.Visible then task.wait(2);continue end
    if chosen.Parent~=Players then show(player)end
    for i,f in ipairs(fields)do
 	local value=read(chosen,f[2]);local formatted=full(value)
-	if f[2]==(__ARASAKA_OBF_STR_POOL_Q7F31A[2059])and tonumber(value)then
+	if f[2]==(__ARASAKA_OBF_STR_POOL_Q7F31A[2076])and tonumber(value)then
 	 local seconds=math.max(0,math.floor(tonumber(value)))
-	 formatted=full(seconds)..(__ARASAKA_OBF_STR_POOL_Q7F31A[2070])..math.floor(seconds/86400)..(__ARASAKA_OBF_STR_POOL_Q7F31A[2071])..math.floor(seconds/3600)%24 ..(__ARASAKA_OBF_STR_POOL_Q7F31A[2072])..math.floor(seconds/60)%60 ..(__ARASAKA_OBF_STR_POOL_Q7F31A[2073])..seconds%60 ..(__ARASAKA_OBF_STR_POOL_Q7F31A[2074])
+	 formatted=full(seconds)..(__ARASAKA_OBF_STR_POOL_Q7F31A[2086])..math.floor(seconds/86400)..(__ARASAKA_OBF_STR_POOL_Q7F31A[2087])..math.floor(seconds/3600)%24 ..(__ARASAKA_OBF_STR_POOL_Q7F31A[2088])..math.floor(seconds/60)%60 ..(__ARASAKA_OBF_STR_POOL_Q7F31A[2089])..seconds%60 ..(__ARASAKA_OBF_STR_POOL_Q7F31A[2090])
 	end
 	local row=rows[i];row.value.Text=formatted
 	local width=math.max(80,row.value.AbsoluteSize.X)
@@ -11454,18 +11588,18 @@ end)()
  end)
 end)()
 
-	local btnSpinWheel = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2075]), 210)
+	local btnSpinWheel = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2091]), 210)
 
  ;(function()
-    tabIcons[(__ARASAKA_OBF_STR_POOL_Q7F31A[2076])] = (__ARASAKA_OBF_STR_POOL_Q7F31A[2077])
-    local questTab = CriarAba((__ARASAKA_OBF_STR_POOL_Q7F31A[2076]), (__ARASAKA_OBF_STR_POOL_Q7F31A[696]))
+    tabIcons[(__ARASAKA_OBF_STR_POOL_Q7F31A[2092])] = (__ARASAKA_OBF_STR_POOL_Q7F31A[2093])
+    local questTab = CriarAba((__ARASAKA_OBF_STR_POOL_Q7F31A[2092]), (__ARASAKA_OBF_STR_POOL_Q7F31A[696]))
     local RS = game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[1]))
     local me = player
     local alive, busy = true, false
     local states = {}
     local colors = {bg=Color3.fromRGB(15,16,20), card=Color3.fromRGB(25,27,33), red=Color3.fromRGB(196,38,52), green=Color3.fromRGB(43,145,76), muted=Color3.fromRGB(180,184,194)}
     local scroll = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1115]))
-    scroll.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2078]); scroll.Size=UDim2.new(1,-12,1,-12); scroll.Position=UDim2.fromOffset(6,6)
+    scroll.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2094]); scroll.Size=UDim2.new(1,-12,1,-12); scroll.Position=UDim2.fromOffset(6,6)
     scroll.BackgroundTransparency=1; scroll.BorderSizePixel=0; scroll.ScrollBarThickness=5
     scroll.AutomaticCanvasSize=Enum.AutomaticSize.Y; scroll.CanvasSize=UDim2.new(); scroll.ScrollingDirection=Enum.ScrollingDirection.Y; scroll.Parent=questTab
     local layout=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1033])); layout.Padding=UDim.new(0,8); layout.SortOrder=Enum.SortOrder.LayoutOrder; layout.Parent=scroll
@@ -11474,8 +11608,8 @@ end)()
         x.Text=text; x.TextColor3=color or Color3.new(1,1,1); x.TextSize=size; x.Font=font or Enum.Font.Gotham; x.TextXAlignment=Enum.TextXAlignment.Left; x.Parent=parent; return x
     end
     local specs={
-        {id=(__ARASAKA_OBF_STR_POOL_Q7F31A[2008]), chainName=(__ARASAKA_OBF_STR_POOL_Q7F31A[2079]), npcName=(__ARASAKA_OBF_STR_POOL_Q7F31A[2080]), areaName=(__ARASAKA_OBF_STR_POOL_Q7F31A[109]), portalReq=150, slotAttr=(__ARASAKA_OBF_STR_POOL_Q7F31A[1726]), title=(__ARASAKA_OBF_STR_POOL_Q7F31A[2081])},
-        {id=(__ARASAKA_OBF_STR_POOL_Q7F31A[2082]), chainName=(__ARASAKA_OBF_STR_POOL_Q7F31A[2083]), npcName=(__ARASAKA_OBF_STR_POOL_Q7F31A[2084]), areaName=(__ARASAKA_OBF_STR_POOL_Q7F31A[1885]), portalReq=300, slotAttr=(__ARASAKA_OBF_STR_POOL_Q7F31A[1727]), title=(__ARASAKA_OBF_STR_POOL_Q7F31A[2085])},
+        {id=(__ARASAKA_OBF_STR_POOL_Q7F31A[2025]), chainName=(__ARASAKA_OBF_STR_POOL_Q7F31A[2095]), npcName=(__ARASAKA_OBF_STR_POOL_Q7F31A[2096]), areaName=(__ARASAKA_OBF_STR_POOL_Q7F31A[109]), portalReq=150, slotAttr=(__ARASAKA_OBF_STR_POOL_Q7F31A[1738]), title=(__ARASAKA_OBF_STR_POOL_Q7F31A[2097])},
+        {id=(__ARASAKA_OBF_STR_POOL_Q7F31A[2098]), chainName=(__ARASAKA_OBF_STR_POOL_Q7F31A[2099]), npcName=(__ARASAKA_OBF_STR_POOL_Q7F31A[2100]), areaName=(__ARASAKA_OBF_STR_POOL_Q7F31A[1902]), portalReq=300, slotAttr=(__ARASAKA_OBF_STR_POOL_Q7F31A[1739]), title=(__ARASAKA_OBF_STR_POOL_Q7F31A[2101])},
     }
     local function setStatus(st,text) st.status.Text=text end
     local function countRebirths()
@@ -11492,60 +11626,60 @@ end)()
         return check()
     end
     local function questData(spec)
-        local story=RS:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2086])) and RS.shared:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2087])) and RS.shared.catalogs:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2076])) and RS.shared.catalogs.Quests:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2088]))
+        local story=RS:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2102])) and RS.shared:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2103])) and RS.shared.catalogs:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2092])) and RS.shared.catalogs.Quests:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2104]))
         local chain=story and story:FindFirstChild(spec.chainName)
-        local quests=chain and chain:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2076]))
-        local playerQuests=me:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2076]))
-        local activeFolder=playerQuests and playerQuests:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2088]))
-        local completed=playerQuests and playerQuests:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2089])) and playerQuests.completedQuests:FindFirstChild(spec.chainName)
+        local quests=chain and chain:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2092]))
+        local playerQuests=me:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2092]))
+        local activeFolder=playerQuests and playerQuests:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2104]))
+        local completed=playerQuests and playerQuests:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2105])) and playerQuests.completedQuests:FindFirstChild(spec.chainName)
         return chain,quests,activeFolder,completed
     end
     local function stageDone(completed,index)
-        local flag=completed and completed:FindFirstChild(tostring(index)); return flag and flag:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[2090])) and flag.Value==true
+        local flag=completed and completed:FindFirstChild(tostring(index)); return flag and flag:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[2106])) and flag.Value==true
     end
     local function activeFor(activeFolder,stage)
         if not activeFolder then return nil end
         for _,q in ipairs(activeFolder:GetChildren()) do
-            local original=q:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2091]))
+            local original=q:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2107]))
             if original and original.Value and (original.Value==stage or original.Value.Name==stage.Name) then return q end
         end
     end
     local function anyOtherActive(activeFolder,chainName)
         if not activeFolder then return nil end
         for _,q in ipairs(activeFolder:GetChildren()) do
-            local original=q:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2091])); local value=original and original.Value
+            local original=q:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2107])); local value=original and original.Value
             local parent=value and value.Parent and value.Parent.Parent
             if value and (not parent or parent.Name~=chainName) then return q end
         end
     end
     local function getPortal(areaName)
-        local circles=workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1887]))
+        local circles=workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1904]))
         if circles then for _,circle in ipairs(circles:GetChildren()) do
-            local name=circle:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1888]))
-            if name and name.Value==areaName and circle:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1889])) then return circle end
+            local name=circle:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1905]))
+            if name and name.Value==areaName and circle:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1906])) then return circle end
         end end
     end
     local function travelPortal(spec,st,token)
-        local circle=getPortal(spec.areaName); assert(circle,(__ARASAKA_OBF_STR_POOL_Q7F31A[1890])..spec.areaName)
+        local circle=getPortal(spec.areaName); assert(circle,(__ARASAKA_OBF_STR_POOL_Q7F31A[1907])..spec.areaName)
         local char=me.Character; local hum=char and char:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004])); local root=char and char:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
-        assert(hum and root and hum.Health>0,(__ARASAKA_OBF_STR_POOL_Q7F31A[1891]))
+        assert(hum and root and hum.Health>0,(__ARASAKA_OBF_STR_POOL_Q7F31A[1908]))
         local mounted=hum.SeatPart~=nil or char:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1017]))==true
         local machine=me:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1024])); mounted=mounted or (machine and machine.Value~=nil)
         if mounted then hum.Sit=false; hum.Jump=true; task.wait(.25) end
         root.CFrame=circle.circleInner.CFrame+Vector3.new(0,3,0); root.AssemblyLinearVelocity=Vector3.zero; task.wait(.5)
-        local remote=RS:WaitForChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055])):WaitForChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1892]))
-        local result=remote:InvokeServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1894]),circle)
-        assert(result==true or result==(__ARASAKA_OBF_STR_POOL_Q7F31A[1895]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2092])..spec.areaName)
+        local remote=RS:WaitForChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055])):WaitForChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1909]))
+        local result=remote:InvokeServer((__ARASAKA_OBF_STR_POOL_Q7F31A[1911]),circle)
+        assert(result==true or result==(__ARASAKA_OBF_STR_POOL_Q7F31A[1912]),(__ARASAKA_OBF_STR_POOL_Q7F31A[2108])..spec.areaName)
         return waitFor(function() return true end,.2,st,token)
     end
     local function goNpc(spec,st,token)
-        local folder=workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2093])); local npc=folder and folder:FindFirstChild(spec.npcName)
-        assert(npc,(__ARASAKA_OBF_STR_POOL_Q7F31A[2094])..spec.npcName)
-        local link=npc:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2095])); assert(link and link.Value and link.Value.Name==spec.chainName,(__ARASAKA_OBF_STR_POOL_Q7F31A[2096]))
-        local part=npc:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006])) or npc.PrimaryPart or npc:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1825])) or npc:FindFirstChildWhichIsA((__ARASAKA_OBF_STR_POOL_Q7F31A[999]))
-        assert(part,(__ARASAKA_OBF_STR_POOL_Q7F31A[2097]))
+        local folder=workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2109])); local npc=folder and folder:FindFirstChild(spec.npcName)
+        assert(npc,(__ARASAKA_OBF_STR_POOL_Q7F31A[2110])..spec.npcName)
+        local link=npc:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2111])); assert(link and link.Value and link.Value.Name==spec.chainName,(__ARASAKA_OBF_STR_POOL_Q7F31A[2112]))
+        local part=npc:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006])) or npc.PrimaryPart or npc:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1842])) or npc:FindFirstChildWhichIsA((__ARASAKA_OBF_STR_POOL_Q7F31A[999]))
+        assert(part,(__ARASAKA_OBF_STR_POOL_Q7F31A[2113]))
         local char=me.Character; local hum=char and char:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004])); local root=char and char:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
-        assert(hum and root and hum.Health>0,(__ARASAKA_OBF_STR_POOL_Q7F31A[1891]))
+        assert(hum and root and hum.Health>0,(__ARASAKA_OBF_STR_POOL_Q7F31A[1908]))
         local mounted=hum.SeatPart~=nil or char:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[1017]))==true
         local machine=me:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1024])); mounted=mounted or (machine and machine.Value~=nil)
         if mounted then hum.Sit=false; hum.Jump=true; task.wait(.25) end
@@ -11557,7 +11691,7 @@ end)()
         local current=countRebirths()
         while current<spec.portalReq do
             if not alive or not st.enabled or st.token~=token then return false end
-            setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2098])..current..(__ARASAKA_OBF_STR_POOL_Q7F31A[2099])..spec.portalReq..(__ARASAKA_OBF_STR_POOL_Q7F31A[2100]))
+            setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2114])..current..(__ARASAKA_OBF_STR_POOL_Q7F31A[2115])..spec.portalReq..(__ARASAKA_OBF_STR_POOL_Q7F31A[2116]))
             Core:TrainRebirthStep(me,4,(__ARASAKA_OBF_STR_POOL_Q7F31A[1014]))
             local ready=Core:GetFarmRebirthProgress(me)
             if ready then Core:RequestFarmRebirth(me,RS.rEvents.rebirthRemote,(__ARASAKA_OBF_STR_POOL_Q7F31A[1014])) end
@@ -11567,34 +11701,34 @@ end)()
     end
     local function doChain(spec,st,token)
         local chain,stages,activeFolder,completed=questData(spec)
-        assert(chain and stages and activeFolder and completed,(__ARASAKA_OBF_STR_POOL_Q7F31A[2101]))
+        assert(chain and stages and activeFolder and completed,(__ARASAKA_OBF_STR_POOL_Q7F31A[2117]))
         if not ensurePortalRebirths(spec,st,token) then return false end
-        setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2102])..spec.areaName..(__ARASAKA_OBF_STR_POOL_Q7F31A[2103])); travelPortal(spec,st,token)
+        setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2118])..spec.areaName..(__ARASAKA_OBF_STR_POOL_Q7F31A[2119])); travelPortal(spec,st,token)
         for index=1,3 do
             if not alive or not st.enabled or st.token~=token then return false end
             if stageDone(completed,index) then continue end
-            local stage=stages:FindFirstChild(tostring(index)); assert(stage,(__ARASAKA_OBF_STR_POOL_Q7F31A[2104])..index..(__ARASAKA_OBF_STR_POOL_Q7F31A[2105]))
-            local reqFolder=stage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2106])); local reqValue=reqFolder and reqFolder:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[824]))
+            local stage=stages:FindFirstChild(tostring(index)); assert(stage,(__ARASAKA_OBF_STR_POOL_Q7F31A[2120])..index..(__ARASAKA_OBF_STR_POOL_Q7F31A[2121]))
+            local reqFolder=stage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2122])); local reqValue=reqFolder and reqFolder:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[824]))
             local needed=reqValue and tonumber(reqValue.Value) or 0
             local activeQuest=activeFor(activeFolder,stage)
             if not activeQuest then
                 local other=anyOtherActive(activeFolder,spec.chainName)
-                assert(not other,(__ARASAKA_OBF_STR_POOL_Q7F31A[2107])..spec.chainName)
+                assert(not other,(__ARASAKA_OBF_STR_POOL_Q7F31A[2123])..spec.chainName)
                 local npcChain=goNpc(spec,st,token)
-                local ev=RS:WaitForChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055])):WaitForChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2108]))
-                local before=countRebirths(); ev:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[2109]),npcChain)
+                local ev=RS:WaitForChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055])):WaitForChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2124]))
+                local before=countRebirths(); ev:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[2125]),npcChain)
                 waitFor(function() activeQuest=activeFor(activeFolder,stage); return activeQuest~=nil end,6,st,token)
-                assert(activeQuest,(__ARASAKA_OBF_STR_POOL_Q7F31A[2110])..index)
+                assert(activeQuest,(__ARASAKA_OBF_STR_POOL_Q7F31A[2126])..index)
                 st.baseline=before
             end
-            local progressValue=activeQuest:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2111]))
+            local progressValue=activeQuest:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2127]))
             local baseline=st.baseline or countRebirths()
             while alive and st.enabled and st.token==token do
                 if stageDone(completed,index) then break end
                 local progress=progressValue and tonumber(progressValue.Value)
                 if not progress then progress=math.max(0,countRebirths()-baseline) end
                 if progress>=needed then break end
-                setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2104])..index..(__ARASAKA_OBF_STR_POOL_Q7F31A[2112])..progress..(__ARASAKA_OBF_STR_POOL_Q7F31A[2099])..needed)
+                setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2120])..index..(__ARASAKA_OBF_STR_POOL_Q7F31A[2128])..progress..(__ARASAKA_OBF_STR_POOL_Q7F31A[2115])..needed)
                 Core:TrainRebirthStep(me,4,(__ARASAKA_OBF_STR_POOL_Q7F31A[1014]))
                 local ready=Core:GetFarmRebirthProgress(me)
                 if ready then Core:RequestFarmRebirth(me,RS.rEvents.rebirthRemote,(__ARASAKA_OBF_STR_POOL_Q7F31A[1014])) end
@@ -11602,19 +11736,19 @@ end)()
             end
             if not alive or not st.enabled or st.token~=token then return false end
             if not stageDone(completed,index) then
-                setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2113])..index..(__ARASAKA_OBF_STR_POOL_Q7F31A[2103]))
-                RS.rEvents.questsEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[2114]),activeQuest)
+                setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2129])..index..(__ARASAKA_OBF_STR_POOL_Q7F31A[2119]))
+                RS.rEvents.questsEvent:FireServer((__ARASAKA_OBF_STR_POOL_Q7F31A[2130]),activeQuest)
                 waitFor(function() return stageDone(completed,index) or activeQuest.Parent==nil end,6,st,token)
-                assert(stageDone(completed,index),(__ARASAKA_OBF_STR_POOL_Q7F31A[2115])..index)
+                assert(stageDone(completed,index),(__ARASAKA_OBF_STR_POOL_Q7F31A[2131])..index)
             end
             st.baseline=nil
         end
-        setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2116]))
+        setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2132]))
         return true
     end
     local function start(st)
-        if busy then setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2117])); return end
-        busy=true; st.enabled=true; st.token+=1; local token=st.token; st.button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2118])
+        if busy then setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2133])); return end
+        busy=true; st.enabled=true; st.token+=1; local token=st.token; st.button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2134])
         task.spawn(function()
             local saved=Core:CaptureTrainingReturn(me)
             Core.HarvestActionBusy=true
@@ -11622,7 +11756,7 @@ end)()
             local ok,err=false,nil
             if paused then
                 ok,err=pcall(function() doChain(st.spec,st,token) end)
-            else err=(__ARASAKA_OBF_STR_POOL_Q7F31A[2119]) end
+            else err=(__ARASAKA_OBF_STR_POOL_Q7F31A[2135]) end
             if paused then
                 if saved then pcall(function() Core:RestoreTrainingReturn(me,saved,function() return not Core:IsAlive() end) end) end
                 Core.HarvestActionBusy=false
@@ -11630,48 +11764,48 @@ end)()
             else
                 Core.HarvestActionBusy=false
             end
-            busy=false; st.enabled=false; st.button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2120])
-            if not ok then setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2121])..tostring(err)); warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2122]),err)
-            elseif st.status.Text:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2123]),1,true)==nil and st.status.Text:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2124]),1,true)==nil then setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2125])) end
+            busy=false; st.enabled=false; st.button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2136])
+            if not ok then setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2137])..tostring(err)); warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2138]),err)
+            elseif st.status.Text:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2139]),1,true)==nil and st.status.Text:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2140]),1,true)==nil then setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2141])) end
         end)
     end
     for i,spec in ipairs(specs) do
-        local card=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[992])); card.Name=spec.id..(__ARASAKA_OBF_STR_POOL_Q7F31A[2126]); card.Size=UDim2.new(1,-8,0,136); card.BackgroundColor3=colors.card; card.BorderSizePixel=0; card.LayoutOrder=i; card.Parent=scroll
+        local card=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[992])); card.Name=spec.id..(__ARASAKA_OBF_STR_POOL_Q7F31A[2142]); card.Size=UDim2.new(1,-8,0,136); card.BackgroundColor3=colors.card; card.BorderSizePixel=0; card.LayoutOrder=i; card.Parent=scroll
         Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]),card).CornerRadius=UDim.new(0,8)
         makeLabel(card,spec.title,15,UDim2.fromOffset(10,7),24,Enum.Font.GothamBold)
-        makeLabel(card,spec.id==(__ARASAKA_OBF_STR_POOL_Q7F31A[2008]) and (__ARASAKA_OBF_STR_POOL_Q7F31A[2127]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[2128]),12,UDim2.fromOffset(10,33),20,Enum.Font.Gotham,colors.muted)
+        makeLabel(card,spec.id==(__ARASAKA_OBF_STR_POOL_Q7F31A[2025]) and (__ARASAKA_OBF_STR_POOL_Q7F31A[2143]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[2144]),12,UDim2.fromOffset(10,33),20,Enum.Font.Gotham,colors.muted)
         local status=makeLabel(card,(__ARASAKA_OBF_STR_POOL_Q7F31A[883]),12,UDim2.fromOffset(10,57),23,Enum.Font.Gotham,colors.muted)
-        local button=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953])); button.Size=UDim2.new(1,-20,0,34); button.Position=UDim2.new(0,10,1,-43); button.BackgroundColor3=colors.red; button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2120]); button.TextColor3=Color3.new(1,1,1); button.Font=Enum.Font.GothamBold; button.TextSize=12; button.Parent=card
+        local button=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953])); button.Size=UDim2.new(1,-20,0,34); button.Position=UDim2.new(0,10,1,-43); button.BackgroundColor3=colors.red; button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2136]); button.TextColor3=Color3.new(1,1,1); button.Font=Enum.Font.GothamBold; button.TextSize=12; button.Parent=card
         Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[1034]),button).CornerRadius=UDim.new(0,6)
         local st={spec=spec,status=status,button=button,enabled=false,token=0}; states[spec.id]=st
         Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]),button.Activated:Connect(function()
             playClickSound()
-            if st.enabled then st.enabled=false; st.token+=1; button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2129]); setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2130])) else start(st) end
+            if st.enabled then st.enabled=false; st.token+=1; button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2145]); setStatus(st,(__ARASAKA_OBF_STR_POOL_Q7F31A[2146])) else start(st) end
         end))
     end
-    Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[2131]),function()
+    Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[2147]),function()
         alive=false
         for _,st in pairs(states) do st.enabled=false; st.token+=1 end
     end)
 end)()
 
 
-    local btnEatAllBoosts = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2132]), 220)
+    local btnEatAllBoosts = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2148]), 220)
 
 	;(function()
-	  local button=CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2133]),230)
+	  local button=CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2149]),230)
 	  button.LayoutOrder=230
 	  local running=false;local alive=true;local cancel=false
-	  Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[2134]),function()alive=false;cancel=true end)
+	  Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[2150]),function()alive=false;cancel=true end)
 	  Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]),button.Activated:Connect(function()
-	   if running then cancel=true;button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2135]);return end
+	   if running then cancel=true;button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2151]);return end
 	   running=true;cancel=false
 	   task.spawn(function()
 		local ok,err=pcall(function()
 		 local folder=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1474]))
 		 local events=game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[1])):FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]))
-		 local remote=events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2136]))
-		 assert(folder and remote,(__ARASAKA_OBF_STR_POOL_Q7F31A[2137]))
+		 local remote=events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2152]))
+		 assert(folder and remote,(__ARASAKA_OBF_STR_POOL_Q7F31A[2153]))
 		 
 		 local function inventory()
 		  local items={}
@@ -11683,13 +11817,13 @@ end)()
 		 local confirmed=0;local attempts={}
 		 while alive and not cancel do
 		  local items=inventory()
-		  if #items==0 then button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2138])..confirmed..(__ARASAKA_OBF_STR_POOL_Q7F31A[1133]);return end
+		  if #items==0 then button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2154])..confirmed..(__ARASAKA_OBF_STR_POOL_Q7F31A[1133]);return end
 		  local attempted=false
 		  for _,item in ipairs(items)do
 		   if not alive or cancel then break end
 		   if item.Parent==folder and (attempts[item]or 0)<5 then
 			attempted=true;attempts[item]=(attempts[item]or 0)+1
-			button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2139])..#inventory()..(__ARASAKA_OBF_STR_POOL_Q7F31A[2140])
+			button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2155])..#inventory()..(__ARASAKA_OBF_STR_POOL_Q7F31A[2156])
 			remote:FireServer(item,1)
 			local deadline=os.clock()+.4
 			repeat task.wait(.05)until item.Parent~=folder or os.clock()>=deadline or not alive or cancel
@@ -11697,28 +11831,28 @@ end)()
 		   end
 		  end
 		  if not attempted then
-		   button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2141])..#inventory()..(__ARASAKA_OBF_STR_POOL_Q7F31A[2142]);return
+		   button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2157])..#inventory()..(__ARASAKA_OBF_STR_POOL_Q7F31A[2158]);return
 		  end
 		  task.wait(.5)
 		 end
-		 if alive then button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2143])end
+		 if alive then button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2159])end
 		end)
-		if not ok and alive then button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2144]);warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2145]),err)end
+		if not ok and alive then button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2160]);warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2161]),err)end
 		running=false
 	   end)
 	  end))
 	end)()
 
-	local btnAutoBesteira = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2146]), 240)
-	local btnServerHop = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2147]), 310)
-	local btnRejoin = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2148]), 320)
-	local btnMelhorPing = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2149]), 330)
-	btnServerHop.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2147])
-	btnRejoin.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2148])
-	btnMelhorPing.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2149])
-	local testPrefsFile = (__ARASAKA_OBF_STR_POOL_Q7F31A[2150]) .. tostring(player.UserId) .. (__ARASAKA_OBF_STR_POOL_Q7F31A[1109])
+	local btnAutoBesteira = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2162]), 240)
+	local btnServerHop = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2163]), 310)
+	local btnRejoin = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2164]), 320)
+	local btnMelhorPing = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2165]), 330)
+	btnServerHop.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2163])
+	btnRejoin.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2164])
+	btnMelhorPing.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2165])
+	local testPrefsFile = (__ARASAKA_OBF_STR_POOL_Q7F31A[2166]) .. tostring(player.UserId) .. (__ARASAKA_OBF_STR_POOL_Q7F31A[1109])
 	local testPrefs = {saveConfig = true, autoRejoin = false}
-	local rejoinStateFile=(__ARASAKA_OBF_STR_POOL_Q7F31A[2151])..tostring(player.UserId)..(__ARASAKA_OBF_STR_POOL_Q7F31A[1109])
+	local rejoinStateFile=(__ARASAKA_OBF_STR_POOL_Q7F31A[2167])..tostring(player.UserId)..(__ARASAKA_OBF_STR_POOL_Q7F31A[1109])
 	local function captureRejoinState()
 		local bosses={};for name,value in pairs(BossSelection)do bosses[name]=value==true end
 		local char=player.Character;local root=char and char:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
@@ -11755,29 +11889,29 @@ end)()
 			if type(isfile) == (__ARASAKA_OBF_STR_POOL_Q7F31A[963]) and not isfile(testPrefsFile) then return end
 			local loaded = HttpService:JSONDecode(readfile(testPrefsFile))
 			if type(loaded) == (__ARASAKA_OBF_STR_POOL_Q7F31A[962]) then
-				if type(loaded.saveConfig)==(__ARASAKA_OBF_STR_POOL_Q7F31A[2152]) then testPrefs.saveConfig=loaded.saveConfig end
-				if type(loaded.autoRejoin)==(__ARASAKA_OBF_STR_POOL_Q7F31A[2152]) then testPrefs.autoRejoin=loaded.autoRejoin end
+				if type(loaded.saveConfig)==(__ARASAKA_OBF_STR_POOL_Q7F31A[2168]) then testPrefs.saveConfig=loaded.saveConfig end
+				if type(loaded.autoRejoin)==(__ARASAKA_OBF_STR_POOL_Q7F31A[2168]) then testPrefs.autoRejoin=loaded.autoRejoin end
 			end
 		end)
 	end
-	local btnSaveConfig = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2153]), 340)
-	local btnAutoRejoin = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2154]), 350)
+	local btnSaveConfig = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2169]), 340)
+	local btnAutoRejoin = CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[2170]), 350)
 	local function updateTestButtons()
-		btnSaveConfig.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2155]) .. (testPrefs.saveConfig and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
-		btnAutoRejoin.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2156]) .. (testPrefs.autoRejoin and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		btnSaveConfig.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2171]) .. (testPrefs.saveConfig and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
+		btnAutoRejoin.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2172]) .. (testPrefs.autoRejoin and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 	end
 	updateTestButtons()
 	btnSaveConfig.Activated:Connect(function()
 		testPrefs.saveConfig = not testPrefs.saveConfig
 		local ok = saveTestPrefs()
 		updateTestButtons()
-		if not ok then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2157])) end
+		if not ok then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2173])) end
 	end)
 	btnAutoRejoin.Activated:Connect(function()
 		testPrefs.autoRejoin = not testPrefs.autoRejoin
 		local saved=saveTestPrefs()
 		updateTestButtons()
-		if not saved then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2158]))end
+		if not saved then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2174]))end
 	end)
 	local rejoinPending,rejoinRetryCount=false,0
 	local requestAutoRejoin
@@ -11790,19 +11924,19 @@ end)()
 		end
 		if type(state.bosses)==(__ARASAKA_OBF_STR_POOL_Q7F31A[962])then for name,value in pairs(state.bosses)do if BossSelection[name]~=nil then BossSelection[name]=value==true end end end
 		farmOpControlledCycle=farms.controlledCycle~=false
-		if farms.reps then autoRepsActive=true;btnRepsOnly.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2159]);startAutoRepsWorker()end
-		if farms.unified then autoUnifiedFarmActive=true;btnUnifiedFarm.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2160]);startUnifiedFarmWorker()end
+		if farms.reps then autoRepsActive=true;btnRepsOnly.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2175]);startAutoRepsWorker()end
+		if farms.unified then autoUnifiedFarmActive=true;btnUnifiedFarm.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2176]);startUnifiedFarmWorker()end
 		if farms.target and tonumber(farms.targetValue)and tonumber(farms.targetValue)>0 then
 			targetRebirthValue=tonumber(farms.targetValue);targetRebirthActive=true
-			targetRebirthButton.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2161]);startTargetRebirthWorker()
+			targetRebirthButton.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[1710]);startTargetRebirthWorker()
 		end
-		if farms.custom then customRebirthActive=true;btnCustomRebirthToggle.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2162]);startCustomRebirthWorker()end
+		if farms.custom then customRebirthActive=true;btnCustomRebirthToggle.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2177]);startCustomRebirthWorker()end
 		if farms.pack then overlordRebirthActive=true;PackTeam.SetActive(true);startOverlordWorker()end
-		if farms.farmOp then farmOpActive=true;btnFarmOp.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2163]);startFarmOp()end
-		if farms.mainStrength then mainStrengthOpActive=true;btnMainStrengthOp.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2164]);startMainStrengthOp()end
+		if farms.farmOp then farmOpActive=true;btnFarmOp.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2178]);startFarmOp()end
+		if farms.mainStrength then mainStrengthOpActive=true;btnMainStrengthOp.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2179]);startMainStrengthOp()end
 		if farms.locked then
 			local char=player.Character;local root=char and char:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
-			if root then travarLocalActive=true;lockedCFrame=root.CFrame;btnTravarLocal.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2165]);lockConnection=RunService.RenderStepped:Connect(function()
+			if root then travarLocalActive=true;lockedCFrame=root.CFrame;btnTravarLocal.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2180]);lockConnection=RunService.RenderStepped:Connect(function()
 				local c=player.Character;local r=c and c:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1006]))
 				if not travarLocalActive or not Core:IsAlive()then if lockConnection then lockConnection:Disconnect();lockConnection=nil end;return end
 				if r and lockedCFrame then r.CFrame=lockedCFrame;r.AssemblyLinearVelocity=Vector3.zero;r.AssemblyAngularVelocity=Vector3.zero end
@@ -11813,13 +11947,13 @@ end)()
 	local function launchRejoin(isAutomatic)
 		if rejoinPending then return end
 		local saved=saveRejoinState()
-		if not saved then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2166]))end
-		rejoinPending=true;btnRejoin.Text=saved and(__ARASAKA_OBF_STR_POOL_Q7F31A[2167])or(__ARASAKA_OBF_STR_POOL_Q7F31A[2168])
+		if not saved then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2181]))end
+		rejoinPending=true;btnRejoin.Text=saved and(__ARASAKA_OBF_STR_POOL_Q7F31A[2182])or(__ARASAKA_OBF_STR_POOL_Q7F31A[2183])
 		btnRejoin.BackgroundColor3=Color3.fromRGB(125,25,25)
 		task.delay(isAutomatic and 3 or .15,function()
 			local ok,err=pcall(function()TeleportService:Teleport(game.PlaceId,player)end)
 			if not ok then
-				rejoinPending=false;warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2169]),err);btnRejoin.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[387])
+				rejoinPending=false;warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2184]),err);btnRejoin.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[387])
 				if isAutomatic and rejoinRetryCount<3 then task.delay(1,function()if requestAutoRejoin then requestAutoRejoin()end end)end
 			end
 		end)
@@ -11834,27 +11968,27 @@ end)()
 			if ok then
 				savedRejoinState.pending=false;savedRejoinState.restoredJobId=tostring(game.JobId)
 				pcall(function()writefile(rejoinStateFile,HttpService:JSONEncode(savedRejoinState))end)
-				btnRejoin.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2170]);btnRejoin.BackgroundColor3=Color3.fromRGB(40,160,40)
+				btnRejoin.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2185]);btnRejoin.BackgroundColor3=Color3.fromRGB(40,160,40)
 				rejoinPending=false;rejoinRetryCount=0
-			else warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2171]),err);btnRejoin.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2172])end
+			else warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2186]),err);btnRejoin.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2187])end
 		end)
 	end
 	pcall(function()
-		local coreGui=game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[2173]))
-		local promptGui=coreGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2174]))
+		local coreGui=game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[2188]))
+		local promptGui=coreGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2189]))
 		if promptGui then
-			local overlay=promptGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2175]))
+			local overlay=promptGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2190]))
 			if overlay then
 				Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]), overlay.ChildAdded:Connect(function(child)
-					if child.Name==(__ARASAKA_OBF_STR_POOL_Q7F31A[2176]) then requestAutoRejoin() end
+					if child.Name==(__ARASAKA_OBF_STR_POOL_Q7F31A[2191]) then requestAutoRejoin() end
 				end))
 			end
 		end
 	end)
 	pcall(function()Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]),TeleportService.TeleportInitFailed:Connect(function(failedPlayer,result,message)
 		if failedPlayer~=player or not rejoinPending then return end
-		rejoinPending=false;btnRejoin.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2177])..tostring(result);btnRejoin.BackgroundColor3=Color3.fromRGB(180,30,30)
-		warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2178]),result,message)
+		rejoinPending=false;btnRejoin.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2192])..tostring(result);btnRejoin.BackgroundColor3=Color3.fromRGB(180,30,30)
+		warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2193]),result,message)
 		if testPrefs.autoRejoin and rejoinRetryCount<3 then task.delay(1,requestAutoRejoin)end
 	end))end)
 	local serverHopBusy = false
@@ -11869,10 +12003,10 @@ end)()
 			local menorQuantidade = math.huge
 			local cursor = nil
 			for _ = 1, 5 do
-				local url = (__ARASAKA_OBF_STR_POOL_Q7F31A[2179]) .. tostring(game.PlaceId)
-					.. (__ARASAKA_OBF_STR_POOL_Q7F31A[2180])
+				local url = (__ARASAKA_OBF_STR_POOL_Q7F31A[2194]) .. tostring(game.PlaceId)
+					.. (__ARASAKA_OBF_STR_POOL_Q7F31A[2195])
 				if cursor and cursor ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[940]) then
-					url = url .. (__ARASAKA_OBF_STR_POOL_Q7F31A[2181]) .. HttpService:UrlEncode(cursor)
+					url = url .. (__ARASAKA_OBF_STR_POOL_Q7F31A[2196]) .. HttpService:UrlEncode(cursor)
 				end
 				local ok, resposta = pcall(function()
 					return HttpService:JSONDecode(game:HttpGet(url))
@@ -11897,7 +12031,7 @@ end)()
 				end
 			end
 			if melhorServidor then
-				btnServerHop.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2182]) .. tostring(menorQuantidade) .. (__ARASAKA_OBF_STR_POOL_Q7F31A[2183])
+				btnServerHop.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2197]) .. tostring(menorQuantidade) .. (__ARASAKA_OBF_STR_POOL_Q7F31A[2198])
 				task.wait(0.25)
 				local ok = pcall(function()
 					TeleportService:TeleportToPlaceInstance(game.PlaceId, melhorServidor, player)
@@ -11934,7 +12068,7 @@ end)()
 			TeleportService:Teleport(game.PlaceId, player)
 		end)
 		if not sucesso then
-			warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2184]), erroTeleport)
+			warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2199]), erroTeleport)
 			btnMelhorPing.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[247])
 			btnMelhorPing.BackgroundColor3 = Color3.fromRGB(180, 30, 30)
 			melhorPingBusy = false
@@ -11949,14 +12083,14 @@ end)()
 		if rejoinPending then return end
 		launchRejoin(false)
 	end)
-	Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2185]), function(isAlive)
+	Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2200]), function(isAlive)
 		while isAlive() do
 			if autoSpinWheelActive then
 				local rEvents = ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]))
-				local rspin = rEvents and rEvents:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2186]))
-				local chances = ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2086])) and ReplicatedStorage.shared:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2087])) and ReplicatedStorage.shared.catalogs:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2187])) and ReplicatedStorage.shared.catalogs.fortuneWheelChances:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2188]))
+				local rspin = rEvents and rEvents:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2201]))
+				local chances = ReplicatedStorage:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2102])) and ReplicatedStorage.shared:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2103])) and ReplicatedStorage.shared.catalogs:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2202])) and ReplicatedStorage.shared.catalogs.fortuneWheelChances:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2203]))
 				if rspin and chances then
-					pcall(function() rspin:InvokeServer((__ARASAKA_OBF_STR_POOL_Q7F31A[2189]), chances) end)
+					pcall(function() rspin:InvokeServer((__ARASAKA_OBF_STR_POOL_Q7F31A[2204]), chances) end)
 				end
 				for i = 1, 10 do
 					if not autoSpinWheelActive or not Core:IsAlive() then break end
@@ -11970,7 +12104,7 @@ end)()
 	btnSpinWheel.Activated:Connect(function()
 		playClickSound()
 		autoSpinWheelActive = not autoSpinWheelActive
-		btnSpinWheel.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2190]) .. (autoSpinWheelActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+		btnSpinWheel.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2205]) .. (autoSpinWheelActive and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 		btnSpinWheel.BackgroundColor3 = autoSpinWheelActive and Color3.fromRGB(40, 160, 40) or Color3.fromRGB(180, 30, 30)
 	end)
 	;(function()
@@ -11982,14 +12116,14 @@ local regular={(__ARASAKA_OBF_STR_POOL_Q7F31A[1481]),(__ARASAKA_OBF_STR_POOL_Q7F
 local xp={(__ARASAKA_OBF_STR_POOL_Q7F31A[1485]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1484]),(__ARASAKA_OBF_STR_POOL_Q7F31A[1483])}
 local allowed={};for _,n in ipairs(regular)do allowed[n]=1800 end;for _,n in ipairs(xp)do allowed[n]=900 end
 allowed[(__ARASAKA_OBF_STR_POOL_Q7F31A[1482])]=300
-local lastResult=(__ARASAKA_OBF_STR_POOL_Q7F31A[2191])
+local lastResult=(__ARASAKA_OBF_STR_POOL_Q7F31A[2206])
 local boostStatus=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[952]),outrosScroll)
-boostStatus.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2192]);boostStatus.LayoutOrder=221;btnEatAllBoosts.LayoutOrder=220
+boostStatus.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2207]);boostStatus.LayoutOrder=221;btnEatAllBoosts.LayoutOrder=220
 boostStatus.Size=UDim2.new(1,-6,0,58);boostStatus.BackgroundTransparency=1
 boostStatus.TextColor3=Color3.fromRGB(185,185,195);boostStatus.Font=Enum.Font.Gotham
 boostStatus.TextSize=13;boostStatus.TextWrapped=true;boostStatus.TextXAlignment=Enum.TextXAlignment.Left
 local function timer(name)
- local f=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2193]));local v=f and f:FindFirstChild(name)
+ local f=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2208]));local v=f and f:FindFirstChild(name)
  if v and(v:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1002]))or v:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1003])))then return math.max(0,v.Value)end
  return 0
 end
@@ -12007,23 +12141,23 @@ local function remaining(name)
 end
 local function render()
  if not alive then return end
- btnEatAllBoosts.Text=enabled and (__ARASAKA_OBF_STR_POOL_Q7F31A[2194]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[2195])
+ btnEatAllBoosts.Text=enabled and (__ARASAKA_OBF_STR_POOL_Q7F31A[2209]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[2210])
  btnEatAllBoosts.BackgroundColor3=enabled and Color3.fromRGB(40,140,60) or Color3.fromRGB(180,30,30)
- boostStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2196])..lastResult
+ boostStatus.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2211])..lastResult
 end
 local busy=false
 local function consume(name)
  if not allowed[name]or busy or not alive or not enabled or remaining(name)>0 then return false end
  local state=schedule[name]or {};schedule[name]=state
  if os.time()<(state.retry or 0)then return false end
- if name:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2197]),1,true)and xpActive()then return false end
- if player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[2198]))==true then return false end
+ if name:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2212]),1,true)and xpActive()then return false end
+ if player:GetAttribute((__ARASAKA_OBF_STR_POOL_Q7F31A[2213]))==true then return false end
  local char=player.Character;local hum=char and char:FindFirstChildOfClass((__ARASAKA_OBF_STR_POOL_Q7F31A[1004]))
  if not hum or hum.Health<=0 then return false end
  local entry=stock(name);if not entry then return false end
  local r=game:GetService((__ARASAKA_OBF_STR_POOL_Q7F31A[1])):FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1055]))
- local remote=r and r:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2136]))
- if not remote or not remote:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1026]))then lastResult=(__ARASAKA_OBF_STR_POOL_Q7F31A[2199]);return false end
+ local remote=r and r:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[2152]))
+ if not remote or not remote:IsA((__ARASAKA_OBF_STR_POOL_Q7F31A[1026]))then lastResult=(__ARASAKA_OBF_STR_POOL_Q7F31A[2214]);return false end
  busy=true;state.retry=os.time()+60
  local before=timer(name)
  local ok,err=pcall(function()remote:FireServer(entry,1)end)
@@ -12034,22 +12168,22 @@ local function consume(name)
 	
 	local duration=timer(name)
 	state.due=os.time()+(duration>0 and duration or allowed[name]);state.retry=0
-	lastResult = (__ARASAKA_OBF_STR_POOL_Q7F31A[2200]) .. name
+	lastResult = (__ARASAKA_OBF_STR_POOL_Q7F31A[2215]) .. name
 	busy=false;return true
    end
    task.wait(.1)
   until not alive or os.clock()>=deadline
  end
- lastResult=ok and((__ARASAKA_OBF_STR_POOL_Q7F31A[2201])..name)or((__ARASAKA_OBF_STR_POOL_Q7F31A[2121])..name)
- warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2202]),lastResult,err or(__ARASAKA_OBF_STR_POOL_Q7F31A[940]));busy=false;return false
+ lastResult=ok and((__ARASAKA_OBF_STR_POOL_Q7F31A[2216])..name)or((__ARASAKA_OBF_STR_POOL_Q7F31A[2137])..name)
+ warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2217]),lastResult,err or(__ARASAKA_OBF_STR_POOL_Q7F31A[940]));busy=false;return false
 end
 
 Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]),btnEatAllBoosts.Activated:Connect(function()
  playClickSound();enabled=not enabled;render()
 end))
-Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[2203]),function()alive=false;enabled=false;Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2204]))end)
+Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[2218]),function()alive=false;enabled=false;Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2219]))end)
 render()
-Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2204]),function(isAlive)
+Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2219]),function(isAlive)
  while alive and isAlive() do
   if enabled then
    for _,name in ipairs(regular)do if not alive or not enabled or not isAlive()then break end;consume(name)end
@@ -12064,18 +12198,18 @@ end)()
 	;(function()
 		local enabled=false
 		local actions={
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[2205])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2206]),[(__ARASAKA_OBF_STR_POOL_Q7F31A[2207])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2208]),
-			[(__ARASAKA_OBF_STR_POOL_Q7F31A[2209])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2210]),[(__ARASAKA_OBF_STR_POOL_Q7F31A[2211])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2212]),[(__ARASAKA_OBF_STR_POOL_Q7F31A[2213])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2214]),
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[2220])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2221]),[(__ARASAKA_OBF_STR_POOL_Q7F31A[2222])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2223]),
+			[(__ARASAKA_OBF_STR_POOL_Q7F31A[2224])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2225]),[(__ARASAKA_OBF_STR_POOL_Q7F31A[2226])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2227]),[(__ARASAKA_OBF_STR_POOL_Q7F31A[2228])]=(__ARASAKA_OBF_STR_POOL_Q7F31A[2229]),
 		}
 		local function render()
-			btnAutoBesteira.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2215])..(enabled and (__ARASAKA_OBF_STR_POOL_Q7F31A[1710])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1711]))
+			btnAutoBesteira.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2230])..(enabled and (__ARASAKA_OBF_STR_POOL_Q7F31A[1725])or(__ARASAKA_OBF_STR_POOL_Q7F31A[1726]))
 			btnAutoBesteira.BackgroundColor3=enabled and Color3.fromRGB(40,160,40)or Color3.fromRGB(180,30,30)
 		end
 		Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]),btnAutoBesteira.Activated:Connect(function()
 			playClickSound();enabled=not enabled
-			if not enabled then Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2216]))end
+			if not enabled then Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2231]))end
 			render()
-			if enabled then Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2216]),function(isAlive)
+			if enabled then Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2231]),function(isAlive)
 				while enabled and isAlive()do
 					local character=player.Character
 					local backpack=player:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1019]))
@@ -12089,23 +12223,23 @@ end)()
 				end
 			end)end
 		end))
-		Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[2217]),function()enabled=false;Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2216]))end)
+		Core:AddCleanup((__ARASAKA_OBF_STR_POOL_Q7F31A[2232]),function()enabled=false;Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2231]))end)
 		render()
 	end)()
 
 	local function limparNomeFuncao(texto)
 		texto = tostring(texto or (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
-		texto = texto:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2218]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
-		texto = texto:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2219]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
-		texto = texto:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2220]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
-		texto = texto:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2221]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
+		texto = texto:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2233]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
+		texto = texto:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2234]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
+		texto = texto:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2235]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
+		texto = texto:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2236]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
 		texto = texto:gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[1338]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940])):gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[1339]), (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
 		return texto ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[940]) and texto or (__ARASAKA_OBF_STR_POOL_Q7F31A[685])
 	end
 	local function estadoDoTexto(texto)
 		texto = string.upper(tostring(texto or (__ARASAKA_OBF_STR_POOL_Q7F31A[940])))
-		if texto:find((__ARASAKA_OBF_STR_POOL_Q7F31A[1948])) then return true end
-		if texto:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2222])) then return false end
+		if texto:find((__ARASAKA_OBF_STR_POOL_Q7F31A[1965])) then return true end
+		if texto:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2237])) then return false end
 		return nil
 	end
 	local botoesNotificacaoConectados = setmetatable({}, {__mode = (__ARASAKA_OBF_STR_POOL_Q7F31A[17])})
@@ -12131,11 +12265,11 @@ end)()
 			if estadoDoTexto(botao.Text) ~= nil then return end
 			local texto = botao.Text
 			local upper = string.upper(texto or (__ARASAKA_OBF_STR_POOL_Q7F31A[940]))
-			local ehAcao = upper:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2223]), 1, true)
+			local ehAcao = upper:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2238]), 1, true)
 				or upper:find((__ARASAKA_OBF_STR_POOL_Q7F31A[703]), 1, true)
-				or upper:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2224]), 1, true)
-				or upper:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2225]), 1, true)
-			if ehAcao then Core:Notify(limparNomeFuncao(texto), (__ARASAKA_OBF_STR_POOL_Q7F31A[2226]), 2) end
+				or upper:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2239]), 1, true)
+				or upper:find((__ARASAKA_OBF_STR_POOL_Q7F31A[2240]), 1, true)
+			if ehAcao then Core:Notify(limparNomeFuncao(texto), (__ARASAKA_OBF_STR_POOL_Q7F31A[2241]), 2) end
 		end)
 	end
 	local function iniciarNotificacoesUniversais()
@@ -12150,13 +12284,13 @@ end)()
 			end
 		end)
 		if Core then
-			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2227]), conexaoNovoBotao)
+			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2242]), conexaoNovoBotao)
 		end
 		 
 	end
 	iniciarNotificacoesUniversais()
 	local DashboardModule = {
-		Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2228]),
+		Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2243]),
 		Connections = {},
 		Initialized = false
 	}
@@ -12164,7 +12298,7 @@ end)()
 		if self.Initialized then return end
 		self.Initialized = true
 		local card = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[992]))
-		card.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2229])
+		card.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2244])
 		card.Parent = tabInicio
 		card.BackgroundColor3 = Color3.fromRGB(7, 7, 7)
 		card.BorderSizePixel = 0
@@ -12201,7 +12335,7 @@ end)()
 			local h = math.floor(seconds / 3600)
 			local m = math.floor((seconds % 3600) / 60)
 			local s = seconds % 60
-			return string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[2230]), h, m, s)
+			return string.format((__ARASAKA_OBF_STR_POOL_Q7F31A[2245]), h, m, s)
 		end
 		local function refresh()
 			if not Core or Core:GetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[1041]), false) then return end
@@ -12212,7 +12346,7 @@ end)()
 			local playersNow = #Players:GetPlayers()
 			local maxPlayers = Players.MaxPlayers
 			info.Text = string.format(
-				(__ARASAKA_OBF_STR_POOL_Q7F31A[2231]),
+				(__ARASAKA_OBF_STR_POOL_Q7F31A[2246]),
 				tostring(Core.Version),
 				formatUptime(os.clock() - Core.StartedAt),
 				fpsValue,
@@ -12220,7 +12354,7 @@ end)()
 				maxPlayers,
 				workerCount,
 				Core:GetConnectionCount(),
-				(Core.Modules.Chat and Core.States.Chat) and (__ARASAKA_OBF_STR_POOL_Q7F31A[2232]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[2233])
+				(Core.Modules.Chat and Core.States.Chat) and (__ARASAKA_OBF_STR_POOL_Q7F31A[2247]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[2248])
 			)
 		end
 		local conn = RunService.RenderStepped:Connect(function(dt)
@@ -12234,7 +12368,7 @@ end)()
 			end
 		end)
 		if Core then
-			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2228]), conn)
+			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2243]), conn)
 		else
 			table.insert(self.Connections, conn)
 		end
@@ -12243,7 +12377,7 @@ end)()
 	end
 	function DashboardModule:Stop()
 		if Core then
-			Core:CleanupOwner((__ARASAKA_OBF_STR_POOL_Q7F31A[2228]))
+			Core:CleanupOwner((__ARASAKA_OBF_STR_POOL_Q7F31A[2243]))
 		end
 		for _, connection in ipairs(self.Connections) do
 			pcall(function() connection:Disconnect() end)
@@ -12251,23 +12385,23 @@ end)()
 		table.clear(self.Connections)
 	end
 	if Core then
-		Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2228]), DashboardModule)
-		local okDash, errDash = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2228]))
+		Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2243]), DashboardModule)
+		local okDash, errDash = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2243]))
 		if not okDash then
-			warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2234]), errDash)
+			warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2249]), errDash)
 		end
 	else
 		DashboardModule:Init()
 	end
 	local ProcessPanelModule = {
-		Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2235]),
+		Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2250]),
 		Connections = {}
 	}
 	function ProcessPanelModule:Init()
 		if self.Initialized then return end
 		self.Initialized = true
 		local title = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[952]))
-		title.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2236])
+		title.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2251])
 		title.Parent = outrosScroll
 		title.LayoutOrder = 410
 		title.BackgroundTransparency = 1
@@ -12278,7 +12412,7 @@ end)()
 		title.TextColor3 = Color3.fromRGB(228, 234, 243)
 		title.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[191])
 		local status = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[952]))
-		status.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2237])
+		status.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2252])
 		status.Parent = outrosScroll
 		status.LayoutOrder = 420
 		status.BackgroundTransparency = 1
@@ -12292,7 +12426,7 @@ end)()
 		status.TextColor3 = Color3.fromRGB(182, 194, 209)
 		status.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[239])
 		local stopButton = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]))
-		stopButton.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2238])
+		stopButton.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2253])
 		stopButton.Parent = outrosScroll
 		stopButton.LayoutOrder = 430
 		stopButton.Size = UDim2.new(1, -12, 0, 34)
@@ -12307,7 +12441,7 @@ end)()
 		stroke.Color = Color3.fromRGB(120, 25, 25)
 		stroke.Thickness = 1
 		local notifyButton = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]))
-		notifyButton.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2239])
+		notifyButton.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2254])
 		notifyButton.Parent = outrosScroll
 		notifyButton.LayoutOrder = 130
 		notifyButton.Size = UDim2.new(1, -12, 0, 32)
@@ -12318,7 +12452,7 @@ end)()
 		notifyButton.TextColor3 = Color3.fromRGB(185, 185, 185)
 		local function refreshNotifyButton()
 			local enabled = Core and Core:GetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[1032]), true)
-			notifyButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2240]) .. (enabled and (__ARASAKA_OBF_STR_POOL_Q7F31A[691]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[589]))
+			notifyButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2255]) .. (enabled and (__ARASAKA_OBF_STR_POOL_Q7F31A[691]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[589]))
 		end
 		local notifyConnection = notifyButton.Activated:Connect(function()
 			if not Core then return end
@@ -12327,11 +12461,11 @@ end)()
 			refreshNotifyButton()
 		end)
 		if Core then
-			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2235]), notifyConnection)
+			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2250]), notifyConnection)
 		end
 		refreshNotifyButton()
 		local compactButton = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[953]))
-		compactButton.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2241])
+		compactButton.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2256])
 		compactButton.Parent = outrosScroll
 		compactButton.LayoutOrder = 140
 		compactButton.Size = UDim2.new(1, -12, 0, 32)
@@ -12341,17 +12475,17 @@ end)()
 		compactButton.TextSize = 12
 		compactButton.TextColor3 = Color3.fromRGB(185, 185, 185)
 		local function atualizarBotaoCompacto()
-			local ativo = Core and Core:GetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[2242]), false)
-			compactButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2243]) .. (ativo and (__ARASAKA_OBF_STR_POOL_Q7F31A[691]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[589]))
+			local ativo = Core and Core:GetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[2257]), false)
+			compactButton.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2258]) .. (ativo and (__ARASAKA_OBF_STR_POOL_Q7F31A[691]) or (__ARASAKA_OBF_STR_POOL_Q7F31A[589]))
 		end
 		local compactConnection = compactButton.Activated:Connect(function()
 			if not Core then return end
-			local novoValor = not Core:GetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[2242]), false)
-			Core:SetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[2242]), novoValor)
+			local novoValor = not Core:GetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[2257]), false)
+			Core:SetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[2257]), novoValor)
 			atualizarBotaoCompacto()
 		end)
 		if Core then
-			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2235]), compactConnection)
+			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2250]), compactConnection)
 		end
 		atualizarBotaoCompacto()
 		local function refresh()
@@ -12373,15 +12507,15 @@ end)()
 					connectionCount += #connections
 				end
 			end
-			local compacto = Core and Core:GetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[2242]), false)
+			local compacto = Core and Core:GetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[2257]), false)
 			if compacto then
-				status.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2244]) .. tostring(#running)
-					.. (__ARASAKA_OBF_STR_POOL_Q7F31A[2245]) .. tostring(connectionCount)
+				status.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2259]) .. tostring(#running)
+					.. (__ARASAKA_OBF_STR_POOL_Q7F31A[2260]) .. tostring(connectionCount)
 			elseif #running == 0 then
-				status.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2246]) .. tostring(connectionCount)
+				status.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2261]) .. tostring(connectionCount)
 			else
-				status.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2247]) .. table.concat(running, (__ARASAKA_OBF_STR_POOL_Q7F31A[2248]))
-					.. (__ARASAKA_OBF_STR_POOL_Q7F31A[2249]) .. tostring(connectionCount)
+				status.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2262]) .. table.concat(running, (__ARASAKA_OBF_STR_POOL_Q7F31A[2263]))
+					.. (__ARASAKA_OBF_STR_POOL_Q7F31A[2264]) .. tostring(connectionCount)
 			end
 		end
 		local masterStopConnection = stopButton.Activated:Connect(function()
@@ -12394,7 +12528,7 @@ end)()
 			refresh()
 		end)
 		if Core then
-			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2235]), masterStopConnection)
+			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2250]), masterStopConnection)
 		else
 			table.insert(self.Connections, masterStopConnection)
 		end
@@ -12407,7 +12541,7 @@ end)()
 			end
 		end)
 		if Core then
-			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2235]), refreshConnection)
+			Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[2250]), refreshConnection)
 		else
 			table.insert(self.Connections, refreshConnection)
 		end
@@ -12416,7 +12550,7 @@ end)()
 	end
 	function ProcessPanelModule:Stop()
 		if Core then
-			Core:CleanupOwner((__ARASAKA_OBF_STR_POOL_Q7F31A[2235]))
+			Core:CleanupOwner((__ARASAKA_OBF_STR_POOL_Q7F31A[2250]))
 		end
 		for _, connection in ipairs(self.Connections) do
 			pcall(function()
@@ -12426,10 +12560,10 @@ end)()
 		table.clear(self.Connections)
 	end
 	if Core then
-		Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2235]), ProcessPanelModule)
-		local okPanel, errPanel = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2235]))
+		Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2250]), ProcessPanelModule)
+		local okPanel, errPanel = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2250]))
 		if not okPanel then
-			warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2250]), errPanel)
+			warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2265]), errPanel)
 		end
 	else
 		ProcessPanelModule:Init()
@@ -12437,35 +12571,35 @@ end)()
 	;(function()
 		local function section(text,order)
 			local label=Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[952]),outrosScroll)
-			label.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2251])..order;label.LayoutOrder=order;label.Size=UDim2.new(1,-8,0,36)
+			label.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2266])..order;label.LayoutOrder=order;label.Size=UDim2.new(1,-8,0,36)
 			label.BackgroundTransparency=1;label.Font=Enum.Font.GothamBold;label.TextSize=15
 			label.TextXAlignment=Enum.TextXAlignment.Left;label.TextColor3=Color3.fromRGB(236,64,88);label.Text=text
 		end
-		section((__ARASAKA_OBF_STR_POOL_Q7F31A[2252]),100)
-		section((__ARASAKA_OBF_STR_POOL_Q7F31A[2253]),200)
-		section((__ARASAKA_OBF_STR_POOL_Q7F31A[2254]),300)
-		section((__ARASAKA_OBF_STR_POOL_Q7F31A[2255]),400)
+		section((__ARASAKA_OBF_STR_POOL_Q7F31A[2267]),100)
+		section((__ARASAKA_OBF_STR_POOL_Q7F31A[2268]),200)
+		section((__ARASAKA_OBF_STR_POOL_Q7F31A[2269]),300)
+		section((__ARASAKA_OBF_STR_POOL_Q7F31A[2270]),400)
 		local button=CriarBotaoOutros((__ARASAKA_OBF_STR_POOL_Q7F31A[110]),120)
-		button.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2256]);button.Size=UDim2.new(1,-6,0,48)
+		button.Name=(__ARASAKA_OBF_STR_POOL_Q7F31A[2271]);button.Size=UDim2.new(1,-6,0,48)
 		local names={(__ARASAKA_OBF_STR_POOL_Q7F31A[116]),(__ARASAKA_OBF_STR_POOL_Q7F31A[114]),(__ARASAKA_OBF_STR_POOL_Q7F31A[112])}
-		local function paint()button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2257])..names[ArasakaOptionSizing.Mode]end
+		local function paint()button.Text=(__ARASAKA_OBF_STR_POOL_Q7F31A[2272])..names[ArasakaOptionSizing.Mode]end
 		Core:TrackConnection((__ARASAKA_OBF_STR_POOL_Q7F31A[15]),button.Activated:Connect(function()
 			playClickSound();ArasakaOptionSizing:SetMode(ArasakaOptionSizing.Mode%3+1);paint()
 		end))
 		ArasakaOptionSizing.Mode=1;ArasakaOptionSizing:Start();paint()
 	end)()
 
-		Utils.PerfEnd((__ARASAKA_OBF_STR_POOL_Q7F31A[1980]))
+		Utils.PerfEnd((__ARASAKA_OBF_STR_POOL_Q7F31A[1997]))
 	end
 	Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[960]), System)
 	local systemOk, systemErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[960]))
-	if not systemOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2258]), systemErr) end
-	local SystemUIModule = { Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2259]) }
+	if not systemOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2273]), systemErr) end
+	local SystemUIModule = { Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2274]) }
 	function SystemUIModule:Init()
 		local minimizado = false
 		local TAMANHO_NORMAL = isMobileUI and UDim2.new(0, 720, 0, 520) or UDim2.new(0, 820, 0, 520)
-		local miniLogo = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[2260]))
-		miniLogo.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2261])
+		local miniLogo = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[2275]))
+		miniLogo.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2276])
 		miniLogo.Size = UDim2.fromOffset(52, 52)
 		miniLogo.AnchorPoint = Vector2.new(0, 0)
 		miniLogo.Position = UDim2.new(0, 22, 0.5, -26)
@@ -12555,11 +12689,11 @@ end)()
 			screenGui.Enabled = true
 			RestaurarPainel()
 		end)
-		local oldHud = targetGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1966]))
+		local oldHud = targetGui:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1983]))
 		if oldHud then oldHud:Destroy() end
 		local licenseGui = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[946]))
 		licenseGui.AutoLocalize = false
-		licenseGui.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1966])
+		licenseGui.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[1983])
 		licenseGui.IgnoreGuiInset = true
 		licenseGui.ResetOnSpawn = false
 		licenseGui.DisplayOrder = 2147483000
@@ -12567,7 +12701,7 @@ end)()
 		licenseGui.Parent = targetGui
 		self.HudGui = licenseGui
 		local damageBadge = Instance.new((__ARASAKA_OBF_STR_POOL_Q7F31A[992]))
-		damageBadge.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2262])
+		damageBadge.Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2277])
 		damageBadge.AnchorPoint = Vector2.new(0.5, 1)
 		damageBadge.Position = UDim2.new(0.5, 0, 1, -82)
 		damageBadge.Size = UDim2.new(0, 225, 0, 50)
@@ -12592,7 +12726,7 @@ end)()
 		damageTitle.BackgroundTransparency = 1
 		damageTitle.Position = UDim2.new(0, 51, 0, 7)
 		damageTitle.Size = UDim2.new(1, -58, 0, 15)
-		damageTitle.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2263])
+		damageTitle.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2278])
 		damageTitle.TextColor3 = Color3.fromRGB(220, 220, 220)
 		damageTitle.Font = Enum.Font.GothamBold
 		damageTitle.TextSize = 10
@@ -12602,28 +12736,28 @@ end)()
 		damageText.BackgroundTransparency = 1
 		damageText.Position = UDim2.new(0, 51, 0, 24)
 		damageText.Size = UDim2.new(1, -58, 0, 17)
-		damageText.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2264])
+		damageText.Text = (__ARASAKA_OBF_STR_POOL_Q7F31A[2279])
 		damageText.TextColor3 = Color3.fromRGB(236, 64, 88)
 		damageText.Font = Enum.Font.Code
 		damageText.TextSize = 10
 		damageText.TextXAlignment = Enum.TextXAlignment.Left
 		damageText.Parent = damageBadge
 		local DAMAGE_BOSS_NAMES = {
-			(__ARASAKA_OBF_STR_POOL_Q7F31A[1819]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1820]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1821]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1822]),
-			(__ARASAKA_OBF_STR_POOL_Q7F31A[1823]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1652]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1653]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1654])
+			(__ARASAKA_OBF_STR_POOL_Q7F31A[1836]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1837]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1838]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1839]),
+			(__ARASAKA_OBF_STR_POOL_Q7F31A[1840]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1652]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1653]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1654])
 		}
 		local function formatBossDamage(value)
 			local n = math.max(0, math.floor(tonumber(value) or 0))
 			local s = tostring(n)
-			local formatted = s:reverse():gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2062]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2063])):reverse()
+			local formatted = s:reverse():gsub((__ARASAKA_OBF_STR_POOL_Q7F31A[2079]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2080])):reverse()
 			if formatted:sub(1, 1) == (__ARASAKA_OBF_STR_POOL_Q7F31A[1574]) then
 				formatted = formatted:sub(2)
 			end
 			return formatted
 		end
 		local function getActiveBossDamageFolder()
-			local events = workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1817]))
-			local arena = events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1818]))
+			local events = workspace:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1834]))
+			local arena = events and events:FindFirstChild((__ARASAKA_OBF_STR_POOL_Q7F31A[1835]))
 			if not arena then return nil, nil end
 			for _, bossName in ipairs(DAMAGE_BOSS_NAMES) do
 				local boss = arena:FindFirstChild(bossName)
@@ -12679,12 +12813,12 @@ end)()
 			local damage, label = readBossDamage()
 			label = label or (__ARASAKA_OBF_STR_POOL_Q7F31A[84])
 			if damage == nil then
-				damageText.Text = label .. (__ARASAKA_OBF_STR_POOL_Q7F31A[2265])
+				damageText.Text = label .. (__ARASAKA_OBF_STR_POOL_Q7F31A[2280])
 			else
 				damageText.Text = label .. (__ARASAKA_OBF_STR_POOL_Q7F31A[1314]) .. formatBossDamage(damage)
 			end
 		end
-		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2266]), function(isAlive)
+		Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2281]), function(isAlive)
 			while isAlive() and licenseGui.Parent do
 				if not Core:GetConfig((__ARASAKA_OBF_STR_POOL_Q7F31A[1043]), false) then
 					pcall(refreshBossDamageBadge)
@@ -12696,18 +12830,18 @@ end)()
 		task.defer(clampMainWindow)
 	end
 	function SystemUIModule:Stop()
-		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2266]))
+		Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2281]))
 		if self.HudGui then
 			pcall(function() self.HudGui:Destroy() end)
 			self.HudGui = nil
 		end
-		Core:CleanupOwner((__ARASAKA_OBF_STR_POOL_Q7F31A[2259]))
+		Core:CleanupOwner((__ARASAKA_OBF_STR_POOL_Q7F31A[2274]))
 	end
 	if Core then
-		Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2259]), SystemUIModule)
-		local okSystem, errSystem = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2259]))
+		Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2274]), SystemUIModule)
+		local okSystem, errSystem = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2274]))
 		if not okSystem then
-			warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2267]), errSystem)
+			warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2282]), errSystem)
 		end
 	else
 		SystemUIModule:Init()
@@ -12716,30 +12850,30 @@ end
 function UI:Stop()
 	for _, workerName in ipairs({
 		(__ARASAKA_OBF_STR_POOL_Q7F31A[1631]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1615]),
-		(__ARASAKA_OBF_STR_POOL_Q7F31A[2185]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2204]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2266]),
-		(__ARASAKA_OBF_STR_POOL_Q7F31A[1543]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1532]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2268]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1906]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1924]),
+		(__ARASAKA_OBF_STR_POOL_Q7F31A[2200]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2219]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2281]),
+		(__ARASAKA_OBF_STR_POOL_Q7F31A[1543]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1532]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2283]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1923]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1941]),
 	}) do
 		Core:StopWorker(workerName)
 	end
-	for _, moduleName in ipairs({(__ARASAKA_OBF_STR_POOL_Q7F31A[2235]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2228]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2259]), (__ARASAKA_OBF_STR_POOL_Q7F31A[958])}) do
+	for _, moduleName in ipairs({(__ARASAKA_OBF_STR_POOL_Q7F31A[2250]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2243]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2274]), (__ARASAKA_OBF_STR_POOL_Q7F31A[958])}) do
 		if Core:IsRunning(moduleName) then
 			Core:StopModule(moduleName)
 		end
 	end
-	for _, owner in ipairs({(__ARASAKA_OBF_STR_POOL_Q7F31A[1621]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2227]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1880]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1544]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2269]), (__ARASAKA_OBF_STR_POOL_Q7F31A[15])}) do
+	for _, owner in ipairs({(__ARASAKA_OBF_STR_POOL_Q7F31A[1621]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2242]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1897]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1544]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2284]), (__ARASAKA_OBF_STR_POOL_Q7F31A[15])}) do
 		Core:CleanupOwner(owner)
 	end
 	if self.ScreenGui then
 		pcall(function() self.ScreenGui:Destroy() end)
 		self.ScreenGui = nil
 	end
-	for _, guiName in ipairs({(__ARASAKA_OBF_STR_POOL_Q7F31A[989]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1966])}) do
+	for _, guiName in ipairs({(__ARASAKA_OBF_STR_POOL_Q7F31A[989]), (__ARASAKA_OBF_STR_POOL_Q7F31A[1983])}) do
 		local gui = targetGui:FindFirstChild(guiName)
 		if gui then pcall(function() gui:Destroy() end) end
 	end
 end
 ProcessControlModule = {
-	Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2270])
+	Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2285])
 }
 function ProcessControlModule:StopAllManagedWorkers()
 	Core:StopAllWorkers()
@@ -12748,15 +12882,15 @@ end
 function ProcessControlModule:GetSnapshot()
 	return Core:GetWorkerSnapshot()
 end
-Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2270]), ProcessControlModule)
+Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2285]), ProcessControlModule)
 local CoreMemoryModule = {
-	Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2271])
+	Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2286])
 }
 function CoreMemoryModule:Start()
-	if Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[2271])) then
+	if Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[2286])) then
 		return true
 	end
-	return Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2271]), function(isAlive)
+	return Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2286]), function(isAlive)
 		while isAlive() do
 			local elapsed = 0
 			while elapsed < 30 and isAlive() do
@@ -12766,7 +12900,7 @@ function CoreMemoryModule:Start()
 			if not isAlive() then
 				break
 			end
-			local ok, kb = pcall(function() return collectgarbage((__ARASAKA_OBF_STR_POOL_Q7F31A[2272])) end)
+			local ok, kb = pcall(function() return collectgarbage((__ARASAKA_OBF_STR_POOL_Q7F31A[2287])) end)
 			if ok then
 				Core.MemoryStats = Core.MemoryStats or {}
 				Core.MemoryStats.luaMB = kb / 1024
@@ -12776,49 +12910,49 @@ function CoreMemoryModule:Start()
 	end)
 end
 function CoreMemoryModule:Stop()
-	return Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2271]))
+	return Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2286]))
 end
-Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2271]), CoreMemoryModule)
-local coreMemoryOk, coreMemoryErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2271]))
+Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2286]), CoreMemoryModule)
+local coreMemoryOk, coreMemoryErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2286]))
 if not coreMemoryOk then
-	warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2273]), coreMemoryErr)
+	warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2288]), coreMemoryErr)
 else
 	 
 end
-local MemoryJanitorModule = { Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2274]) }
+local MemoryJanitorModule = { Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2289]) }
 function MemoryJanitorModule:Start()
-	if Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[2274])) then return true end
-	return Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2274]), function(isAlive)
+	if Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[2289])) then return true end
+	return Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2289]), function(isAlive)
 		while isAlive() do
 			task.wait(60)
 			if not isAlive() then break end
 			local ok, err = pcall(function()
 				Core:MemoryHousekeeping()
 			end)
-			if not ok then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2275]), err) end
+			if not ok then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2290]), err) end
 		end
 	end)
 end
 function MemoryJanitorModule:Stop()
-	return Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2274]))
+	return Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2289]))
 end
-Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2274]), MemoryJanitorModule)
-local janitorOk, janitorErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2274]))
-if not janitorOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2276]), janitorErr) end
+Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2289]), MemoryJanitorModule)
+local janitorOk, janitorErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2289]))
+if not janitorOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2291]), janitorErr) end
 local HubLifecycleModule = {
-	Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2277])
+	Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2292])
 }
 function HubLifecycleModule:Start()
-	if Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[2277])) then
+	if Core:IsWorkerRunning((__ARASAKA_OBF_STR_POOL_Q7F31A[2292])) then
 		return true
 	end
-	return Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2277]), function(isAlive)
+	return Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2292]), function(isAlive)
 		while isAlive() do
 			task.wait(0.25)
 			if not Core:IsAlive() then
 				local names = {}
 				for workerName in pairs(Core.Workers) do
-					if workerName ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[2277]) then
+					if workerName ~= (__ARASAKA_OBF_STR_POOL_Q7F31A[2292]) then
 						table.insert(names, workerName)
 					end
 				end
@@ -12831,29 +12965,29 @@ function HubLifecycleModule:Start()
 	end)
 end
 function HubLifecycleModule:Stop()
-	return Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2277]))
+	return Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2292]))
 end
-Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2277]), HubLifecycleModule)
-local lifecycleOk, lifecycleErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2277]))
+Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2292]), HubLifecycleModule)
+local lifecycleOk, lifecycleErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2292]))
 if not lifecycleOk then
-	warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2278]), lifecycleErr)
+	warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2293]), lifecycleErr)
 else
 	 
 end
 local WorkerDiagnosticModule = {
-	Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2279])
+	Name = (__ARASAKA_OBF_STR_POOL_Q7F31A[2294])
 }
 function WorkerDiagnosticModule:Start()
-	return Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2280]), function(isAlive)
+	return Core:StartWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2295]), function(isAlive)
 		while isAlive() do
 			task.wait(0.25)
 		end
 	end)
 end
 function WorkerDiagnosticModule:Stop()
-	return Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2280]))
+	return Core:StopWorker((__ARASAKA_OBF_STR_POOL_Q7F31A[2295]))
 end
-Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2279]), WorkerDiagnosticModule)
+Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[2294]), WorkerDiagnosticModule)
 Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[12]), Utils)
 Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[15]), UI)
 Core:RegisterModule((__ARASAKA_OBF_STR_POOL_Q7F31A[954]), Farms)
@@ -12867,7 +13001,7 @@ Core:SetRunning(true)
 local uiStart = os.clock()
 local uiOk, uiErr = Core:StartModule((__ARASAKA_OBF_STR_POOL_Q7F31A[15]))
 if not uiOk then
-	warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2281]), uiErr)
+	warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2296]), uiErr)
 	return
 end
 local uiElapsed = os.clock() - uiStart
@@ -12893,11 +13027,11 @@ end
  
  
  
-Core:Notify((__ARASAKA_OBF_STR_POOL_Q7F31A[1036]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2282]))
-print((__ARASAKA_OBF_STR_POOL_Q7F31A[2283]))
+Core:Notify((__ARASAKA_OBF_STR_POOL_Q7F31A[1036]), (__ARASAKA_OBF_STR_POOL_Q7F31A[2297]))
+print((__ARASAKA_OBF_STR_POOL_Q7F31A[2298]))
  
 
 end
 local bootOk, bootError = xpcall(ArasakaBoot, debug.traceback)
-if not bootOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2284]), bootError)
+if not bootOk then warn((__ARASAKA_OBF_STR_POOL_Q7F31A[2299]), bootError)
  end
