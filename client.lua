@@ -7807,9 +7807,9 @@ end
     end
     local function getBossTargetPositionForKey(key)
         local def=CHRISTMAS_BOSSES_BY_KEY[key]
-        if def then local target=workspace:FindFirstChild(def.name);if target and target:IsA("Model")then local hum=target:FindFirstChildOfClass("Humanoid");if hum and hum.Health<=0 then return nil end;return getBossTargetInstancePosition(target)end;return nil end
+        if def then local target=nil;for _,m in ipairs(workspace:GetChildren())do if m.Name==def.name and m:IsA("Model")then local hp=m:GetAttribute("Health");if hp==nil or hp>0 then target=m;break end end end;if target then return getBossTargetInstancePosition(target)end;return nil end
         local events=workspace:FindFirstChild("Events");local arena=events and events:FindFirstChild("BossArena")
-        local target=arena and arena:FindFirstChild(key);if target then local hum=target:FindFirstChildOfClass("Humanoid");if hum and hum.Health<=0 then return nil end;return getBossTargetInstancePosition(target)end
+        local target=arena and arena:FindFirstChild(key);if target then local hp=target:GetAttribute("Health");if hp~=nil and hp<=0 then return nil end;return getBossTargetInstancePosition(target)end
         return nil
     end
     local function getQueuedBossTargetPosition()
