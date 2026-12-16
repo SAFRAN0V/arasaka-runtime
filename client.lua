@@ -7648,6 +7648,7 @@ end
     local function bossRewardUnavailable()
         if BossReward.Unavailable then return true end
         if not BossReward.Awaiting or os.clock()-(BossReward.WaitStarted or os.clock())<8 then return false end
+        if bossEventMode=="Natal" and os.clock()-(BossReward.WaitStarted or os.clock())>=25 then BossReward.Unavailable=true;BossReward.UnavailableReason="Tempo de coleta esgotado";return true end
         if bossEventMode=="Normal"then
             local eligible=player:GetAttribute(normalBossConfig.CHEST_ELIGIBLE_ATTRIBUTE or"BossChestEligible")
             local pending=player:GetAttribute(normalBossConfig.CHEST_PENDING_ATTRIBUTE or"BossChestPending")
@@ -8170,6 +8171,7 @@ end
                             Core.LastBossCycle={Target=BossReward.Target,Mode=BossReward.Mode,Claimed=bossChestCollected,
                                 UnavailableReason=BossReward.UnavailableReason,Returned=true,FinishedAt=os.clock(),Cycle=BossReward.Cycle}
                             releaseBossChestHold()
+                            if bossEventMode=="Natal" then resetBossSelectionSequence() end
                             local nextPos,nextTarget=getQueuedBossTargetPosition()
                             if nextPos and nextTarget then
                                 resetBossCycleState();bossTeamStatus.Text="Baú coletado // próximo boss: "..nextTarget.Name
