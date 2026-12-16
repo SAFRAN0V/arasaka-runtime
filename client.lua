@@ -7807,26 +7807,25 @@ end
     end
     local function getBossTargetPositionForKey(key)
         local def=CHRISTMAS_BOSSES_BY_KEY[key]
-        if def then local target=workspace:FindFirstChild(def.name);if target and target:IsA("Model")then return getBossTargetInstancePosition(target)end;return nil end
+        if def then local target=workspace:FindFirstChild(def.name);if target and target:IsA("Model")then local hum=target:FindFirstChildOfClass("Humanoid");if hum and hum.Health<=0 then return nil end;return getBossTargetInstancePosition(target)end;return nil end
         local events=workspace:FindFirstChild("Events");local arena=events and events:FindFirstChild("BossArena")
-        local target=arena and arena:FindFirstChild(key);if target then return getBossTargetInstancePosition(target)end
+        local target=arena and arena:FindFirstChild(key);if target then local hum=target:FindFirstChildOfClass("Humanoid");if hum and hum.Health<=0 then return nil end;return getBossTargetInstancePosition(target)end
         return nil
     end
     local function getQueuedBossTargetPosition()
         local keys={}
-        if bossEventMode=="Natal"then for _,key in ipairs(NATAL_BOSS_SELECTION_KEYS)do if NatalBossSelection[key]then table.insert(keys,key)end end
+        if bossEventMode=="Natal"then for _,key in ipairs(NATAL_BOSS_SELECTION_KEYS)do if NatalBossSelection[key]then table.insert(keys,1,key)end end
         else for _,key in ipairs(NORMAL_BOSS_SELECTION_KEYS)do if BossSelection[key]then table.insert(keys,key)end end end
         local signature=bossEventMode..":"..table.concat(keys,"|")
         if bossSequence.Signature~=signature then bossSequence.Mode=bossEventMode;bossSequence.Signature=signature;bossSequence.Keys=keys;bossSequence.Index=1;bossSequence.Candidate=nil end
-        if #bossSequence.Keys==0 or bossSequence.Index>#bossSequence.Keys then return nil end
+        if #bossSequence.Keys==0 then return nil end
         local candidate=bossSequence.Candidate
         if candidate then
             local position,target=getBossTargetPositionForKey(candidate.Key)
             if target==candidate.Target and position then return position,target end
-            bossSequence.Index=candidate.Index+1;bossSequence.Candidate=nil
-            if bossSequence.Index>#bossSequence.Keys then return nil end
+            bossSequence.Candidate=nil
         end
-        for i=bossSequence.Index,#bossSequence.Keys do
+        for i=1,#bossSequence.Keys do
             local key=bossSequence.Keys[i]
             local position,target=getBossTargetPositionForKey(key)
             if position and target then bossSequence.Index=i;bossSequence.Candidate={Key=key,Index=i,Target=target};return position,target end
