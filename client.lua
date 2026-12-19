@@ -1724,7 +1724,7 @@ end
 local ArasakaDev=(function()
     local D={OwnerId=2391832464}
     D.IsOwner=player.UserId==D.OwnerId
-    local verified={[4490224998]=true,[2391832464]=true,[2666151338]=true,[1482534029]=true}
+    local verified={[4490224998]=true,[2391832464]=true,[2666151338]=true,[1482534029]=true,[1207171299]=true}
     local registry=setmetatable({},{__mode="k"})
     local function escape(s)
         return tostring(s):gsub("&","&amp;"):gsub("<","&lt;"):gsub(">","&gt;"):gsub('"',"&quot;")
@@ -7806,9 +7806,26 @@ end
         if part then return part.Position,target end
         return nil
     end
+    local BOSS_ID_BY_NAME={["Cookie Crusher"]="CookieCrusher",["Frostfang Yeti"]="FrostfangYeti",["Peppermint Commander"]="PeppermintCommander",["Krampus Warlord"]="KrampusWarlord"}
+    local function bossKeyReason(key)
+        local def=CHRISTMAS_BOSSES_BY_KEY[key]
+        if not def then return tostring(key)..": sem configuração" end
+        local found,alive=false,false
+        for _,m in ipairs(workspace:GetChildren())do
+            if m.Name==def.name and m:IsA("Model") then
+                found=true
+                local hp=m:GetAttribute("Health")
+                if hp==nil or hp>0 then alive=true end
+            end
+        end
+        if alive then return def.name..": vivo, mas fora da fila" end
+        if found then return def.name..": morto" end
+        return def.name..": não spawnado"
+    end
+    local BOSS_STREAM_POS={Cookie=Vector3.new(-19067.9,151.7,-17878.9),Frostfang=Vector3.new(-20907,210.5,-17721.8),Peppermint=Vector3.new(-19231.5,280.1,-17439.9),Krampus=Vector3.new(-20827.8,350.9,-17171.9)}
     local function getBossTargetPositionForKey(key)
         local def=CHRISTMAS_BOSSES_BY_KEY[key]
-        if def then local target=nil;for _,m in ipairs(workspace:GetChildren())do if m.Name==def.name and m:IsA("Model")then local hp=m:GetAttribute("Health");if hp==nil or hp>0 then target=m;break end end end;if target then return getBossTargetInstancePosition(target)end;return nil end
+        if def then local target=nil;local wantId=BOSS_ID_BY_NAME[def.name];for _,m in ipairs(workspace:GetChildren())do if m.Name==def.name and m:IsA("Model")then local id=m:GetAttribute("BossId");local idOk=(wantId==nil) or id==nil or id==wantId;local hp=m:GetAttribute("Health");if idOk and(hp==nil or hp>0)then target=m;break end end end;if target then BOSS_STREAM_POS[key]=target:GetPivot().Position;return getBossTargetInstancePosition(target)end;if bossEventMode=="Natal" then local sp=BOSS_STREAM_POS[key];if sp then task.spawn(function()pcall(function()player:RequestStreamAroundAsync(sp)end)end)end end;return nil end
         local events=workspace:FindFirstChild("Events");local arena=events and events:FindFirstChild("BossArena")
         local target=arena and arena:FindFirstChild(key);if target then local hp=target:GetAttribute("Health");if hp~=nil and hp<=0 then return nil end;return getBossTargetInstancePosition(target)end
         return nil
@@ -8476,7 +8493,7 @@ end
                     else
                         local selection=bossEventMode=="Natal"and NatalBossSelection or BossSelection
                         local any=false;for _,selected in pairs(selection)do if selected then any=true;break end end
-                        message=any and "Aguardando um dos bosses selecionados aparecer."or"Escolha pelo menos um boss nas configurações."
+                        local parts={};for key,selected in pairs(selection)do if selected then table.insert(parts,bossKeyReason(key))end end;message=any and("Aguardando um dos bosses selecionados // "..table.concat(parts," | "))or"Escolha pelo menos um boss nas configurações."
                     end
                 end
                 bossStatus.Text="Status: "..message
