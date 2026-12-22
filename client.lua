@@ -5722,6 +5722,7 @@ end)()
         local passEnabled = {Prestige = false, Missions = false, Rewards = false}
         local passBusy = false
         local passNextRequest = 0
+        local passRetryAfter = {}
 
         local function setPassButton(button, enabled)
             button.Text = button:GetAttribute("PassLabel") .. (enabled and ": ON 🟢" or ": OFF 🔴")
@@ -5749,7 +5750,11 @@ end)()
                 return passRemote:InvokeServer(action)
             end)
             passBusy = false
-            passNextRequest = os.clock() + 1
+            if ok and type(result) == "table" and tostring(result.Reason):lower() == "busy" then
+                passNextRequest = os.clock() + 30
+            else
+                passNextRequest = os.clock() + 1
+            end
             return ok and result or nil
         end
 
@@ -5769,7 +5774,16 @@ end)()
                         if type(quest) == "table" and quest.Category and quest.Key
                             and (quest.Progress or 0) >= (quest.Count or math.huge)
                             and not quest.Claimed then
-                            passInvoke("ClaimQuest", quest.Category, quest.Key)
+                            local retryKey = tostring(quest.Category) .. "/" .. tostring(quest.Key)
+                            local retryAt = passRetryAfter[retryKey] or 0
+                            if os.clock() >= retryAt then
+                                local result = passInvoke("ClaimQuest", quest.Category, quest.Key)
+                                if type(result) == "table" and not result.Ok then
+                                    passRetryAfter[retryKey] = os.clock() + 30
+                                elseif type(result) == "table" and result.Ok then
+                                    passRetryAfter[retryKey] = nil
+                                end
+                            end
                         end
                     end
                 end
