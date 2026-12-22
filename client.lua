@@ -2855,14 +2855,46 @@ local function ArasakaPetPicture(name)
     end
     return ""
 end
-local function AbrirMenuSelecao(titulo, listaOpcoes, callback)
+local function ArasakaAuraPicture(auraOrName)
+    local auraName = typeof(auraOrName) == "Instance" and auraOrName.Name or tostring(auraOrName or "")
+    local ReplicatedStorage = game:GetService("ReplicatedStorage")
+    local shared = ReplicatedStorage:FindFirstChild("shared")
+    local runtime = shared and shared:FindFirstChild("runtime")
+    local previews = runtime and runtime:FindFirstChild("auraIndexPreviews")
+    local preview = previews and previews:FindFirstChild(auraName)
+    if preview then
+        if preview:IsA("ParticleEmitter") then return preview.Texture end
+        if preview:IsA("ImageLabel") or preview:IsA("ImageButton") then return preview.Image end
+        for _, child in ipairs(preview:GetDescendants()) do
+            if child:IsA("ParticleEmitter") then return child.Texture end
+            if child:IsA("ImageLabel") or child:IsA("ImageButton") then return child.Image end
+        end
+    end
+    if typeof(auraOrName) ~= "Instance" then return "" end
+    local image = auraOrName:FindFirstChild("image")
+    if image then
+        if image:IsA("StringValue") then return image.Value end
+        if image:IsA("ParticleEmitter") then return image.Texture end
+        if image:IsA("ImageLabel") or image:IsA("ImageButton") then return image.Image end
+    end
+    for _, child in ipairs(auraOrName:GetDescendants()) do
+        if child:IsA("ParticleEmitter") then return child.Texture end
+    end
+    return ""
+end
+local function AbrirMenuSelecao(titulo, listaOpcoes, callback, selectedValues, backCallback)
+    local multiSelect = type(selectedValues) == "table"
+    local defaultCardColor = Color3.fromRGB(13, 13, 13)
+    local selectedCardColor = Color3.fromRGB(55, 10, 10)
     local petMode=titulo:lower():find("pet",1,true) or titulo:find("Time Treino",1,true) or titulo:find("Time Rebirth",1,true)
+    local auraMode=titulo:lower():find("aura",1,true) ~= nil
+    local visualMode=petMode or auraMode
     local oldDrop = targetGui:FindFirstChild("ArasakaDropdown_Gui")
     if oldDrop then oldDrop:Destroy() end
     local dropGui = Instance.new("ScreenGui")
     dropGui.AutoLocalize = false
     -- The hub owns this language; experience localization must not rewrite it.
-    if petMode then dropGui.AutoLocalize=false end
+    if visualMode then dropGui.AutoLocalize=false end
     dropGui.Name = "ArasakaDropdown_Gui"
     dropGui.Parent = targetGui
     dropGui.IgnoreGuiInset = true
@@ -2940,24 +2972,40 @@ local function AbrirMenuSelecao(titulo, listaOpcoes, callback)
     Instance.new("UICorner", closeBtn).CornerRadius = UDim.new(0, 3)
     local closeStroke = Instance.new("UIStroke", closeBtn)
     closeStroke.Color = Color3.fromRGB(45, 45, 45)
+    local backBtn
+    if backCallback then
+        backBtn = Instance.new("TextButton", header)
+        backBtn.Size = UDim2.new(0, 28, 0, 28)
+        backBtn.Position = UDim2.new(1, -75, 0.5, -14)
+        backBtn.BackgroundColor3 = Color3.fromRGB(15, 15, 15)
+        backBtn.BorderSizePixel = 0
+        backBtn.Text = "←"
+        backBtn.TextColor3 = Color3.fromRGB(215, 50, 50)
+        backBtn.Font = Enum.Font.GothamBold
+        backBtn.TextSize = 16
+        Instance.new("UICorner", backBtn).CornerRadius = UDim.new(0, 3)
+        local backStroke = Instance.new("UIStroke", backBtn)
+        backStroke.Color = Color3.fromRGB(45, 45, 45)
+    end
     local separator = Instance.new("Frame", mainFrame)
     separator.Size = UDim2.new(1, -24, 0, 1)
     separator.Position = UDim2.new(0, 12, 0, 65)
     separator.BackgroundColor3 = Color3.fromRGB(38, 38, 38)
     separator.BorderSizePixel = 0
     local petSearch=nil
-    if petMode then
+    if visualMode then
         petSearch=Instance.new("TextBox",mainFrame)
         petSearch.Name="PetNameSearch";petSearch.Position=UDim2.fromOffset(12,74)
         petSearch.Size=UDim2.new(1,-24,0,32);petSearch.BackgroundColor3=Color3.fromRGB(23,23,28)
         petSearch.BorderSizePixel=0;petSearch.Font=Enum.Font.Gotham;petSearch.TextSize=14
-        petSearch.PlaceholderText="Buscar pet pelo nome...";petSearch.Text="";petSearch.ClearTextOnFocus=false
+        petSearch.PlaceholderText=auraMode and "Buscar aura pelo nome..." or "Buscar pet pelo nome..."
+        petSearch.Text="";petSearch.ClearTextOnFocus=false
         petSearch.TextColor3=Color3.fromRGB(235,235,240)
         Instance.new("UICorner",petSearch).CornerRadius=UDim.new(0,7)
     end
     local scroll = Instance.new("ScrollingFrame", mainFrame)
-    scroll.Size = UDim2.new(1, -24, 1, petMode and -127 or -91)
-    scroll.Position = UDim2.new(0, 12, 0, petMode and 112 or 76)
+    scroll.Size = UDim2.new(1, -24, 1, visualMode and -127 or -91)
+    scroll.Position = UDim2.new(0, 12, 0, visualMode and 112 or 76)
     scroll.BackgroundTransparency = 1
     scroll.BorderSizePixel = 0
     scroll.ScrollBarThickness = UserInputService.TouchEnabled and 7 or 3
@@ -2967,8 +3015,8 @@ local function AbrirMenuSelecao(titulo, listaOpcoes, callback)
     scroll.ScrollingDirection = Enum.ScrollingDirection.Y
     scroll.ElasticBehavior = Enum.ElasticBehavior.Never
     scroll.Active = true
-    local layout = Instance.new(petMode and "UIGridLayout" or "UIListLayout", scroll)
-    if petMode then
+    local layout = Instance.new(visualMode and "UIGridLayout" or "UIListLayout", scroll)
+    if visualMode then
         layout.CellSize=UDim2.new(1/petColumns,-8,0,132)
         layout.CellPadding=UDim2.fromOffset(8,8)
         layout.FillDirectionMaxCells=petColumns
@@ -2995,6 +3043,12 @@ local function AbrirMenuSelecao(titulo, listaOpcoes, callback)
         if dropGui then dropGui:Destroy() end
     end
     table.insert(dropConnections, closeBtn.Activated:Connect(fecharDropdown))
+    if backBtn then
+        table.insert(dropConnections, backBtn.Activated:Connect(function()
+            fecharDropdown()
+            backCallback()
+        end))
+    end
     table.insert(dropConnections, bgOverlay.Activated:Connect(fecharDropdown))
     for index, itemData in ipairs(listaOpcoes) do
         local nameText = typeof(itemData) == "table" and itemData.Text or tostring(itemData)
@@ -3003,7 +3057,7 @@ local function AbrirMenuSelecao(titulo, listaOpcoes, callback)
         itemBtn:SetAttribute("PetSearchName",nameText:lower())
         itemBtn.LayoutOrder = index
         itemBtn.Size = UDim2.new(1, -6, 0, 64)
-        itemBtn.BackgroundColor3 = Color3.fromRGB(13, 13, 13)
+        itemBtn.BackgroundColor3 = multiSelect and selectedValues[valueData] and selectedCardColor or defaultCardColor
         itemBtn.BorderSizePixel = 0
         itemBtn.Text = ""
         itemBtn.AutoButtonColor = false
@@ -3022,7 +3076,7 @@ local function AbrirMenuSelecao(titulo, listaOpcoes, callback)
         indexLbl.Font = Enum.Font.Code
         indexLbl.TextSize = 12
         local itemLbl = Instance.new("TextLabel")
-        if petMode then
+        if visualMode then
             itemLbl.AutoLocalize=false
             itemLbl:SetAttribute("ArasakaNoTranslate",true)
         end
@@ -3030,7 +3084,7 @@ local function AbrirMenuSelecao(titulo, listaOpcoes, callback)
         itemLbl.Size = UDim2.new(1, -45, 1, 0)
         itemLbl.Position = UDim2.new(0, 36, 0, 0)
         itemLbl.BackgroundTransparency = 1
-        if petMode then
+        if visualMode then
             itemLbl.AutoLocalize=false
             itemLbl:SetAttribute("ArasakaNoTranslate",true)
         end
@@ -3041,15 +3095,18 @@ local function AbrirMenuSelecao(titulo, listaOpcoes, callback)
         itemLbl.TextXAlignment = Enum.TextXAlignment.Left
         itemLbl.TextTruncate = Enum.TextTruncate.AtEnd
         local isPlayer=typeof(valueData)=="Instance" and valueData:IsA("Player")
-        if petMode or isPlayer then
+        if visualMode or isPlayer then
             indexLbl.Visible=false
             local photo=Instance.new("ImageLabel",itemBtn)
-            photo.Name=petMode and "PetPicture" or "PlayerAvatar"
+            photo.Name=petMode and "PetPicture" or (auraMode and "AuraPicture" or "PlayerAvatar")
             photo.BackgroundTransparency=1;photo.BorderSizePixel=0
             photo.ScaleType=Enum.ScaleType.Fit
-            if petMode then
+            if visualMode then
                 local exact=type(itemData)=="table"and itemData.Pet
-                photo.Image=exact and exact.Value or ArasakaPetPicture(tostring(valueData))
+                local exactAura=type(itemData)=="table"and itemData.Aura
+                local auraName=type(itemData)=="table"and itemData.AuraName
+                photo.Image=auraMode and ArasakaAuraPicture(exactAura or auraName)
+                    or (exact and exact.Value or ArasakaPetPicture(tostring(valueData)))
                 photo.Size=UDim2.fromOffset(68,68);photo.Position=UDim2.new(.5,-34,0,8)
                 itemLbl.Position=UDim2.fromOffset(7,82);itemLbl.Size=UDim2.new(1,-14,0,42)
                 itemLbl.TextWrapped=true;itemLbl.TextSize=14
@@ -3095,20 +3152,43 @@ local function AbrirMenuSelecao(titulo, listaOpcoes, callback)
                 username.Font=Enum.Font.Gotham;username.TextSize=12;username.TextXAlignment=Enum.TextXAlignment.Left
             end
         end
+        if auraMode and type(itemData) == "table" and tonumber(itemData.Count) then
+            local countBadge = Instance.new("TextLabel", itemBtn)
+            countBadge.Name = "AuraCount"
+            countBadge.AnchorPoint = Vector2.new(1, 0)
+            countBadge.Position = UDim2.new(1, -6, 0, 6)
+            countBadge.Size = UDim2.fromOffset(38, 22)
+            countBadge.BackgroundColor3 = Color3.fromRGB(180, 30, 30)
+            countBadge.BorderSizePixel = 0
+            countBadge.ZIndex = itemBtn.ZIndex + 1
+            countBadge.Text = tostring(itemData.Count)
+            countBadge.TextColor3 = Color3.new(1, 1, 1)
+            countBadge.Font = Enum.Font.GothamBold
+            countBadge.TextSize = 12
+            Instance.new("UICorner", countBadge).CornerRadius = UDim.new(0, 6)
+        end
 
         table.insert(dropConnections, itemBtn.MouseEnter:Connect(function()
-            itemBtn.BackgroundColor3 = Color3.fromRGB(34, 9, 9)
+            itemBtn.BackgroundColor3 = multiSelect and selectedValues[valueData]
+                and Color3.fromRGB(75, 12, 12)
+                or Color3.fromRGB(34, 9, 9)
             itemLine.BackgroundColor3 = Color3.fromRGB(215, 50, 50)
             itemLbl.TextColor3 = Color3.fromRGB(255, 255, 255)
         end))
         table.insert(dropConnections, itemBtn.MouseLeave:Connect(function()
-            itemBtn.BackgroundColor3 = Color3.fromRGB(13, 13, 13)
+            itemBtn.BackgroundColor3 = multiSelect and selectedValues[valueData] and selectedCardColor or defaultCardColor
             itemLine.BackgroundColor3 = Color3.fromRGB(120, 22, 22)
             itemLbl.TextColor3 = Color3.fromRGB(210, 210, 210)
         end))
         table.insert(dropConnections, itemBtn.Activated:Connect(function()
             callback(valueData, nameText)
-            fecharDropdown()
+            if multiSelect then
+                local selected = selectedValues[valueData] == true
+                itemBtn.BackgroundColor3 = selected and selectedCardColor or defaultCardColor
+                itemLbl.TextColor3 = Color3.fromRGB(210, 210, 210)
+            else
+                fecharDropdown()
+            end
         end))
     end
 end
@@ -9264,6 +9344,311 @@ local mounted = humanoid.SeatPart ~= nil or character:GetAttribute("MachineStand
             end
         end)
     end)()
+
+    CriarSecaoTitulo("💰 Venda automática:", 9)
+    local sellPetNames, sellAuraNames, sellAuraLabels = {}, {}, {}
+    local sellActive, sentPetsTotal, sentAurasTotal, preferAuraNext = false, 0, 0, false
+    local function selectedCount(selection)
+        local count = 0
+        for _, selected in pairs(selection) do
+            if selected then count += 1 end
+        end
+        return count
+    end
+    local btnChooseSellPets = Instance.new("TextButton", petScroll)
+    btnChooseSellPets.LayoutOrder = 10
+    btnChooseSellPets.Size = UDim2.new(1, -6, 0, 28)
+    btnChooseSellPets.BackgroundColor3 = Color3.fromRGB(33, 44, 59)
+    btnChooseSellPets.Text = "Escolher pets p/ vender: 0"
+    btnChooseSellPets.TextColor3 = Color3.fromRGB(220, 220, 220)
+    btnChooseSellPets.Font = Enum.Font.GothamBold
+    btnChooseSellPets.TextSize = 11
+    Instance.new("UICorner", btnChooseSellPets).CornerRadius = UDim.new(0, 4)
+    local btnChooseSellAuras = Instance.new("TextButton", petScroll)
+    btnChooseSellAuras.LayoutOrder = 11
+    btnChooseSellAuras.Size = UDim2.new(1, -6, 0, 28)
+    btnChooseSellAuras.BackgroundColor3 = Color3.fromRGB(33, 44, 59)
+    btnChooseSellAuras.Text = "Escolher auras p/ vender: 0"
+    btnChooseSellAuras.TextColor3 = Color3.fromRGB(220, 220, 220)
+    btnChooseSellAuras.Font = Enum.Font.GothamBold
+    btnChooseSellAuras.TextSize = 11
+    Instance.new("UICorner", btnChooseSellAuras).CornerRadius = UDim.new(0, 4)
+    local btnAutoSell = Instance.new("TextButton", petScroll)
+    btnAutoSell.LayoutOrder = 12
+    btnAutoSell.Size = UDim2.new(1, -6, 0, 28)
+    btnAutoSell.BackgroundColor3 = Color3.fromRGB(180, 30, 30)
+    btnAutoSell.Text = "Auto vender: OFF 🔴"
+    btnAutoSell.TextColor3 = Color3.new(1, 1, 1)
+    btnAutoSell.Font = Enum.Font.GothamBold
+    btnAutoSell.TextSize = 11
+    Instance.new("UICorner", btnAutoSell).CornerRadius = UDim.new(0, 4)
+    local sellStatus = Instance.new("TextLabel", petScroll)
+    sellStatus.LayoutOrder = 0
+    sellStatus.Size = UDim2.new(1, -6, 0, 48)
+    sellStatus.BackgroundColor3 = Color3.fromRGB(25, 27, 34)
+    sellStatus.BackgroundTransparency = 0
+    sellStatus.Font = Enum.Font.Gotham
+    sellStatus.TextSize = 12
+    sellStatus.TextWrapped = true
+    sellStatus.TextXAlignment = Enum.TextXAlignment.Left
+    sellStatus.TextYAlignment = Enum.TextYAlignment.Center
+    sellStatus.TextColor3 = Color3.fromRGB(190, 195, 205)
+    sellStatus.Text = "Status: aguardando seleção de pets e/ou auras."
+    Instance.new("UICorner", sellStatus).CornerRadius = UDim.new(0, 8)
+    local sellStatusPadding = Instance.new("UIPadding", sellStatus)
+    sellStatusPadding.PaddingLeft = UDim.new(0, 10)
+    sellStatusPadding.PaddingRight = UDim.new(0, 10)
+    local function setSellStatus(message)
+        sellStatus.Text = "Status: " .. message
+    end
+    local function paintAutoSell()
+        btnChooseSellPets.Text = "Escolher pets p/ vender: " .. selectedCount(sellPetNames)
+        btnChooseSellAuras.Text = "Escolher auras p/ vender: " .. selectedCount(sellAuraNames)
+        btnAutoSell.Text = "Auto vender: " .. (sellActive and "ON 🟢" or "OFF 🔴")
+        btnAutoSell.BackgroundColor3 = sellActive
+            and Color3.fromRGB(40, 160, 40)
+            or Color3.fromRGB(180, 30, 30)
+    end
+    local function getAuraRanks()
+        local found = {}
+        local folder = player:FindFirstChild("powerUpsFolder")
+        if folder then
+            for _, rankFolder in ipairs(folder:GetChildren()) do
+                if rankFolder:IsA("Folder") then found[rankFolder.Name] = true end
+            end
+        end
+        for key, label in pairs(sellAuraLabels) do
+            if sellAuraNames[key] and label.rank then found[label.rank] = true end
+        end
+        local ranks = {}
+        for rank in pairs(found) do table.insert(ranks, rank) end
+        local order = {Basic = 1, Advanced = 2, Rare = 3, Epic = 4, Legendary = 5, Unique = 6}
+        table.sort(ranks, function(a, b)
+            local orderA, orderB = order[a] or 99, order[b] or 99
+            if orderA == orderB then return a:lower() < b:lower() end
+            return orderA < orderB
+        end)
+        return ranks
+    end
+    local function isAuraEvolved(aura)
+        local marker = aura:FindFirstChild("evolved", true)
+        if marker and marker:IsA("BoolValue") then return marker.Value end
+        local evolvedPercent = tonumber(aura:GetAttribute("EvolvedMomentumGainPercent"))
+        local perks = aura:FindFirstChild("perksFolder", true)
+        local currentPercent = perks and perks:FindFirstChild("momentumGainPercent")
+        if currentPercent and currentPercent:IsA("ValueBase") and evolvedPercent then
+            return (tonumber(currentPercent.Value) or 0) >= evolvedPercent
+        end
+        return false
+    end
+    local function getAuraOptions(rank)
+        local grouped, seen = {}, {}
+        local folder = player:FindFirstChild("powerUpsFolder")
+        local rankFolder = folder and folder:FindFirstChild(rank)
+        if rankFolder then
+            for _, aura in ipairs(rankFolder:GetChildren()) do
+                local evolved = isAuraEvolved(aura)
+                local variant = evolved and "Evoluída" or "Normal"
+                local key = rank .. "|" .. aura.Name .. "|" .. (evolved and "evolved" or "normal")
+                local displayName = aura.Name .. " (" .. variant .. ")"
+                sellAuraLabels[key] = {
+                    rank = rank,
+                    name = displayName,
+                    auraName = aura.Name,
+                    evolved = evolved
+                }
+                seen[key] = true
+                local entry = grouped[key]
+                if not entry then
+                    entry = {Text = displayName, Value = key, Aura = aura, AuraName = aura.Name, Count = 0}
+                    grouped[key] = entry
+                end
+                entry.Count += 1
+            end
+        end
+        local options = {}
+        for _, entry in pairs(grouped) do table.insert(options, entry) end
+        for key, label in pairs(sellAuraLabels) do
+            if sellAuraNames[key] and label.rank == rank and not seen[key] then
+                table.insert(options, {Text = label.name, Value = key, AuraName = label.auraName, Count = 0})
+            end
+        end
+        table.sort(options, function(a, b) return a.Text:lower() < b.Text:lower() end)
+        return options
+    end
+    local openAuraRanks
+    local function openAuraOptions(rank)
+        local options = getAuraOptions(rank)
+        AbrirMenuSelecao("Selecione auras: " .. rank, options, function(value)
+            local key = tostring(value)
+            if sellAuraNames[key] then
+                sellAuraNames[key] = nil
+                sellAuraLabels[key] = nil
+            else
+                sellAuraNames[key] = true
+            end
+            paintAutoSell()
+            setSellStatus("Selecionados: " .. selectedCount(sellPetNames) .. " pets e " .. selectedCount(sellAuraNames) .. " auras.")
+        end, sellAuraNames, openAuraRanks)
+    end
+    openAuraRanks = function()
+        local options = {}
+        for _, rank in ipairs(getAuraRanks()) do
+            table.insert(options, {Text = rank, Value = rank})
+        end
+        AbrirMenuSelecao("Escolha o rank", options, function(rank)
+            openAuraOptions(tostring(rank))
+        end)
+    end
+    local function sellBatch()
+        local events = ReplicatedStorage:FindFirstChild("rEvents")
+        local remote = events and events:FindFirstChild("sellPetEvent")
+        if not remote then return 0, 0, 0, 0, false, "Evento de venda indisponível; tentando novamente..." end
+        local batch, petQueue, auraQueue = {}, {}, {}
+        local petsTotal, aurasTotal = 0, 0
+        local function queue(kind, item)
+            local target = kind == "Pet" and petQueue or auraQueue
+            if #target < 10 then table.insert(target, item) end
+        end
+        local petsFolder = player:FindFirstChild("petsFolder")
+        if petsFolder then
+            for _, tier in ipairs(petsFolder:GetChildren()) do
+                if tier:IsA("Folder") then
+                    for _, pet in ipairs(tier:GetChildren()) do
+                        if sellPetNames[pet.Name] then
+                            petsTotal += 1
+                            queue("Pet", pet)
+                        end
+                    end
+                end
+            end
+        end
+        local aurasFolder = player:FindFirstChild("powerUpsFolder")
+        if aurasFolder then
+            for _, rankFolder in ipairs(aurasFolder:GetChildren()) do
+                if rankFolder:IsA("Folder") then
+                    for _, aura in ipairs(rankFolder:GetChildren()) do
+                        local key = rankFolder.Name .. "|" .. aura.Name .. "|" .. (isAuraEvolved(aura) and "evolved" or "normal")
+                        if sellAuraNames[key] then
+                            aurasTotal += 1
+                            queue("Aura", aura)
+                        end
+                    end
+                end
+            end
+        end
+        local petIndex, auraIndex = 1, 1
+        local useAura = preferAuraNext
+        while #batch < 10 and (petQueue[petIndex] or auraQueue[auraIndex]) do
+            if useAura and auraQueue[auraIndex] then
+                table.insert(batch, {kind = "Aura", item = auraQueue[auraIndex]})
+                auraIndex += 1
+            elseif petQueue[petIndex] then
+                table.insert(batch, {kind = "Pet", item = petQueue[petIndex]})
+                petIndex += 1
+            elseif auraQueue[auraIndex] then
+                table.insert(batch, {kind = "Aura", item = auraQueue[auraIndex]})
+                auraIndex += 1
+            end
+            useAura = not useAura
+        end
+        preferAuraNext = useAura
+        local sentPets, sentAuras = 0, 0
+        for _, entry in ipairs(batch) do
+            if entry.item.Parent then
+                local ok, err = pcall(function()
+                    remote:FireServer("sellPet", entry.item)
+                end)
+                if ok then
+                    if entry.kind == "Pet" then
+                        sentPets += 1
+                    else
+                        sentAuras += 1
+                    end
+                else
+                    warn("[ARASAKA][PETS][AUTOSELL] Falha ao solicitar venda de " .. entry.kind .. ":", err)
+                end
+            end
+        end
+        sentPetsTotal += sentPets
+        sentAurasTotal += sentAuras
+        return sentPets, sentAuras, petsTotal, aurasTotal, true
+    end
+    btnChooseSellPets.Activated:Connect(function()
+        playClickSound()
+        local names = GetUserPetsList()
+        local seen = {}
+        for _, name in ipairs(names) do seen[name] = true end
+        for name, selected in pairs(sellPetNames) do
+            if selected and not seen[name] then
+                table.insert(names, name)
+                seen[name] = true
+            end
+        end
+        table.sort(names)
+        if #names == 0 then
+            setSellStatus("nenhum pet encontrado no inventário.")
+            return
+        end
+        local options = {}
+        for _, name in ipairs(names) do
+            table.insert(options, {Text = name, Value = name})
+        end
+        AbrirMenuSelecao("Selecione pets para vender", options, function(value)
+            local name = tostring(value)
+            if sellPetNames[name] then sellPetNames[name] = nil else sellPetNames[name] = true end
+            paintAutoSell()
+            setSellStatus("Selecionados: " .. selectedCount(sellPetNames) .. " pets e " .. selectedCount(sellAuraNames) .. " auras.")
+        end, sellPetNames)
+    end)
+    btnChooseSellAuras.Activated:Connect(function()
+        playClickSound()
+        openAuraRanks()
+    end)
+    btnAutoSell.Activated:Connect(function()
+        playClickSound()
+        if not sellActive and selectedCount(sellPetNames) + selectedCount(sellAuraNames) == 0 then
+            setSellStatus("escolha pelo menos um pet ou uma aura antes de ativar.")
+            return
+        end
+        sellActive = not sellActive
+        paintAutoSell()
+        if not sellActive then
+            Core:StopWorker("UI.AutoSellPets")
+            setSellStatus("parado. Pedidos enviados nesta sessão: " .. sentPetsTotal .. " pets e " .. sentAurasTotal .. " auras.")
+            return
+        end
+        local started, workerErr = Core:StartWorker("UI.AutoSellPets", function(isAlive)
+            while isAlive() and sellActive do
+                if selectedCount(sellPetNames) + selectedCount(sellAuraNames) == 0 then
+                    setSellStatus("selecione pets e/ou auras para vender.")
+                else
+                    local sentPets, sentAuras, petsTotal, aurasTotal, ready, message = sellBatch()
+                    if not ready then
+                        setSellStatus(message)
+                    elseif petsTotal + aurasTotal == 0 then
+                        setSellStatus(string.format(
+                            "aguardando pets/auras selecionados reaparecerem. Pedidos enviados: %d pets e %d auras.",
+                            sentPetsTotal, sentAurasTotal
+                        ))
+                    else
+                        setSellStatus(string.format(
+                            "vendendo // pets: %d pedidos, %d restantes // auras: %d pedidos, %d restantes // enviados: %d pets, %d auras.",
+                            sentPets, petsTotal - sentPets, sentAuras, aurasTotal - sentAuras, sentPetsTotal, sentAurasTotal
+                        ))
+                    end
+                end
+                task.wait(1)
+            end
+        end)
+        if not started then
+            sellActive = false
+            paintAutoSell()
+            setSellStatus("falha ao iniciar auto-venda: " .. tostring(workerErr))
+            warn("[ARASAKA][PETS][AUTOSELL] Falha ao iniciar:", workerErr)
+        end
+    end)
+    paintAutoSell()
 
         Utils.PerfEnd("PETS_UI")
     end
