@@ -3862,7 +3862,6 @@ function UI:Start()
     tabPets = CriarAba("Pets", "PETS")
     tabNatal = CriarAba("Natal", "NATAL")
     tabDoar = CriarAba("Doar", "DOAR")
-    __ARASAKA_CHAIN("inicio.lua")
 end
 function UI:Stop()
     for _, workerName in ipairs({
@@ -4023,6 +4022,8 @@ if not uiOk then
 end
 Core:Notify("ARASAKA", "Sistema carregado e pronto para uso.")
 print("Velocidade é poder. Poder é Arasaka.")
+if type(setfenv) == "function" then pcall(setfenv, __ARASAKA_CHAIN, __env) end
+__ARASAKA_CHAIN("inicio.lua")
 
 end
 if type(setfenv) == "function" then pcall(setfenv, __body, __env) end
