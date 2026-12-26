@@ -6165,12 +6165,6 @@ end)()
             task.wait(0.8)
         end
         if restored and saved.Kind == "Ferramenta" and saved.TrainingWeight then
-            -- espera 6s antes de pegar o peso ao voltar do evento
-            local _w6 = os.clock()
-            while os.clock() - _w6 < 6 do
-                if abort() then break end
-                task.wait(0.5)
-            end
             local confirmed = false
             for attempt = 1, 6 do
                 if abort() then break end
