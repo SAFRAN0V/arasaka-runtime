@@ -1,4 +1,4 @@
--- Arasaka Hub loader (Gratis) v2 - carrega o hub.lua, que chama as abas em cadeia.
+-- Arasaka Hub loader (Gratis) - carrega o hub.lua, que chama as abas em cadeia.
 local BASE = "https://raw.githubusercontent.com/SAFRAN0V/arasaka-runtime/main/"
 
 local function httpGet(url)
